@@ -8051,5 +8051,131 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Check out Black Friday deals in Blizzard's Gear Store and discover featured products."
     }
+  },
+  "blizz-24315284": {
+    "es": {
+      "tldr": [
+        "Holly Longdale asume un nuevo rol en Blizzard.",
+        "Ion Hazzikostas es el nuevo productor ejecutivo de WoW.",
+        "Ambos destacan la importancia de la comunidad y el equipo."
+      ],
+      "seo_description": "Holly Longdale anuncia su nuevo rol y Ion Hazzikostas como productor ejecutivo de WoW."
+    },
+    "en": {
+      "tldr": [
+        "Holly Longdale takes on a new role at Blizzard.",
+        "Ion Hazzikostas is the new executive producer of WoW.",
+        "Both emphasize the importance of the community and the team."
+      ],
+      "seo_description": "Holly Longdale announces her new role and Ion Hazzikostas as WoW's executive producer."
+    }
+  },
+  "blizz-24317868": {
+    "es": {
+      "tldr": [
+        "La historia de Azeroth se explora en Midnight: Ecos del Núcleo del Mundo.",
+        "Nuevas misiones y modos de juego se introducen.",
+        "Xal'atath ha irrumpido en el Núcleo del Mundo."
+      ],
+      "seo_description": "Descubre la historia de Azeroth en Midnight: Ecos del Núcleo del Mundo con nuevas misiones y modos de juego."
+    },
+    "en": {
+      "tldr": [
+        "Azeroth's history is explored in Midnight: Echoes of the Worldcore.",
+        "New quests and game modes are introduced.",
+        "Xal'atath has breached the Worldcore."
+      ],
+      "seo_description": "Explore Azeroth's history in Midnight: Echoes of the Worldcore with new quests and game modes."
+    }
+  },
+  "wh-384025": {
+    "es": {
+      "tldr": [
+        "WoW: Forever nominado al premio Players' Voice en The Game Awards.",
+        "Los jugadores expresan frustración por la falta de nominación a Mejor Juego en Curso.",
+        "Se necesita el apoyo de los fans para avanzar en la votación."
+      ],
+      "seo_description": "WoW: Forever es nominado al Players' Voice Award en The Game Awards, ¡vota por él!"
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever nominated for Players' Voice Award at The Game Awards.",
+        "Players express frustration over no Best Ongoing Game nomination.",
+        "Fan support needed to advance in voting."
+      ],
+      "seo_description": "WoW: Forever is nominated for the Players' Voice Award at The Game Awards, vote for it!"
+    }
+  },
+  "wh-384026": {
+    "es": {
+      "tldr": [
+        "Ion Hazzikostas es el nuevo productor ejecutivo de WoW.",
+        "Holly Longdale asume un nuevo rol en Blizzard.",
+        "Ambos destacan la dedicación del equipo y la comunidad."
+      ],
+      "seo_description": "Ion Hazzikostas asume el cargo de productor ejecutivo de WoW tras el anuncio de Holly Longdale."
+    },
+    "en": {
+      "tldr": [
+        "Ion Hazzikostas is the new executive producer of WoW.",
+        "Holly Longdale takes on a new role at Blizzard.",
+        "Both emphasize the team's dedication and the community."
+      ],
+      "seo_description": "Ion Hazzikostas takes over as executive producer of WoW following Holly Longdale's announcement."
+    }
+  },
+  "blizz-31119672": {
+    "es": {
+      "tldr": [
+        "Actualización de contenido Midnight: Ecos del Núcleo del Mundo.",
+        "Se detallan todos los cambios que llegarán.",
+        "Consulta el artículo completo para más información."
+      ],
+      "seo_description": "Conoce todos los cambios de la actualización Midnight: Ecos del Núcleo del Mundo."
+    },
+    "en": {
+      "tldr": [
+        "Midnight: Echoes of the Worldcore content update.",
+        "All upcoming changes are detailed.",
+        "Check the full article for more information."
+      ],
+      "seo_description": "Learn about all the changes in the Midnight: Echoes of the Worldcore update."
+    }
+  },
+  "blizz-1238734": {
+    "es": {
+      "tldr": [
+        "Actualización de contenido Midnight: Ecos del Núcleo del Mundo.",
+        "No te pierdas los cambios que llegarán.",
+        "Consulta el artículo completo para más detalles."
+      ],
+      "seo_description": "No te pierdas los cambios que llegarán con la actualización Midnight: Ecos del Núcleo del Mundo."
+    },
+    "en": {
+      "tldr": [
+        "Midnight: Echoes of the Worldcore content update.",
+        "Don't miss the upcoming changes.",
+        "Check the full article for more details."
+      ],
+      "seo_description": "Don't miss the changes coming with the Midnight: Echoes of the Worldcore update."
+    }
+  },
+  "blizz-6545954": {
+    "es": {
+      "tldr": [
+        "Actualización de contenido Echoes of the Worldcore.",
+        "Nuevas características y cambios importantes.",
+        "Mejoras en la jugabilidad y balance."
+      ],
+      "seo_description": "Descubre las notas de actualización de Echoes of the Worldcore en Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Content update Echoes of the Worldcore.",
+        "New features and important changes.",
+        "Gameplay and balance improvements."
+      ],
+      "seo_description": "Discover the Echoes of the Worldcore update notes in Midnight."
+    }
   }
 };
