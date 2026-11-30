@@ -7961,5 +7961,95 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Dire Maul Tribute Chest rewards have been reduced in WoW: Forever."
     }
+  },
+  "wh-384014": {
+    "es": {
+      "tldr": [
+        "El talento heredado de economía de reactivos se desactiva al morir.",
+        "Ahorra oro en el uso de habilidades de clase.",
+        "Es útil para todas las clases, pero tiene un bug crítico."
+      ],
+      "seo_description": "El talento de economía de reactivos en WoW: Forever se desactiva al morir, afectando su utilidad."
+    },
+    "en": {
+      "tldr": [
+        "The Reagent Economy talent deactivates upon death.",
+        "Saves gold on class ability usage.",
+        "Useful for all classes but has a critical bug."
+      ],
+      "seo_description": "The Reagent Economy talent in WoW: Forever stops working after death, impacting its usefulness."
+    }
+  },
+  "wh-384023": {
+    "es": {
+      "tldr": [
+        "Blizzard ha lanzado las notas del parche 12.1.7.",
+        "Incluye nuevas misiones y un modo PvE en Talebound.",
+        "Explora la historia de Azeroth en el Coreway."
+      ],
+      "seo_description": "Descubre las notas del parche 12.1.7 de WoW: Midnight, con nuevas misiones y contenido emocionante."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard released the patch notes for 12.1.7.",
+        "Includes new quests and a PvE mode in Talebound.",
+        "Explore Azeroth's history in the Coreway."
+      ],
+      "seo_description": "Discover the patch notes for WoW: Midnight 12.1.7, featuring new quests and exciting content."
+    }
+  },
+  "wh-384020": {
+    "es": {
+      "tldr": [
+        "Se lanzó un tráiler teaser para Talebound.",
+        "Talebound es una nueva experiencia Roguelite.",
+        "Llega con el parche 12.1.7 mañana."
+      ],
+      "seo_description": "Mira el tráiler teaser de Talebound, una nueva experiencia Roguelite que llega con el parche 12.1.7."
+    },
+    "en": {
+      "tldr": [
+        "A teaser trailer for Talebound has been released.",
+        "Talebound is a new Roguelite experience.",
+        "Launching with Patch 12.1.7 tomorrow."
+      ],
+      "seo_description": "Check out the teaser trailer for Talebound, a new Roguelite experience launching with Patch 12.1.7."
+    }
+  },
+  "wh-384019": {
+    "es": {
+      "tldr": [
+        "El PTR de WoW: Forever se añadió al lanzador de Battle.net.",
+        "Indica que una nueva actualización de contenido está en camino.",
+        "Las nuevas incursiones se lanzarán el 9 de diciembre."
+      ],
+      "seo_description": "El PTR de WoW: Forever ya está disponible en Battle.net, anticipando nuevas actualizaciones de contenido."
+    },
+    "en": {
+      "tldr": [
+        "The WoW: Forever PTR has been added to the Battle.net launcher.",
+        "Indicates a new content update is on the way.",
+        "New raids will launch on December 9th."
+      ],
+      "seo_description": "The WoW: Forever PTR is now available on Battle.net, hinting at upcoming content updates."
+    }
+  },
+  "wh-383263": {
+    "es": {
+      "tldr": [
+        "Black Friday ofrece grandes descuentos en la Gear Store.",
+        "Se revisan productos destacados de la venta.",
+        "Incluye el adorable soporte de vela Kobold Kid."
+      ],
+      "seo_description": "Revisa las ofertas del Black Friday en la Gear Store de Blizzard y descubre productos destacados."
+    },
+    "en": {
+      "tldr": [
+        "Black Friday offers great discounts in the Gear Store.",
+        "Featured products from the sale are reviewed.",
+        "Includes the adorable Kobold Kid candle holder."
+      ],
+      "seo_description": "Check out Black Friday deals in Blizzard's Gear Store and discover featured products."
+    }
   }
 };
