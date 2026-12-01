@@ -3,7 +3,7 @@
 window.WOW_PATCH_NOTICE = window.WOW_PATCH_NOTICE || {
   active: false, // Cambiar a 'true' cuando Blizzard lance un nuevo parche y se estén sincronizando datos
   fromPatch: "12.1",
-  toPatch: "12.1.5",
+  toPatch: "12.1.7",
   season: "Season 2"
 };
 

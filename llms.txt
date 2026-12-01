@@ -1,11 +1,11 @@
 # WoWTopGear
 
-> Official analytical suite, class guides, and Top Gear mathematical gear optimizer for **World of Warcraft: Midnight — Season 2 (Patch 12.1.5)**.
+> Official analytical suite, class guides, and Top Gear mathematical gear optimizer for **World of Warcraft: Midnight — Season 2 (Patch 12.1.7)**.
 
 WoWTopGear is a client-side analytical suite designed for World of Warcraft players and automated AI agents. It executes real-time gear combinations, secondary stat diminishing returns (DR), and gem/enchant optimizations locally in browser memory with zero simulation queues.
 
 - **Current WoW Expansion**: World of Warcraft: Midnight
-- **Current Season**: Season 2 (Patch 12.1.5)
+- **Current Season**: Season 2 (Patch 12.1.7)
 - **Supported Classes**: 13 (including Demon Hunter with 3 specs: Havoc, Vengeance, and Devourer)
 - **Supported Specializations**: 40 total specs
 - **Languages**: English (`en`) and Spanish (`es`)
@@ -17,7 +17,7 @@ WoWTopGear is a client-side analytical suite designed for World of Warcraft play
 - [Midnight Season 2 Class Guides Directory](https://wowtopgear.app/classes/): Complete directory of all 13 classes and 40 specialization guides.
 - [XML Sitemap](https://wowtopgear.app/sitemap.xml): Complete index of all 56 canonical URLs.
 
-## Class Hubs (Midnight Season 2 — Patch 12.1.5)
+## Class Hubs (Midnight Season 2 — Patch 12.1.7)
 
 - [Death Knight Guides Hub](https://wowtopgear.app/classes/deathknight/): Blood, Frost, and Unholy Death Knight builds and BiS gear.
 - [Demon Hunter Guides Hub](https://wowtopgear.app/classes/demonhunter/): Havoc, Vengeance, and Devourer Demon Hunter builds and BiS gear.
@@ -91,7 +91,7 @@ Base rating required for **1%** at Level 90 (before DR):
 | **Mastery** | `0 – 1,380` | `1,380 – 1,840` | `1,840 – 2,300` | `2,300 – 2,760` | `2,760 – 3,220` | `3,220 – 9,200` | `> 9,200` |
 | **Versatility** | `0 – 1,620` | `1,620 – 2,160` | `2,160 – 2,700` | `2,700 – 3,240` | `3,240 – 3,780` | `3,780 – 10,800` | `> 10,800` |
 
-## Midnight Season 2 (Patch 12.1.5) Upgrade Tracks & Item Levels
+## Midnight Season 2 (Patch 12.1.7) Upgrade Tracks & Item Levels
 
 - **Champion Track (1/6 to 6/6)**: `295` – `311` ilvl
 - **Hero Track (1/6 to 6/6)**: `308` – `321` ilvl (Hero 6/6 + Venomstone `+10` = `331` ilvl)

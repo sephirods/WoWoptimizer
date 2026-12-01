@@ -56,7 +56,7 @@ const REPLACEMENTS = [
   { regex: new RegExp(`Midnight ${op}(?!\\.)`, 'g'), replace: `Midnight ${newPatch}` },
   { regex: new RegExp(`MIDNIGHT ${op}(?!\\.)`, 'g'), replace: `MIDNIGHT ${newPatch}` },
   { regex: new RegExp(`${op} S2`, 'g'), replace: `${newPatch} S2` },
-  { regex: new RegExp(`${op}(?=\\s*\\|\\s*WoWTopGear)`, 'g'), replace: newPatch }, // Matches "12.1.5 | WoWTopGear"
+  { regex: new RegExp(`${op}(?=\\s*\\|\\s*WoWTopGear)`, 'g'), replace: newPatch }, // Matches "12.1.7 | WoWTopGear"
   
   // Cache busting replacements
   { regex: /v=\d+_v\d+/g, replace: `v=${dateStr}_${newVersion}` },

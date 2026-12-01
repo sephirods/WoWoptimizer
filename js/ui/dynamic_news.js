@@ -168,7 +168,7 @@ const DEFAULT_PINNED_NEWS_IDS = ['blizz-30111968', 'blizz-24302093'];
       try { updateLanguageUI(); } catch (e) {}
     }
 
-    // Cargar siempre la configuración de noticias fijadas fresca del servidor (Zero-Cache)
+    // Cargar siempre la configuración de noticias fijadas y resúmenes IA frescos del servidor (Zero-Cache)
     if (typeof fetch !== 'undefined') {
       fetch(`js/data/pinned_news.js?_t=${Date.now()}`, { cache: 'no-store' })
         .then(res => res.text())
@@ -179,6 +179,20 @@ const DEFAULT_PINNED_NEWS_IDS = ['blizz-30111968', 'blizz-24302093'];
             fn();
             if (typeof renderPinnedNews === 'function') renderPinnedNews();
             if (typeof renderBlizzardNews === 'function') renderBlizzardNews();
+          } catch (e) {}
+        })
+        .catch(() => {});
+
+      fetch(`js/data/news_ai_summaries.js?_t=${Date.now()}`, { cache: 'no-store' })
+        .then(res => res.text())
+        .then(code => {
+          try {
+            const fn = new Function(code);
+            fn();
+            if (typeof renderPinnedNews === 'function') renderPinnedNews();
+            if (typeof renderBlizzardNews === 'function') renderBlizzardNews();
+            if (typeof renderBlueTracker === 'function') renderBlueTracker();
+            if (typeof renderRecentNews === 'function') renderRecentNews();
           } catch (e) {}
         })
         .catch(() => {});
@@ -256,7 +270,15 @@ function resolveLocalized(field, lang) {
 // Obtener resumen IA (TL;DR + SEO Meta Description) para un artículo e idioma si está disponible
 function getArticleAiSummary(item, lang = 'es') {
   if (!item || !item.id || typeof window === 'undefined' || !window.WOW_NEWS_AI_SUMMARIES) return null;
-  const entry = window.WOW_NEWS_AI_SUMMARIES[item.id];
+  let entry = window.WOW_NEWS_AI_SUMMARIES[item.id];
+  if (!entry && Array.isArray(item.aliasIds)) {
+    for (const aid of item.aliasIds) {
+      if (window.WOW_NEWS_AI_SUMMARIES[aid]) {
+        entry = window.WOW_NEWS_AI_SUMMARIES[aid];
+        break;
+      }
+    }
+  }
   if (!entry) return null;
   const targetLang = lang === 'en' ? 'en' : 'es';
   return entry[targetLang] || entry['es'] || entry['en'] || null;
