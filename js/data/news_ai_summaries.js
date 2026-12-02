@@ -8231,5 +8231,203 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Learn about new rewards and changes in Midnight Season 2 in WoW."
     }
+  },
+  "blizz-31142659": {
+    "es": {
+      "tldr": [
+        "Se ha añadido un problema conocido sobre el renderizado del mundo.",
+        "El parpadeo ocurre con Anti-Aliasing en Multisample Techniques.",
+        "Cambiar la configuración de Anti-Aliasing resuelve el problema."
+      ],
+      "seo_description": "Problemas conocidos en el nuevo renderizado del mundo en Midnight."
+    },
+    "en": {
+      "tldr": [
+        "A known issue regarding world rendering has been added.",
+        "Flickering occurs with Anti-Aliasing set to Multisample Techniques.",
+        "Changing Anti-Aliasing settings resolves the issue."
+      ],
+      "seo_description": "Known issues with new world rendering in Midnight."
+    }
+  },
+  "blizz-31140781": {
+    "es": {
+      "tldr": [
+        "La actualización de contenido Midnight: Echoes of the Worldcore ya está disponible.",
+        "Se han identificado varios problemas conocidos que se están abordando.",
+        "Los jugadores deben reasignar puntos en el Omnium Folio."
+      ],
+      "seo_description": "Actualización de Midnight: Echoes of the Worldcore ya disponible con problemas conocidos."
+    },
+    "en": {
+      "tldr": [
+        "The Midnight: Echoes of the Worldcore content update is now live.",
+        "Several known issues are being addressed.",
+        "Players need to reassign points in the Omnium Folio."
+      ],
+      "seo_description": "Midnight: Echoes of the Worldcore update now live with known issues."
+    }
+  },
+  "blizz-31138095": {
+    "es": {
+      "tldr": [
+        "Aumento de salud por punto de aguante y mejoras en sanación.",
+        "Los cambios aumentan la salud de personajes en nivel 60.",
+        "Se han corregido varios problemas de clases."
+      ],
+      "seo_description": "Correcciones en vivo que mejoran la salud y corrigen problemas de clases."
+    },
+    "en": {
+      "tldr": [
+        "Increased health per stamina point and healing improvements.",
+        "Changes boost health for level 60 characters.",
+        "Several class issues have been fixed."
+      ],
+      "seo_description": "Live hotfixes improving health and fixing class issues."
+    }
+  },
+  "blizz-31134514": {
+    "es": {
+      "tldr": [
+        "El horario de pruebas de incursiones es flexible y puede cambiar.",
+        "Vendedores en el PTR permiten probar contenido de final de juego.",
+        "El jefe final en Worldcore no estará disponible para pruebas."
+      ],
+      "seo_description": "Horario de pruebas de incursiones en Midnight: Eclipse, sujeto a cambios."
+    },
+    "en": {
+      "tldr": [
+        "The raid testing schedule is flexible and may change.",
+        "Vendors on the PTR allow testing of end-game content.",
+        "The final boss in Worldcore will not be available for testing."
+      ],
+      "seo_description": "Raid testing schedule for Midnight: Eclipse is subject to change."
+    }
+  },
+  "blizz-31133524": {
+    "es": {
+      "tldr": [
+        "Se revisan los cambios en el sistema de recompensas de Curse of Ula’tek.",
+        "Se comparten planes para la próxima actualización de contenido.",
+        "La actualización Eclipse se aproxima."
+      ],
+      "seo_description": "Reflexiones sobre recompensas de Midnight y cambios futuros."
+    },
+    "en": {
+      "tldr": [
+        "Changes to the Curse of Ula’tek reward system are being reviewed.",
+        "Plans for the upcoming content update are shared.",
+        "The Eclipse update is approaching."
+      ],
+      "seo_description": "Reflecting on Midnight rewards and upcoming changes."
+    }
+  },
+  "blizz-31133523": {
+    "es": {
+      "tldr": [
+        "El enfrentamiento final con Xal’atath se acerca.",
+        "Se presenta una nueva zona y una nueva incursión.",
+        "Los jugadores pueden reclamar un nuevo arma legendaria."
+      ],
+      "seo_description": "Resumen de Midnight: Eclipse, el enfrentamiento final se acerca."
+    },
+    "en": {
+      "tldr": [
+        "The ultimate showdown with Xal’atath is approaching.",
+        "A new zone and raid are introduced.",
+        "Players can claim a new legendary weapon."
+      ],
+      "seo_description": "Overview of Midnight: Eclipse, the final showdown approaches."
+    }
+  },
+  "blizz-6548708": {
+    "es": {
+      "tldr": [
+        "Aumento de salud por punto de aguante de 10 a 15.",
+        "Incremento del 25% en salud de vendas y pociones.",
+        "Mejoras en habilidades de Druida y Mago."
+      ],
+      "seo_description": "Aumentos de salud y mejoras en habilidades para Druida y Mago en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Stamina health increase from 10 to 15 per point.",
+        "25% boost in health from bandages and potions.",
+        "Fixes for Druid and Mage abilities."
+      ],
+      "seo_description": "Health boosts and ability fixes for Druid and Mage in WoW."
+    }
+  },
+  "blizz-6548204": {
+    "es": {
+      "tldr": [
+        "El horario de pruebas de incursiones es flexible.",
+        "Vendedores disponibles en varias ciudades del PTR.",
+        "El jefe final no estará disponible para pruebas."
+      ],
+      "seo_description": "Horario de pruebas de incursiones en Midnight: Eclipse."
+    },
+    "en": {
+      "tldr": [
+        "Raid testing schedule is flexible.",
+        "Vendors available in multiple PTR cities.",
+        "Final boss not available for testing."
+      ],
+      "seo_description": "Raid testing schedule for Midnight: Eclipse."
+    }
+  },
+  "blizz-6548126": {
+    "es": {
+      "tldr": [
+        "Regresa Turbulent Timeways del 2 de diciembre al 27 de enero.",
+        "Nuevas recompensas de decoración de vivienda.",
+        "Nuevo montura disponible al completar un logro."
+      ],
+      "seo_description": "Turbulent Timeways regresa con nuevas recompensas y montura."
+    },
+    "en": {
+      "tldr": [
+        "Turbulent Timeways returns from December 2 to January 27.",
+        "New housing decor rewards available.",
+        "New mount earned by completing an achievement."
+      ],
+      "seo_description": "Turbulent Timeways returns with new rewards and mount."
+    }
+  },
+  "blizz-6547995": {
+    "es": {
+      "tldr": [
+        "El enfrentamiento final con Xal’atath se acerca.",
+        "Nueva zona y nueva incursión disponibles.",
+        "Reclama un arma legendaria en la nueva expansión."
+      ],
+      "seo_description": "Enfrentamiento final en Midnight: Eclipse con nueva zona y arma."
+    },
+    "en": {
+      "tldr": [
+        "The final showdown with Xal’atath is near.",
+        "New zone and raid available.",
+        "Claim a legendary weapon in the new expansion."
+      ],
+      "seo_description": "Final showdown in Midnight: Eclipse with new zone and weapon."
+    }
+  },
+  "blizz-6547993": {
+    "es": {
+      "tldr": [
+        "Revisión del sistema de recompensas de Curse of Ula’tek.",
+        "Cambios en recompensas para la próxima actualización.",
+        "Preparativos para el contenido de Eclipse."
+      ],
+      "seo_description": "Revisión de recompensas y cambios en la próxima actualización de Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Review of Curse of Ula’tek reward system.",
+        "Upcoming reward changes for the next update.",
+        "Preparations for Eclipse content."
+      ],
+      "seo_description": "Review of rewards and changes in the upcoming Midnight update."
+    }
   }
 };
