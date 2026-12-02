@@ -8177,5 +8177,59 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Discover the Echoes of the Worldcore update notes in Midnight."
     }
+  },
+  "blizz-24315285": {
+    "es": {
+      "tldr": [
+        "Nueva campaña 'Eclipse' en World of Warcraft.",
+        "Explora la nueva zona 'The Mantle Vault'.",
+        "Enfrenta a enemigos como el Imperio Deepskar."
+      ],
+      "seo_description": "Descubre la nueva campaña 'Eclipse' y la zona 'The Mantle Vault' en World of Warcraft."
+    },
+    "en": {
+      "tldr": [
+        "New 'Eclipse' campaign in World of Warcraft.",
+        "Explore the new zone 'The Mantle Vault'.",
+        "Face enemies like the Deepskar Empire."
+      ],
+      "seo_description": "Discover the new 'Eclipse' campaign and the 'The Mantle Vault' zone in World of Warcraft."
+    }
+  },
+  "blizz-24315283": {
+    "es": {
+      "tldr": [
+        "Eventos de Paseo en el tiempo del 2 de diciembre al 27 de enero.",
+        "Completa mazmorras para obtener bonificaciones de experiencia.",
+        "Consigue la montura surcacielos Markeet del Infinito."
+      ],
+      "seo_description": "Participa en el Paseo en el tiempo y gana la montura Markeet del Infinito en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Timewalking events from December 1 to January 26.",
+        "Complete dungeons for experience buffs.",
+        "Earn the Markeet of the Infinite Skyriding mount."
+      ],
+      "seo_description": "Join the Timewalking event and earn the Markeet of the Infinite mount in WoW."
+    }
+  },
+  "blizz-24316984": {
+    "es": {
+      "tldr": [
+        "Reflexiones sobre las recompensas de la Temporada 2 de Midnight.",
+        "Introducción de los nuevos objetos Fabled.",
+        "Mejoras en las recompensas de las mazmorras y raids."
+      ],
+      "seo_description": "Conoce las nuevas recompensas y cambios en la Temporada 2 de Midnight en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Reflections on Midnight Season 2 rewards.",
+        "Introduction of new Fabled items.",
+        "Improvements to dungeon and raid rewards."
+      ],
+      "seo_description": "Learn about new rewards and changes in Midnight Season 2 in WoW."
+    }
   }
 };
