@@ -8429,5 +8429,131 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Review of rewards and changes in the upcoming Midnight update."
     }
+  },
+  "wh-384046": {
+    "es": {
+      "tldr": [
+        "Talebound presenta un nuevo minijuego de Tetris.",
+        "Un sitio web ayuda a resolver los rompecabezas rápidamente.",
+        "Los jugadores pueden ganar logros relacionados con el minijuego."
+      ],
+      "seo_description": "Descubre cómo resolver el minijuego de Tetris en Talebound con un nuevo sitio web de la comunidad."
+    },
+    "en": {
+      "tldr": [
+        "Talebound features a new Tetris minigame.",
+        "A website helps solve puzzles quickly.",
+        "Players can earn achievements related to the minigame."
+      ],
+      "seo_description": "Learn how to solve the Tetris minigame in Talebound with a new community website."
+    }
+  },
+  "wh-384045": {
+    "es": {
+      "tldr": [
+        "Los caballeros de la Muerte no pueden usar la Forja de Runas.",
+        "Blizzard está al tanto del problema.",
+        "Se está trabajando en una solución."
+      ],
+      "seo_description": "Blizzard confirma que los caballeros de la Muerte no pueden usar la Forja de Runas tras el parche 12.1.7."
+    },
+    "en": {
+      "tldr": [
+        "Death Knights cannot use Runeforge.",
+        "Blizzard is aware of the issue.",
+        "A fix is in progress."
+      ],
+      "seo_description": "Blizzard confirms Death Knights are unable to use Runeforge after patch 12.1.7."
+    }
+  },
+  "wh-384044": {
+    "es": {
+      "tldr": [
+        "Se han identificado problemas de desconexión tras el parche 12.1.7.",
+        "Blizzard está investigando los problemas.",
+        "Algunos jugadores experimentan retrocesos de personajes."
+      ],
+      "seo_description": "Blizzard investiga problemas de desconexión tras el parche 12.1.7."
+    },
+    "en": {
+      "tldr": [
+        "Disconnect issues identified after patch 12.1.7.",
+        "Blizzard is investigating the problems.",
+        "Some players experience character rollbacks."
+      ],
+      "seo_description": "Blizzard is looking into disconnect issues after patch 12.1.7."
+    }
+  },
+  "wh-384042": {
+    "es": {
+      "tldr": [
+        "Se han añadido dos nuevas runas al Folio Omnium.",
+        "Solo se puede adquirir una esta semana.",
+        "Completa la misión 'Seeking Knowledge: Archival Logic' para obtenerla."
+      ],
+      "seo_description": "Consigue la primera de las nuevas runas del Folio Omnium esta semana en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Two new runes added to the Omnium Folio.",
+        "Only one can be acquired this week.",
+        "Complete 'Seeking Knowledge: Archival Logic' to obtain it."
+      ],
+      "seo_description": "Earn the first of the new Omnium Folio runes this week in WoW."
+    }
+  },
+  "wh-384041": {
+    "es": {
+      "tldr": [
+        "Blizzard ha publicado problemas conocidos del parche 12.1.7.",
+        "Todos los puntos del Folio Omnium han sido restablecidos.",
+        "Los jugadores deben reasignar sus puntos existentes."
+      ],
+      "seo_description": "Conoce los problemas conocidos del parche 12.1.7 en WoW y el restablecimiento del Folio Omnium."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard posted known issues for patch 12.1.7.",
+        "All Omnium Folio points have been reset.",
+        "Players need to reassign their existing points."
+      ],
+      "seo_description": "Learn about the known issues in patch 12.1.7 and the reset of Omnium Folio points."
+    }
+  },
+  "wh-384040": {
+    "es": {
+      "tldr": [
+        "El mantenimiento del parche 12.1.7 se ha ampliado en NA.",
+        "Blizzard ha anunciado una nueva hora de finalización.",
+        "Los servidores estarán inactivos hasta las 5:00 PM PST."
+      ],
+      "seo_description": "El mantenimiento para el parche 12.1.7 en servidores de NA se ha extendido."
+    },
+    "en": {
+      "tldr": [
+        "Maintenance for patch 12.1.7 has been extended in NA.",
+        "Blizzard announced a new end time.",
+        "Servers will be down until 5:00 PM PST."
+      ],
+      "seo_description": "Maintenance for patch 12.1.7 on NA servers has been extended."
+    }
+  },
+  "wh-384039": {
+    "es": {
+      "tldr": [
+        "Aumento de salud por aguante: 15 puntos de salud por cada punto de aguante.",
+        "La comida y bebida restauran un 25% más de salud y maná.",
+        "Se espera un aumento del 35% en salud para personajes de nivel 60 con equipo adecuado."
+      ],
+      "seo_description": "Blizzard mejora la salud por aguante y la efectividad de la comida en WoW: Correcciones en Vivo del 1 de diciembre."
+    },
+    "en": {
+      "tldr": [
+        "Stamina now provides 15 health per point, up from 10.",
+        "Food and drinks restore 25% more health and mana.",
+        "Level 60 players can expect a 35% health increase with proper gear."
+      ],
+      "seo_description": "Blizzard boosts stamina health and food effectiveness in WoW: Forever Hotfixes for December 1st."
+    }
   }
 };
