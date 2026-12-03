@@ -8843,5 +8843,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Patch 12.1.7 may delete your UI and settings. Make a backup before playing."
     }
+  },
+  "wh-384064": {
+    "es": {
+      "tldr": [
+        "Nuevo episodio del podcast WoW: Forever disponible.",
+        "Se discuten las dificultades y pruebas de las nuevas bandas.",
+        "Las primeras bandas de WoW: Forever se lanzan la próxima semana."
+      ],
+      "seo_description": "Descubre todo sobre las nuevas bandas en el episodio 9 del podcast WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "New episode of the WoW: Forever podcast is out.",
+        "Discusses challenges and playtesting of new raids.",
+        "First raids of WoW: Forever launch next week."
+      ],
+      "seo_description": "Learn all about the new raids in episode 9 of the WoW: Forever podcast."
+    }
+  },
+  "wh-384055": {
+    "es": {
+      "tldr": [
+        "Alcaz Prison es una nueva mazmorras para niveles 48-53.",
+        "Incluye 4 misiones que otorgan más de 14,000 XP.",
+        "Los jugadores continúan la historia de El Diplomático Perdido."
+      ],
+      "seo_description": "Explora la nueva mazmorras Alcaz Prison en WoW: Forever y sus recompensas."
+    },
+    "en": {
+      "tldr": [
+        "Alcaz Prison is a new dungeon for levels 48-53.",
+        "Includes 4 quests granting over 14,000 XP.",
+        "Players continue the story of The Missing Diplomat."
+      ],
+      "seo_description": "Explore the new dungeon Alcaz Prison in WoW: Forever and its rewards."
+    }
   }
 };
