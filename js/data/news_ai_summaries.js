@@ -8555,5 +8555,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Blizzard boosts stamina health and food effectiveness in WoW: Forever Hotfixes for December 1st."
     }
+  },
+  "blizz-24315749": {
+    "es": {
+      "tldr": [
+        "Lista de hotfixes del 2 de diciembre de 2026 para WoW: Midnight.",
+        "Se solucionaron problemas de Parry y Dodge en las estadísticas de los jugadores.",
+        "Correcciones específicas para Caballeros de la Muerte y problemas de teletransporte."
+      ],
+      "seo_description": "Hotfixes del 2 de diciembre de 2026 para WoW: Midnight, incluyendo correcciones de clases y problemas de teletransporte."
+    },
+    "en": {
+      "tldr": [
+        "List of hotfixes from December 2, 2026 for WoW: Midnight.",
+        "Fixed issues with Parry and Dodge stats for players.",
+        "Specific fixes for Death Knights and teleportation issues."
+      ],
+      "seo_description": "Hotfixes from December 2, 2026 for WoW: Midnight, including class fixes and teleportation issues."
+    }
   }
 };
