@@ -8717,5 +8717,131 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Dungeon testing for Midnight Season 3 on December 3."
     }
+  },
+  "wh-384059": {
+    "es": {
+      "tldr": [
+        "Hotfixes del 2 de diciembre corrigen errores de desconexiones y estadísticas de tanques.",
+        "Problemas con la Forja de Runas y teleportación también fueron solucionados.",
+        "Se requiere reinicio de servidores para algunos cambios."
+      ],
+      "seo_description": "Hotfixes del 2 de diciembre corrigen errores en WoW: Midnight, incluyendo desconexiones y estadísticas de tanques."
+    },
+    "en": {
+      "tldr": [
+        "December 2 hotfixes fix disconnects and tank stats issues.",
+        "Runeforge and teleportation problems were also addressed.",
+        "Some changes require realm restarts to take effect."
+      ],
+      "seo_description": "December 2 hotfixes address issues in WoW: Midnight, including disconnects and tank stats."
+    }
+  },
+  "wh-384057": {
+    "es": {
+      "tldr": [
+        "El Folio Omnium vuelve a sacar mobs del combate con el parche 12.1.7.",
+        "El rasgo 'Runa de Fuego Desatado' está causando problemas nuevamente.",
+        "Se recomienda evitar su uso en mazmorras hasta que se solucione."
+      ],
+      "seo_description": "El Folio Omnium vuelve a causar problemas en WoW: Midnight, sacando mobs del combate."
+    },
+    "en": {
+      "tldr": [
+        "Omnium Folio is pulling mobs out of combat again with Patch 12.1.7.",
+        "The 'Rune of Unleashed Fire' trait is causing issues once more.",
+        "Players are advised to avoid using this trait in dungeons."
+      ],
+      "seo_description": "Omnium Folio is causing issues in WoW: Midnight, pulling mobs out of combat again."
+    }
+  },
+  "wh-384054": {
+    "es": {
+      "tldr": [
+        "Las pruebas de mazmorras Míticas+ de la temporada 3 comienzan el 3 de diciembre.",
+        "Mazmorras disponibles incluyen Magisters’ Terrace y Sanguine Depths.",
+        "Los jugadores pueden personalizar llaves Míticas durante el periodo de prueba."
+      ],
+      "seo_description": "Las pruebas de mazmorras Míticas+ de la temporada 3 comienzan el 3 de diciembre en WoW: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Mythic+ dungeon testing for Season 3 starts on December 3rd.",
+        "Available dungeons include Magisters’ Terrace and Sanguine Depths.",
+        "Players can customize Mythic Keystones during the testing period."
+      ],
+      "seo_description": "Mythic+ dungeon testing for Season 3 starts on December 3rd in WoW: Midnight."
+    }
+  },
+  "wh-384053": {
+    "es": {
+      "tldr": [
+        "Se han filtrado datos sobre la montura y mascotas del Año Nuevo Lunar 2027.",
+        "Los suscriptores recibirán una montura y mascota bonus.",
+        "La animación de invocación de la montura incluye una sorpresa."
+      ],
+      "seo_description": "Datos filtrados sobre la montura y mascotas del Año Nuevo Lunar 2027 en WoW: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Datamined info on the 2027 Lunar New Year mount and pets.",
+        "Subscribers will receive a bonus mount and pet.",
+        "The mount's summon animation includes a surprise."
+      ],
+      "seo_description": "Datamined info on the 2027 Lunar New Year mount and pets in WoW: Midnight."
+    }
+  },
+  "wh-384052": {
+    "es": {
+      "tldr": [
+        "Blizzard reconoce problemas de interfaz de usuario en el parche 12.1.7.",
+        "Algunos jugadores encontraron su UI completamente reiniciada.",
+        "Se recomienda hacer copias de seguridad de los archivos de addons."
+      ],
+      "seo_description": "Blizzard reconoce problemas de UI en el parche 12.1.7 y trabaja en una solución."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard acknowledges UI issues with Patch 12.1.7.",
+        "Some players found their UI completely reset.",
+        "Backing up addon files is recommended until fixed."
+      ],
+      "seo_description": "Blizzard acknowledges UI issues in Patch 12.1.7 and is working on a fix."
+    }
+  },
+  "wh-384050": {
+    "es": {
+      "tldr": [
+        "Blizzard lanza un nuevo vídeo sobre el Puesto Comercial de diciembre.",
+        "El vídeo destaca la historia del Caminante sobre el Hielo.",
+        "Se muestran transmog de la tienda de diciembre 2026."
+      ],
+      "seo_description": "Nuevo vídeo de Blizzard destaca el Puesto Comercial de diciembre en WoW: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard releases a new video about the December Trading Post.",
+        "The video highlights the tale of the Walker on the Ice.",
+        "Transmogs from the December 2026 Trading Post are showcased."
+      ],
+      "seo_description": "New Blizzard video highlights the December Trading Post in WoW: Midnight."
+    }
+  },
+  "wh-384049": {
+    "es": {
+      "tldr": [
+        "El parche 12.1.7 puede borrar la interfaz de usuario y configuraciones.",
+        "Se han reportado problemas al volver de Talebound a Retail.",
+        "Se recomienda hacer una copia de seguridad de la carpeta WTF."
+      ],
+      "seo_description": "El parche 12.1.7 puede borrar tu UI y configuraciones. Haz una copia de seguridad antes de jugar."
+    },
+    "en": {
+      "tldr": [
+        "Patch 12.1.7 can delete your UI and settings.",
+        "Issues reported when switching back from Talebound to Retail.",
+        "Backup your WTF folder before playing."
+      ],
+      "seo_description": "Patch 12.1.7 may delete your UI and settings. Make a backup before playing."
+    }
   }
 };
