@@ -8573,5 +8573,149 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Hotfixes from December 2, 2026 for WoW: Midnight, including class fixes and teleportation issues."
     }
+  },
+  "blizz-31158278": {
+    "es": {
+      "tldr": [
+        "Correcciones en clases para Parry y Dodge.",
+        "Problemas resueltos para Caballeros de la Muerte.",
+        "Solucionados problemas de desconexiones en Silvermoon."
+      ],
+      "seo_description": "Correcciones en vivo del 2 de diciembre para clases y problemas de desconexión en World of Warcraft: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Class fixes for Parry and Dodge.",
+        "Issues resolved for Death Knights.",
+        "Fixed disconnect problems in Silvermoon."
+      ],
+      "seo_description": "Live hotfixes from December 2 for classes and disconnect issues in World of Warcraft: Midnight."
+    }
+  },
+  "blizz-31155130": {
+    "es": {
+      "tldr": [
+        "Pruebas de mazmorras de la Temporada 3 comienzan el 3 de diciembre.",
+        "Mazmorras disponibles: Magisters’ Terrace, Sanguine Depths, Uldaman.",
+        "Se pueden personalizar Mythic Keystones durante la prueba."
+      ],
+      "seo_description": "Pruebas de mazmorras de la Temporada 3 de Midnight comienzan el 3 de diciembre."
+    },
+    "en": {
+      "tldr": [
+        "Dungeon testing for Season 3 starts December 3.",
+        "Available dungeons: Magisters’ Terrace, Sanguine Depths, Uldaman.",
+        "Mythic Keystones can be customized during testing."
+      ],
+      "seo_description": "Dungeon testing for Midnight Season 3 begins on December 3."
+    }
+  },
+  "blizz-31151837": {
+    "es": {
+      "tldr": [
+        "Problema reportado de eliminación de presets de UI.",
+        "Investigación activa sobre el problema.",
+        "Actualizaciones se proporcionarán pronto."
+      ],
+      "seo_description": "Investigamos el problema de eliminación de presets de UI en World of Warcraft: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Reported issue of UI presets deletion.",
+        "Active investigation on the problem.",
+        "Updates will be provided soon."
+      ],
+      "seo_description": "We are investigating the UI presets deletion issue in World of Warcraft: Midnight."
+    }
+  },
+  "blizz-1238981": {
+    "es": {
+      "tldr": [
+        "La batalla contra Xal'atath se aproxima.",
+        "Nuevo capítulo y zona en Midnight.",
+        "Incluye nueva banda y arma legendaria."
+      ],
+      "seo_description": "Prepárate para la batalla contra Xal'atath en el nuevo capítulo de World of Warcraft: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "The battle against Xal'atath is approaching.",
+        "New chapter and zone in Midnight.",
+        "Includes new raid and legendary weapon."
+      ],
+      "seo_description": "Get ready for the battle against Xal'atath in the new chapter of World of Warcraft: Midnight."
+    }
+  },
+  "blizz-1238980": {
+    "es": {
+      "tldr": [
+        "La batalla contra Xal'atath se aproxima.",
+        "Nuevo capítulo y zona en Midnight.",
+        "Incluye nueva banda y arma legendaria."
+      ],
+      "seo_description": "Prepárate para la batalla contra Xal'atath en el nuevo capítulo de World of Warcraft: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "The battle against Xal'atath is approaching.",
+        "New chapter and zone in Midnight.",
+        "Includes new raid and legendary weapon."
+      ],
+      "seo_description": "Get ready for the battle against Xal'atath in the new chapter of World of Warcraft: Midnight."
+    }
+  },
+  "blizz-1238932": {
+    "es": {
+      "tldr": [
+        "Revisión de recompensas de la temporada 2 de Midnight.",
+        "Cambios en el sistema de recompensas de Ula'tek.",
+        "Planes para la próxima actualización de contenido."
+      ],
+      "seo_description": "Revisamos las recompensas de la temporada 2 y los próximos cambios en World of Warcraft: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Review of Season 2 rewards for Midnight.",
+        "Changes in the Ula'tek rewards system.",
+        "Plans for the next major content update."
+      ],
+      "seo_description": "We review Season 2 rewards and upcoming changes in World of Warcraft: Midnight."
+    }
+  },
+  "blizz-6552656": {
+    "es": {
+      "tldr": [
+        "Se corrigieron problemas de Parry y Dodge en clases.",
+        "Los Caballeros de la Muerte ahora pueden usar Runeforge.",
+        "Se solucionaron desconexiones en Silvermoon City."
+      ],
+      "seo_description": "Correcciones en vivo del 2 de diciembre para World of Warcraft: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Fixed Parry and Dodge issues in classes.",
+        "Death Knights can now use Runeforge.",
+        "Resolved disconnects in Silvermoon City."
+      ],
+      "seo_description": "Live hotfixes from December 2 for World of Warcraft: Midnight."
+    }
+  },
+  "blizz-6552310": {
+    "es": {
+      "tldr": [
+        "Pruebas de mazmorras de la Temporada 3 comienzan el 3 de diciembre.",
+        "Mazmorras disponibles: Magisters’ Terrace, Sanguine Depths, Uldaman.",
+        "Los objetos se escalarán automáticamente para las pruebas."
+      ],
+      "seo_description": "Pruebas de mazmorras de la Temporada 3 de Midnight el 3 de diciembre."
+    },
+    "en": {
+      "tldr": [
+        "Dungeon testing for Season 3 starts on December 3.",
+        "Available dungeons: Magisters’ Terrace, Sanguine Depths, Uldaman.",
+        "Items will automatically scale for testing."
+      ],
+      "seo_description": "Dungeon testing for Midnight Season 3 on December 3."
+    }
   }
 };
