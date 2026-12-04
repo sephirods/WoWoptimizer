@@ -9437,5 +9437,95 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Explore the new Blackmaw Hold dungeon in WoW: Forever and its exciting rewards."
     }
+  },
+  "blizz-24316574": {
+    "es": {
+      "tldr": [
+        "Midnight: Ecos del Núcleo del Mundo ya está disponible.",
+        "Explora Historias de leyenda y sus peligros.",
+        "Escucha el pódcast de WoW: Forever sobre las próximas bandas."
+      ],
+      "seo_description": "Descubre Midnight: Ecos del Núcleo del Mundo y Historias de leyenda en WoW esta semana."
+    },
+    "en": {
+      "tldr": [
+        "Midnight: Echoes of the Worldcore is now live.",
+        "Explore Talebound's twisted tales and dangers.",
+        "Tune in to the WoW: Forever Podcast about upcoming raids."
+      ],
+      "seo_description": "Discover Midnight: Echoes of the Worldcore and Talebound in WoW this week."
+    }
+  },
+  "wh-384100": {
+    "es": {
+      "tldr": [
+        "Ajustes de clases antes del lanzamiento de WoW: Forever.",
+        "Mejoras para pícaros y cambios en la provocación de tanques.",
+        "Hotfixes se implementarán en breve."
+      ],
+      "seo_description": "Ajustes de clases para pícaros y tanques antes del lanzamiento de WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Class tuning before the WoW: Forever raid launch.",
+        "Buffs for rogues and tank threat adjustments.",
+        "Hotfixes will be implemented shortly."
+      ],
+      "seo_description": "Class tuning for rogues and tanks before the WoW: Forever launch."
+    }
+  },
+  "wh-384099": {
+    "es": {
+      "tldr": [
+        "Nerfeo a los cazadores en WoW: Forever.",
+        "Reducción de daño en habilidades clave.",
+        "Ajustes realizados tras quejas de desequilibrio."
+      ],
+      "seo_description": "Nerfeo a cazadores en WoW: Forever tras quejas de desequilibrio."
+    },
+    "en": {
+      "tldr": [
+        "Hunters nerfed in WoW: Forever.",
+        "Damage reduction on key abilities.",
+        "Adjustments made after balance complaints."
+      ],
+      "seo_description": "Hunters nerfed in WoW: Forever after balance complaints."
+    }
+  },
+  "wh-384097": {
+    "es": {
+      "tldr": [
+        "Resumen semanal de noticias de WoW.",
+        "Incluye el Parche 12.2 PTR y Talebound.",
+        "Escucha el pódcast de WoW: Forever."
+      ],
+      "seo_description": "Resumen semanal de WoW: Parche 12.2 PTR, Talebound y pódcast de WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Weekly news recap for WoW.",
+        "Includes Patch 12.2 PTR and Talebound.",
+        "Listen to the WoW: Forever podcast."
+      ],
+      "seo_description": "Weekly WoW recap: Patch 12.2 PTR, Talebound, and WoW: Forever podcast."
+    }
+  },
+  "wh-384096": {
+    "es": {
+      "tldr": [
+        "Nerfeos a magos y brujos en el RPP del parche 12.2.",
+        "Ajustes para equilibrar el rendimiento de clases.",
+        "Cambios aplicados antes de las pruebas de banda."
+      ],
+      "seo_description": "Nerfeos a magos y brujos en el RPP del parche 12.2 para equilibrar clases."
+    },
+    "en": {
+      "tldr": [
+        "Nerfs to mages and warlocks in Patch 12.2 PTR.",
+        "Adjustments to balance class performance.",
+        "Changes applied before raid testing."
+      ],
+      "seo_description": "Nerfs to mages and warlocks in Patch 12.2 PTR to balance classes."
+    }
   }
 };
