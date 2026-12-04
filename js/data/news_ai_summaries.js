@@ -9275,5 +9275,131 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Tune in to the WoW: Forever podcast to prepare for raiding."
     }
+  },
+  "wh-384094": {
+    "es": {
+      "tldr": [
+        "Se han descubierto nuevas armas y armaduras cantrip en el PTR 12.2.",
+        "Los objetos interesantes incluyen el Signet of Anguish y Echoes of Midnight.",
+        "Se espera más equipo cantrip en futuras versiones del PTR."
+      ],
+      "seo_description": "Descubre nuevas armas y armaduras cantrip en el PTR 12.2 de WoW: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "New cantrip weapons and armor discovered in PTR 12.2.",
+        "Notable items include Signet of Anguish and Echoes of Midnight.",
+        "More cantrip gear expected in future PTR builds."
+      ],
+      "seo_description": "Discover new cantrip weapons and armor in WoW: Midnight's PTR 12.2."
+    }
+  },
+  "wh-384092": {
+    "es": {
+      "tldr": [
+        "Se han actualizado los bonos de los conjuntos de tier de WoW: Forever.",
+        "Los cambios son parte de hotfixes aplicados a los servidores en vivo.",
+        "Blizzard confirmó que los bonos eran marcadores de posición."
+      ],
+      "seo_description": "Actualización de los bonos de los conjuntos de tier en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever tier set bonuses have been updated.",
+        "Changes are part of hotfixes applied to live servers.",
+        "Blizzard confirmed bonuses were placeholders."
+      ],
+      "seo_description": "Update on tier set bonuses for WoW: Forever's first raid tier."
+    }
+  },
+  "wh-384093": {
+    "es": {
+      "tldr": [
+        "Blizzard asegura que los jugadores pueden iniciar sesión sin perder configuraciones de UI.",
+        "Se investiga la posibilidad de restaurar configuraciones perdidas.",
+        "Se ha abordado la causa raíz del problema."
+      ],
+      "seo_description": "Los jugadores pueden iniciar sesión sin perder configuraciones de UI en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard assures players can log in without losing UI settings.",
+        "Investigating if lost settings can be restored.",
+        "Root cause of the issue has been addressed."
+      ],
+      "seo_description": "Players can now log into WoW without losing UI settings."
+    }
+  },
+  "wh-384091": {
+    "es": {
+      "tldr": [
+        "Blizzard ha publicado hotfixes para WoW: Forever.",
+        "Se corrigieron problemas con el talento Eye for an Eye del Paladín.",
+        "Se solucionó el problema de la puerta de Stratholme que no se abría."
+      ],
+      "seo_description": "Hotfixes de WoW: Forever incluyen correcciones para Paladines y Stratholme."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard has posted hotfixes for WoW: Forever.",
+        "Fixed issues with Paladin's Eye for an Eye talent.",
+        "Resolved the issue with Stratholme gate not opening."
+      ],
+      "seo_description": "WoW: Forever hotfixes include fixes for Paladins and Stratholme."
+    }
+  },
+  "wh-384088": {
+    "es": {
+      "tldr": [
+        "Los buffs de Dire Maul Tribute ya no persisten tras la muerte.",
+        "Completar la carrera de Dire Maul otorga loot especial.",
+        "Los buffs ahora se eliminan al morir."
+      ],
+      "seo_description": "Los buffs de Dire Maul Tribute ya no persisten tras la muerte en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Dire Maul Tribute buffs no longer persist through death.",
+        "Completing the Dire Maul run grants special loot.",
+        "Buffs are now removed upon death."
+      ],
+      "seo_description": "Dire Maul Tribute buffs no longer persist through death in WoW."
+    }
+  },
+  "wh-384085": {
+    "es": {
+      "tldr": [
+        "Se han datamineado todos los monturas en el PTR 12.2.",
+        "Incluye Elementales Cristalinos, Gusanos y Dracos.",
+        "Se presentan monturas como Gold Wilderling y Pinky the Mole."
+      ],
+      "seo_description": "Descubre todas las monturas datamineadas en el PTR 12.2 de WoW."
+    },
+    "en": {
+      "tldr": [
+        "All mounts on Patch 12.2 PTR have been datamined.",
+        "Includes Crystalline Elementals, Worms, and Drakes.",
+        "Features mounts like Gold Wilderling and Pinky the Mole."
+      ],
+      "seo_description": "Discover all datamined mounts on WoW's Patch 12.2 PTR."
+    }
+  },
+  "wh-384076": {
+    "es": {
+      "tldr": [
+        "Onyxia no será un encuentro 1:1 del original de 2004.",
+        "Se han realizado ajustes sutiles en las mecánicas del encuentro.",
+        "Se recomienda llevar 40 jugadores para la pelea inicial."
+      ],
+      "seo_description": "Blizzard aclara que el encuentro con Onyxia en WoW: Forever tendrá cambios sutiles respecto al original."
+    },
+    "en": {
+      "tldr": [
+        "Onyxia will not be a 1:1 replica of the original 2004 encounter.",
+        "Subtle adjustments have been made to the encounter mechanics.",
+        "Bringing 40 players is recommended for the initial fight."
+      ],
+      "seo_description": "Blizzard clarifies that the Onyxia encounter in WoW: Forever will have subtle changes from the original."
+    }
   }
 };
