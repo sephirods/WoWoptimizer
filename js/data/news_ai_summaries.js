@@ -9401,5 +9401,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Blizzard clarifies that the Onyxia encounter in WoW: Forever will have subtle changes from the original."
     }
+  },
+  "wh-384095": {
+    "es": {
+      "tldr": [
+        "El botín mítico 9/6 regresa en el PTR del parche 12.2.",
+        "Los últimos dos jefes míticos, Echo de Archaedas y Xal'atath, ofrecen equipo de nivel 389.",
+        "Los cambios en la obtención de equipo han generado controversia entre los jugadores."
+      ],
+      "seo_description": "Descubre el regreso del botín mítico 9/6 en el PTR del parche 12.2 y su impacto en la comunidad."
+    },
+    "en": {
+      "tldr": [
+        "Myth 9/6 loot returns in Patch 12.2 PTR.",
+        "Last two Mythic bosses drop 389 gear: Echo of Archaedas and Xal'atath.",
+        "Gearing changes have sparked controversy among players."
+      ],
+      "seo_description": "Explore the return of Myth 9/6 loot in Patch 12.2 PTR and its impact on the community."
+    }
+  },
+  "wh-384056": {
+    "es": {
+      "tldr": [
+        "La Fortaleza de Faucesnegras es una nueva mazmora para niveles 55-60 en WoW: Forever.",
+        "Ofrece 7 jefes y 4 jefes raros potenciales con equipo previo a la banda.",
+        "Los jugadores deben ganar reputación con Timbermaw Hold para acceder a algunas misiones."
+      ],
+      "seo_description": "Explora la nueva mazmora Fortaleza de Faucesnegras en WoW: Forever y sus emocionantes recompensas."
+    },
+    "en": {
+      "tldr": [
+        "Blackmaw Hold is a new dungeon for levels 55-60 in WoW: Forever.",
+        "Features 7 bosses and 4 potential rare bosses with pre-raid BiS gear.",
+        "Players need Timbermaw Hold reputation to access some quests."
+      ],
+      "seo_description": "Explore the new Blackmaw Hold dungeon in WoW: Forever and its exciting rewards."
+    }
   }
 };
