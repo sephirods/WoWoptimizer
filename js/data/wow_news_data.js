@@ -2,6 +2,678 @@
 window.WOW_NEWS_DATABASE = {
   "blueTracker": [
     {
+      "id": "blizz-31171982",
+      "postId": 31171982,
+      "topicId": 2435830,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-04T00:37:13.047Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Game just deleted ALL my UI presets",
+        "es": "Game just deleted ALL my UI presets"
+      },
+      "summary": {
+        "en": "We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re...",
+        "es": "We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re continuing to dig into whether previously lost settings can be restored.</p>\n<p>We know it really sucks to lose your settings, and we’re sorry you’ve had to deal with this. Thanks for sticking with us while we investigate solutions.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re continuing to dig into whether previously lost settings can be restored.</p>\n<p>We know it really sucks to lose your settings, and we’re sorry you’ve had to deal with this. Thanks for sticking with us while we investigate solutions.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/game-just-deleted-all-my-ui-presets/2435830/173"
+    },
+    {
+      "id": "blizz-31171534",
+      "postId": 31171534,
+      "topicId": 2403040,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-04T00:06:30.650Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "WoW: Forever Hotfixes - December 3, 2026",
+        "es": "WoW: Forever Correcciones en Vivo - December 3, 2026"
+      },
+      "summary": {
+        "en": "December 3, 2026 \nClasses \n\nFixed an issue where Dire Maul Tribute buffs were persisting through death.\nPaladin\n\nRetribution\n\nFixed an issue where Eye for an Eye was dealing damage...",
+        "es": "December 3, 2026 \nClasses \n\nFixed an issue where Dire Maul Tribute buffs were persisting through death.\nPaladin\n\nRetribution\n\nFixed an issue where Eye for an Eye was dealing damage..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 3, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li>Fixed an issue where Dire Maul Tribute buffs were persisting through death.</li>\n<li><strong>Paladin</strong>\n<ul>\n<li><strong>Retribution</strong>\n<ul>\n<li>Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them.</li>\n<li>Fixed an issue where Eye for an Eye was dealing damage when the Paladin was critically healed by a Heal over Time effect.</li>\n<li>Fixed an issue where the Sanctified Judgements talent was restoring more Mana than intended when talented into Benediction.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Rogue</strong>\n<ul>\n<li><strong>Assassination</strong>\n<ul>\n<li>Fixed an issue where Relentless Strikes was being treated as if it were always 5/5.</li>\n</ul>\n</li>\n<li><strong>Subtlety</strong>\n<ul>\n<li>Fixed an issue where Shank’s cooldowns was not properly reset by Preparation.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Warlock</strong>\n<ul>\n<li><strong>Demonology</strong>\n<ul>\n<li>Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Stratholme</strong>\n<ul>\n<li>Baron Rivendare now opens the outer portcullis upon his death or reset.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Stormwind - A Stormwind Crier now informs players that great heroes of the Alliance have slain Rend Blackhand, cruel warchief of Blackrock’s Dark Horde, as Major Mattingly prepares to deliver news about a certain black dragon’s demise.</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue where the Discombobulator Ray was not dismounting targets.</li>\n</ul>\n<p><strong>Stranglethorn Fishing Extravaganza</strong></p>\n<ul>\n<li>Tastyfish schools now continue to spawn for the remainder of the event duration after all winners have been declared.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>“A Crumpled-Up Note” will no longer incorrectly drop for Horde players in Blackrock Depths.</li>\n</ul></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 3, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li>Fixed an issue where Dire Maul Tribute buffs were persisting through death.</li>\n<li><strong>PALADÍN</strong>\n<ul>\n<li><strong>Reprensión</strong>\n<ul>\n<li>Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them.</li>\n<li>Fixed an issue where Eye for an Eye was dealing damage when the Paladin was critically healed by a Heal over Time effect.</li>\n<li>Fixed an issue where the Sanctified Judgements talent was restoring more Mana than intended when talented into Benediction.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>PÍCARO</strong>\n<ul>\n<li><strong>Asesinato</strong>\n<ul>\n<li>Fixed an issue where Relentless Strikes was being treated as if it were always 5/5.</li>\n</ul>\n</li>\n<li><strong>Sutileza</strong>\n<ul>\n<li>Fixed an issue where Shank’s cooldowns was not properly reset by Preparation.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>BRUJO</strong>\n<ul>\n<li><strong>Demonología</strong>\n<ul>\n<li>Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Stratholme</strong>\n<ul>\n<li>Baron Rivendare now opens the outer portcullis upon his death or reset.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Stormwind - A Stormwind Crier now informs players that great heroes of the Alliance have slain Rend Blackhand, cruel warchief of Blackrock’s Dark Horde, as Major Mattingly prepares to deliver news about a certain black dragon’s demise.</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue where the Discombobulator Ray was not dismounting targets.</li>\n</ul>\n<p><strong>Stranglethorn Fishing Extravaganza</strong></p>\n<ul>\n<li>Tastyfish schools now continue to spawn for the remainder of the event duration after all winners have been declared.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>“A Crumpled-Up Note” will no longer incorrectly drop for Horde players in Blackrock Depths.</li>\n</ul></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18"
+    },
+    {
+      "id": "blizz-31167908",
+      "postId": 31167908,
+      "topicId": 2437911,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-03T20:00:25.286Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "World of Warcraft: Forever Raids Go Live December 9",
+        "es": "World of Warcraft: Forever Bandas Go Live December 9"
+      },
+      "summary": {
+        "en": "[World of Warcraft: Forever Raids Go Live December 9] Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Lear...",
+        "es": "[World of Warcraft: Forever Bandas Go Live December 9] Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Lea..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"World of Warcraft: Forever Raids Go Live December 9\" width=\"833\" height=\"468\"></a></p><p>Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24320506\">View Full Article</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"World of Warcraft: Forever Raids Go Live December 9\" width=\"833\" height=\"468\"></a></p><p>Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24320506\">View Full Article</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-raids-go-live-december-9/2437911/1"
+    },
+    {
+      "id": "blizz-31166674",
+      "postId": 31166674,
+      "topicId": 2437827,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Whimsickle (WoW Developer)",
+      "dateRaw": "2026-12-03T18:50:24.555Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Vixilath (Heroic)",
+        "es": "Feedback: Vixilath (Heroic)"
+      },
+      "summary": {
+        "en": "Hello, \nPlease share any feedback you have about your experience with Vixilath (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your raid...",
+        "es": "Hello, \nPlease share any feedback you have about your experience with Vixilath (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your Band..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with <strong>Vixilath (Heroic)</strong> in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with <strong>Vixilath (Heroic)</strong> in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-vixilath-heroic/2437827/1"
+    },
+    {
+      "id": "blizz-31166648",
+      "postId": 31166648,
+      "topicId": 2437826,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Whimsickle (WoW Developer)",
+      "dateRaw": "2026-12-03T18:49:00.009Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Forgewatcher Eccutus (Heroic)",
+        "es": "Feedback: Forgewatcher Eccutus (Heroic)"
+      },
+      "summary": {
+        "en": "Hello, \nPlease share any feedback you have about your experience with Forgewatcher Eccutus (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size ...",
+        "es": "Hello, \nPlease share any feedback you have about your experience with Forgewatcher Eccutus (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size ..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Forgewatcher Eccutus (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Forgewatcher Eccutus (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-forgewatcher-eccutus-heroic/2437826/1"
+    },
+    {
+      "id": "blizz-31166622",
+      "postId": 31166622,
+      "topicId": 2437821,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Whimsickle (WoW Developer)",
+      "dateRaw": "2026-12-03T18:47:30.902Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Keth'rezar, Oblivion's Grasp (Heroic)",
+        "es": "Feedback: Keth'rezar, Oblivion's Grasp (Heroic)"
+      },
+      "summary": {
+        "en": "Hello, \nPlease share any feedback you have about your experience with Keth’rezar, Oblivion’s Grasp (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), t...",
+        "es": "Hello, \nPlease share any feedback you have about your experience with Keth’rezar, Oblivion’s Grasp (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), t..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Keth’rezar, Oblivion’s Grasp (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Keth’rezar, Oblivion’s Grasp (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-kethrezar-oblivions-grasp-heroic/2437821/1"
+    },
+    {
+      "id": "blizz-31166592",
+      "postId": 31166592,
+      "topicId": 2437817,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Whimsickle (WoW Developer)",
+      "dateRaw": "2026-12-03T18:45:48.115Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Azhemoth (Heroic)",
+        "es": "Feedback: Azhemoth (Heroic)"
+      },
+      "summary": {
+        "en": "Hello, \nPlease share any feedback you have about your experience with Azhemoth (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your raid...",
+        "es": "Hello, \nPlease share any feedback you have about your experience with Azhemoth (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your Band..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with <strong>Azhemoth (Heroic)</strong> in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with <strong>Azhemoth (Heroic)</strong> in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-azhemoth-heroic/2437817/1"
+    },
+    {
+      "id": "blizz-31166315",
+      "postId": 31166315,
+      "topicId": 2437787,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Drahtz (WoW Developer)",
+      "dateRaw": "2026-12-03T18:30:05.577Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Non-Class-Set Item Rewards",
+        "es": "Feedback: Non-Class-Set Item Rewards"
+      },
+      "summary": {
+        "en": "Hello! \nPlease use this thread for any feedback or bugs related to non-class set item rewards such as trinkets or special items with additional effects (“cantrip” items). Many of t...",
+        "es": "Hello! \nPlease use this thread for any feedback or bugs related to non-class set item rewards such as trinkets or special items with additional effects (“cantrip” items). Many of t..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello!</p>\n<p>Please use this thread for any feedback or bugs related to non-class set item rewards such as trinkets or special items with additional effects (“cantrip” items). Many of these items can be found on Trinketaur in Stormwind and Orgrimmar.</p>\n<p>A few questions you might ask yourself as you try them out include:</p>\n<ul>\n<li>Is the tooltip’s description of the item’s effects reasonably clear?</li>\n<li>Is the item’s role clear?</li>\n<li>Does the item feel powerful and rewarding to use?</li>\n<li>Are any mechanics particularly clunky or unfun?</li>\n<li>Do the visual effects match your expectation of the fantasy? Do they distract from the rest of your gameplay?</li>\n</ul>\n<p>Please note that Fabled items will become available in a future PTR build.</p>\n<p>Feel free to share anything else that comes to mind, and thanks in advance for your feedback!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello!</p>\n<p>Please use this thread for any feedback or bugs related to non-class set item rewards such as trinkets or special items with additional effects (“cantrip” items). Many of these items can be found on Trinketaur in Stormwind and Orgrimmar.</p>\n<p>A few questions you might ask yourself as you try them out include:</p>\n<ul>\n<li>Is the tooltip’s description of the item’s effects reasonably clear?</li>\n<li>Is the item’s role clear?</li>\n<li>Does the item feel powerful and rewarding to use?</li>\n<li>Are any mechanics particularly clunky or unfun?</li>\n<li>Do the visual effects match your expectation of the fantasy? Do they distract from the rest of your gameplay?</li>\n</ul>\n<p>Please note that Fabled items will become available in a future PTR build.</p>\n<p>Feel free to share anything else that comes to mind, and thanks in advance for your feedback!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-non-class-set-item-rewards/2437787/1"
+    },
+    {
+      "id": "blizz-1239023",
+      "postId": 1239023,
+      "topicId": 81138,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-03T20:00:24.745Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre",
+        "es": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre"
+      },
+      "summary": {
+        "en": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf...",
+        "es": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/las-bandas-de-world-of-warcraft-forever-estar%C3%A1n-disponibles-el-10-de-diciembre/81138/1"
+    },
+    {
+      "id": "blizz-1239022",
+      "postId": 1239022,
+      "topicId": 81137,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-03T20:00:24.173Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre",
+        "es": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre"
+      },
+      "summary": {
+        "en": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf...",
+        "es": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/las-bandas-de-world-of-warcraft-forever-estar%C3%A1n-disponibles-el-10-de-diciembre/81137/1"
+    },
+    {
+      "id": "blizz-1239019",
+      "postId": 1239019,
+      "topicId": 81136,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-03T18:00:06.803Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero",
+        "es": "Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero"
+      },
+      "summary": {
+        "en": "[Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero] Kael&#39;thas planea invocar al señor demoníaco Kil&#39;jaeden en Azeroth, y el destino de Quel&#39;Danas d...",
+        "es": "[Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero] Kael&#39;thas planea invocar al señor demoníaco Kil&#39;jaeden en Azeroth, y el destino de Quel&#39;Danas d..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\" alt=\"Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero\" width=\"833\" height=\"468\"></a></p><p>Kael'thas planea invocar al señor demoníaco Kil'jaeden en Azeroth, y el destino de Quel'Danas descansa en una fuente sagrada de poder infinito. Prepárate para unirte a la Ofensiva Sol Devastado y hacerle frente en la Meseta de La Fuente del Sol. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316572\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\" alt=\"Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero\" width=\"833\" height=\"468\"></a></p><p>Kael'thas planea invocar al señor demoníaco Kil'jaeden en Azeroth, y el destino de Quel'Danas descansa en una fuente sagrada de poder infinito. Prepárate para unirte a la Ofensiva Sol Devastado y hacerle frente en la Meseta de La Fuente del Sol. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316572\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/aniversario-de-bcc-la-furia-de-la-fuente-del-sol-llega-el-15-de-enero/81136/1"
+    },
+    {
+      "id": "blizz-1238981",
+      "postId": 1238981,
+      "topicId": 81129,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-03T02:05:14.093Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Resumen de World of Warcraft: Midnight «Eclipse»",
+        "es": "Resumen de World of Warcraft: Midnight «Eclipse»"
+      },
+      "summary": {
+        "en": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M...",
+        "es": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81129/1"
+    },
+    {
+      "id": "blizz-1238932",
+      "postId": 1238932,
+      "topicId": 81125,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-02T16:45:02.621Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados",
+        "es": "Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados"
+      },
+      "summary": {
+        "en": "[Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados] Ahora que la actualización de contenido Eclipse está cada vez más cerca, queremos ...",
+        "es": "[Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados] Ahora que la actualización de contenido Eclipse está cada vez más cerca, queremos ..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\" alt=\"Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados\" width=\"833\" height=\"468\"></a></p><p>Ahora que la actualización de contenido Eclipse está cada vez más cerca, queremos aprovechar para repasar los cambios que hemos implementado en el sistema de recompensas de La maldición de Ula'tek y compartir algunos de nuestros próximos planes para la siguiente actualización de contenido importante. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316984\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\" alt=\"Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados\" width=\"833\" height=\"468\"></a></p><p>Ahora que la actualización de contenido Eclipse está cada vez más cerca, queremos aprovechar para repasar los cambios que hemos implementado en el sistema de recompensas de La maldición de Ula'tek y compartir algunos de nuestros próximos planes para la siguiente actualización de contenido importante. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316984\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/reflexiones-sobre-las-recompensas-de-la-temporada-2-de-midnight-y-pr%C3%B3ximos-cambios-relacionados/81125/1"
+    },
+    {
+      "id": "blizz-1238734",
+      "postId": 1238734,
+      "topicId": 81105,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-11-30T19:10:14.339Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo",
+        "es": "Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo"
+      },
+      "summary": {
+        "en": "[Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo] No te pierdas todos los cambios que llegarán con la actualización de contenido Midnight: Ecos del Núcle...",
+        "es": "[Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo] No te pierdas todos los cambios que llegarán con la actualización de contenido Midnight: Ecos del Núcle..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/77/77DW70BLYYSX1795554501725.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/77/77DW70BLYYSX1795554501725.png\" alt=\"Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo\" width=\"833\" height=\"468\"></a></p><p>No te pierdas todos los cambios que llegarán con la actualización de contenido Midnight: Ecos del Núcleo del Mundo. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24317868\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/77/77DW70BLYYSX1795554501725.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/77/77DW70BLYYSX1795554501725.png\" alt=\"Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo\" width=\"833\" height=\"468\"></a></p><p>No te pierdas todos los cambios que llegarán con la actualización de contenido Midnight: Ecos del Núcleo del Mundo. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24317868\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/notas-de-la-actualizaci%C3%B3n-de-contenido-midnight-ecos-del-n%C3%BAcleo-del-mundo/81105/1"
+    },
+    {
+      "id": "blizz-1238339",
+      "postId": 1238339,
+      "topicId": 81065,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-11-25T18:41:39.399Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…",
+        "es": "Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…"
+      },
+      "summary": {
+        "en": "[Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…] Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio e...",
+        "es": "[Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…] Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio e..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…\" width=\"833\" height=\"468\"></a></p><p>Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio especial. Esta semana también llega el cómic «La ascensión de los Al'Aketh», el puesto comercial de diciembre, el Drop de Twitch mrgluche adorable de espuma marina y el equipo de mito 2/6 en el laberinto de Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315647\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…\" width=\"833\" height=\"468\"></a></p><p>Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio especial. Esta semana también llega el cómic «La ascensión de los Al'Aketh», el puesto comercial de diciembre, el Drop de Twitch mrgluche adorable de espuma marina y el equipo de mito 2/6 en el laberinto de Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315647\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/esta-semana-en-wow-pase-de-celebraci%C3%B3n-de-wow-c%C3%B3mic-de-wow-forever-%C2%ABla-ascensi%C3%B3n-de-los%E2%80%A6/81065/1"
+    },
+    {
+      "id": "blizz-1238338",
+      "postId": 1238338,
+      "topicId": 81064,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-11-25T18:14:00.414Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Aprovecha World of Warcraft al máximo con el pase de celebración de WoW",
+        "es": "Aprovecha World of Warcraft al máximo con el pase de celebración de WoW"
+      },
+      "summary": {
+        "en": "[Aprovecha World of Warcraft al máximo con el pase de celebración de WoW] Como agradecimiento por el increíble lanzamiento de WoW Forever, vamos a ofrecer temporalmente un descuent...",
+        "es": "[Aprovecha World of Warcraft al máximo con el pase de celebración de WoW] Como agradecimiento por el increíble lanzamiento de WoW Forever, vamos a ofrecer temporalmente un descuent..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\" alt=\"Aprovecha World of Warcraft al máximo con el pase de celebración de WoW\" width=\"833\" height=\"468\"></a></p><p>Como agradecimiento por el increíble lanzamiento de WoW Forever, vamos a ofrecer temporalmente un descuento para un año de tiempo de juego. Los jugadores podrán realizar la compra del pase de celebración de WoW y abrir un portal hacia la aventura en todas las versiones del juego, que incluye el recién estrenado World of Warcraft: Forever. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315646\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\" alt=\"Aprovecha World of Warcraft al máximo con el pase de celebración de WoW\" width=\"833\" height=\"468\"></a></p><p>Como agradecimiento por el increíble lanzamiento de WoW Forever, vamos a ofrecer temporalmente un descuento para un año de tiempo de juego. Los jugadores podrán realizar la compra del pase de celebración de WoW y abrir un portal hacia la aventura en todas las versiones del juego, que incluye el recién estrenado World of Warcraft: Forever. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315646\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/aprovecha-world-of-warcraft-al-m%C3%A1ximo-con-el-pase-de-celebraci%C3%B3n-de-wow/81064/1"
+    },
+    {
+      "id": "blizz-6555451",
+      "postId": 6555451,
+      "topicId": 647619,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-04T00:39:50.870Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "UI Presets are gone",
+        "es": "UI Presets are gone"
+      },
+      "summary": {
+        "en": "We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re...",
+        "es": "We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re continuing to dig into whether previously lost settings can be restored.</p>\n<p>We know it really sucks to lose your settings, and we’re sorry you’ve had to deal with this. Thanks for sticking with us while we investigate solutions.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re continuing to dig into whether previously lost settings can be restored.</p>\n<p>We know it really sucks to lose your settings, and we’re sorry you’ve had to deal with this. Thanks for sticking with us while we investigate solutions.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/ui-presets-are-gone/647619/49"
+    },
+    {
+      "id": "blizz-6555412",
+      "postId": 6555412,
+      "topicId": 639885,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-04T00:07:49.538Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "WoW: Forever Hotfixes - December 3, 2026",
+        "es": "WoW: Forever Correcciones en Vivo - December 3, 2026"
+      },
+      "summary": {
+        "en": "December 3, 2026 \nClasses \n\nFixed an issue where Dire Maul Tribute buffs were persisting through death.\nPaladin\n\nRetribution\n\nFixed an issue where Eye for an Eye was dealing damage...",
+        "es": "December 3, 2026 \nClasses \n\nFixed an issue where Dire Maul Tribute buffs were persisting through death.\nPaladin\n\nRetribution\n\nFixed an issue where Eye for an Eye was dealing damage..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 3, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li>Fixed an issue where Dire Maul Tribute buffs were persisting through death.</li>\n<li><strong>Paladin</strong>\n<ul>\n<li><strong>Retribution</strong>\n<ul>\n<li>Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them.</li>\n<li>Fixed an issue where Eye for an Eye was dealing damage when the Paladin was critically healed by a Heal over Time effect.</li>\n<li>Fixed an issue where the Sanctified Judgements talent was restoring more Mana than intended when talented into Benediction.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Rogue</strong>\n<ul>\n<li><strong>Assassination</strong>\n<ul>\n<li>Fixed an issue where Relentless Strikes was being treated as if it were always 5/5.</li>\n</ul>\n</li>\n<li><strong>Subtlety</strong>\n<ul>\n<li>Fixed an issue where Shank’s cooldowns was not properly reset by Preparation.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Warlock</strong>\n<ul>\n<li><strong>Demonology</strong>\n<ul>\n<li>Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Stratholme</strong>\n<ul>\n<li>Baron Rivendare now opens the outer portcullis upon his death or reset.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Stormwind - A Stormwind Crier now informs players that great heroes of the Alliance have slain Rend Blackhand, cruel warchief of Blackrock’s Dark Horde, as Major Mattingly prepares to deliver news about a certain black dragon’s demise.</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue where the Discombobulator Ray was not dismounting targets.</li>\n</ul>\n<p><strong>Stranglethorn Fishing Extravaganza</strong></p>\n<ul>\n<li>Tastyfish schools now continue to spawn for the remainder of the event duration after all winners have been declared.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>“A Crumpled-Up Note” will no longer incorrectly drop for Horde players in Blackrock Depths.</li>\n</ul></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 3, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li>Fixed an issue where Dire Maul Tribute buffs were persisting through death.</li>\n<li><strong>PALADÍN</strong>\n<ul>\n<li><strong>Reprensión</strong>\n<ul>\n<li>Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them.</li>\n<li>Fixed an issue where Eye for an Eye was dealing damage when the Paladin was critically healed by a Heal over Time effect.</li>\n<li>Fixed an issue where the Sanctified Judgements talent was restoring more Mana than intended when talented into Benediction.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>PÍCARO</strong>\n<ul>\n<li><strong>Asesinato</strong>\n<ul>\n<li>Fixed an issue where Relentless Strikes was being treated as if it were always 5/5.</li>\n</ul>\n</li>\n<li><strong>Sutileza</strong>\n<ul>\n<li>Fixed an issue where Shank’s cooldowns was not properly reset by Preparation.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>BRUJO</strong>\n<ul>\n<li><strong>Demonología</strong>\n<ul>\n<li>Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Stratholme</strong>\n<ul>\n<li>Baron Rivendare now opens the outer portcullis upon his death or reset.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Stormwind - A Stormwind Crier now informs players that great heroes of the Alliance have slain Rend Blackhand, cruel warchief of Blackrock’s Dark Horde, as Major Mattingly prepares to deliver news about a certain black dragon’s demise.</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue where the Discombobulator Ray was not dismounting targets.</li>\n</ul>\n<p><strong>Stranglethorn Fishing Extravaganza</strong></p>\n<ul>\n<li>Tastyfish schools now continue to spawn for the remainder of the event duration after all winners have been declared.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>“A Crumpled-Up Note” will no longer incorrectly drop for Horde players in Blackrock Depths.</li>\n</ul></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/639885/17"
+    },
+    {
+      "id": "blizz-6554902",
+      "postId": 6554902,
+      "topicId": 647961,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-03T20:00:20.417Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "World of Warcraft: Forever Raids Go Live 9 December",
+        "es": "World of Warcraft: Forever Bandas Go Live 9 December"
+      },
+      "summary": {
+        "en": "[World of Warcraft: Forever Raids Go Live 9 December] Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on 9 December at 23:00 GMT globally. Learn ...",
+        "es": "[World of Warcraft: Forever Bandas Go Live 9 December] Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on 9 December at 23:00 GMT globally. Learn..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"World of Warcraft: Forever Raids Go Live 9 December\" width=\"833\" height=\"468\"></a></p><p>Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on 9 December at 23:00 GMT globally. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24320506\">View Full Article</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"World of Warcraft: Forever Raids Go Live 9 December\" width=\"833\" height=\"468\"></a></p><p>Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on 9 December at 23:00 GMT globally. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to enter Onyxia’s Lair. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24320506\">View Full Article</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-raids-go-live-9-december/647961/1"
+    },
+    {
+      "id": "blizz-6554728",
+      "postId": 6554728,
+      "topicId": 647950,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-03T18:57:54.240Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Vixilath (Heroic)",
+        "es": "Feedback: Vixilath (Heroic)"
+      },
+      "summary": {
+        "en": "Hello, \nPlease share any feedback you have about your experience with Feedback: Vixilath (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of...",
+        "es": "Hello, \nPlease share any feedback you have about your experience with Feedback: Vixilath (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with <strong>Feedback: Vixilath (Heroic)</strong> in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with <strong>Feedback: Vixilath (Heroic)</strong> in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-vixilath-heroic/647950/1"
+    },
+    {
+      "id": "blizz-6554726",
+      "postId": 6554726,
+      "topicId": 647948,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-03T18:57:29.961Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Forgewatcher Eccutus (Heroic)",
+        "es": "Feedback: Forgewatcher Eccutus (Heroic)"
+      },
+      "summary": {
+        "en": "Hello, \nPlease share any feedback you have about your experience with Feedback: Forgewatcher Eccutus (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild),...",
+        "es": "Hello, \nPlease share any feedback you have about your experience with Feedback: Forgewatcher Eccutus (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild),..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with <strong>Feedback: Forgewatcher Eccutus (Heroic)</strong> in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with <strong>Feedback: Forgewatcher Eccutus (Heroic)</strong> in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-forgewatcher-eccutus-heroic/647948/1"
+    },
+    {
+      "id": "blizz-6554724",
+      "postId": 6554724,
+      "topicId": 647947,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-03T18:56:49.200Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Keth’rezar, Oblivion’s Grasp (Heroic)",
+        "es": "Feedback: Keth’rezar, Oblivion’s Grasp (Heroic)"
+      },
+      "summary": {
+        "en": "Hello, \nPlease share any feedback you have about your experience with Keth’rezar, Oblivion’s Grasp (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), t...",
+        "es": "Hello, \nPlease share any feedback you have about your experience with Keth’rezar, Oblivion’s Grasp (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), t..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with <strong>Keth’rezar, Oblivion’s Grasp (Heroic)</strong> in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with <strong>Keth’rezar, Oblivion’s Grasp (Heroic)</strong> in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-keth%E2%80%99rezar-oblivion%E2%80%99s-grasp-heroic/647947/1"
+    },
+    {
+      "id": "blizz-6554723",
+      "postId": 6554723,
+      "topicId": 647946,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-03T18:54:07.541Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Azhemoth (Heroic)",
+        "es": "Feedback: Azhemoth (Heroic)"
+      },
+      "summary": {
+        "en": "Hello, \nPlease share any feedback you have about your experience with Azhemoth (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your raid...",
+        "es": "Hello, \nPlease share any feedback you have about your experience with Azhemoth (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your Band..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with <strong>Azhemoth (Heroic)</strong> in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with <strong>Azhemoth (Heroic)</strong> in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-azhemoth-heroic/647946/1"
+    },
+    {
+      "id": "blizz-6554706",
+      "postId": 6554706,
+      "topicId": 647942,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-03T18:42:29.408Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Non-Class-Set Item Rewards",
+        "es": "Feedback: Non-Class-Set Item Rewards"
+      },
+      "summary": {
+        "en": "Hello! \nPlease use this thread for any feedback or bugs related to non-class set item rewards such as trinkets or special items with additional effects (“cantrip” items). Many of t...",
+        "es": "Hello! \nPlease use this thread for any feedback or bugs related to non-class set item rewards such as trinkets or special items with additional effects (“cantrip” items). Many of t..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello!</p>\n<p>Please use this thread for any feedback or bugs related to non-class set item rewards such as trinkets or special items with additional effects (“cantrip” items). Many of these items can be found on Trinketaur in Stormwind and Orgrimmar.</p>\n<p>A few questions you might ask yourself as you try them out include:</p>\n<ul>\n<li>Is the tooltip’s description of the item’s effects reasonably clear?</li>\n<li>Is the item’s role clear?</li>\n<li>Does the item feel powerful and rewarding to use?</li>\n<li>Are any mechanics particularly clunky or unfun?</li>\n<li>Do the visual effects match your expectation of the fantasy? Do they distract from the rest of your gameplay?</li>\n</ul>\n<p>Please note that Fabled items will become available in a future PTR build.</p>\n<p>Feel free to share anything else that comes to mind, and thanks in advance for your feedback!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello!</p>\n<p>Please use this thread for any feedback or bugs related to non-class set item rewards such as trinkets or special items with additional effects (“cantrip” items). Many of these items can be found on Trinketaur in Stormwind and Orgrimmar.</p>\n<p>A few questions you might ask yourself as you try them out include:</p>\n<ul>\n<li>Is the tooltip’s description of the item’s effects reasonably clear?</li>\n<li>Is the item’s role clear?</li>\n<li>Does the item feel powerful and rewarding to use?</li>\n<li>Are any mechanics particularly clunky or unfun?</li>\n<li>Do the visual effects match your expectation of the fantasy? Do they distract from the rest of your gameplay?</li>\n</ul>\n<p>Please note that Fabled items will become available in a future PTR build.</p>\n<p>Feel free to share anything else that comes to mind, and thanks in advance for your feedback!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-non-class-set-item-rewards/647942/1"
+    },
+    {
       "id": "blizz-31158278",
       "postId": 31158278,
       "topicId": 2437078,
@@ -226,34 +898,6 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/reflecting-on-midnight-season-2-rewards-and-upcoming-reward-changes/2434761/1"
     },
     {
-      "id": "blizz-1238981",
-      "postId": 1238981,
-      "topicId": 81129,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-03T02:05:14.093Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Resumen de World of Warcraft: Midnight «Eclipse»",
-        "es": "Resumen de World of Warcraft: Midnight «Eclipse»"
-      },
-      "summary": {
-        "en": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M...",
-        "es": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81129/1"
-    },
-    {
       "id": "blizz-1238980",
       "postId": 1238980,
       "topicId": 81128,
@@ -280,118 +924,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81128/1"
-    },
-    {
-      "id": "blizz-1238932",
-      "postId": 1238932,
-      "topicId": 81125,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-02T16:45:02.621Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados",
-        "es": "Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados"
-      },
-      "summary": {
-        "en": "[Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados] Ahora que la actualización de contenido Eclipse está cada vez más cerca, queremos ...",
-        "es": "[Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados] Ahora que la actualización de contenido Eclipse está cada vez más cerca, queremos ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\" alt=\"Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados\" width=\"833\" height=\"468\"></a></p><p>Ahora que la actualización de contenido Eclipse está cada vez más cerca, queremos aprovechar para repasar los cambios que hemos implementado en el sistema de recompensas de La maldición de Ula'tek y compartir algunos de nuestros próximos planes para la siguiente actualización de contenido importante. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316984\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\" alt=\"Reflexiones sobre las recompensas de la temporada 2 de Midnight y próximos cambios relacionados\" width=\"833\" height=\"468\"></a></p><p>Ahora que la actualización de contenido Eclipse está cada vez más cerca, queremos aprovechar para repasar los cambios que hemos implementado en el sistema de recompensas de La maldición de Ula'tek y compartir algunos de nuestros próximos planes para la siguiente actualización de contenido importante. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316984\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/reflexiones-sobre-las-recompensas-de-la-temporada-2-de-midnight-y-pr%C3%B3ximos-cambios-relacionados/81125/1"
-    },
-    {
-      "id": "blizz-1238734",
-      "postId": 1238734,
-      "topicId": 81105,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-30T19:10:14.339Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo",
-        "es": "Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo"
-      },
-      "summary": {
-        "en": "[Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo] No te pierdas todos los cambios que llegarán con la actualización de contenido Midnight: Ecos del Núcle...",
-        "es": "[Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo] No te pierdas todos los cambios que llegarán con la actualización de contenido Midnight: Ecos del Núcle..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/77/77DW70BLYYSX1795554501725.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/77/77DW70BLYYSX1795554501725.png\" alt=\"Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo\" width=\"833\" height=\"468\"></a></p><p>No te pierdas todos los cambios que llegarán con la actualización de contenido Midnight: Ecos del Núcleo del Mundo. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24317868\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/77/77DW70BLYYSX1795554501725.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/77/77DW70BLYYSX1795554501725.png\" alt=\"Notas de la actualización de contenido Midnight: Ecos del Núcleo del Mundo\" width=\"833\" height=\"468\"></a></p><p>No te pierdas todos los cambios que llegarán con la actualización de contenido Midnight: Ecos del Núcleo del Mundo. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24317868\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/notas-de-la-actualizaci%C3%B3n-de-contenido-midnight-ecos-del-n%C3%BAcleo-del-mundo/81105/1"
-    },
-    {
-      "id": "blizz-1238339",
-      "postId": 1238339,
-      "topicId": 81065,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:41:39.399Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…",
-        "es": "Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…"
-      },
-      "summary": {
-        "en": "[Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…] Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio e...",
-        "es": "[Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…] Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio e..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…\" width=\"833\" height=\"468\"></a></p><p>Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio especial. Esta semana también llega el cómic «La ascensión de los Al'Aketh», el puesto comercial de diciembre, el Drop de Twitch mrgluche adorable de espuma marina y el equipo de mito 2/6 en el laberinto de Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315647\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…\" width=\"833\" height=\"468\"></a></p><p>Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio especial. Esta semana también llega el cómic «La ascensión de los Al'Aketh», el puesto comercial de diciembre, el Drop de Twitch mrgluche adorable de espuma marina y el equipo de mito 2/6 en el laberinto de Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315647\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/esta-semana-en-wow-pase-de-celebraci%C3%B3n-de-wow-c%C3%B3mic-de-wow-forever-%C2%ABla-ascensi%C3%B3n-de-los%E2%80%A6/81065/1"
-    },
-    {
-      "id": "blizz-1238338",
-      "postId": 1238338,
-      "topicId": 81064,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:14:00.414Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Aprovecha World of Warcraft al máximo con el pase de celebración de WoW",
-        "es": "Aprovecha World of Warcraft al máximo con el pase de celebración de WoW"
-      },
-      "summary": {
-        "en": "[Aprovecha World of Warcraft al máximo con el pase de celebración de WoW] Como agradecimiento por el increíble lanzamiento de WoW Forever, vamos a ofrecer temporalmente un descuent...",
-        "es": "[Aprovecha World of Warcraft al máximo con el pase de celebración de WoW] Como agradecimiento por el increíble lanzamiento de WoW Forever, vamos a ofrecer temporalmente un descuent..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\" alt=\"Aprovecha World of Warcraft al máximo con el pase de celebración de WoW\" width=\"833\" height=\"468\"></a></p><p>Como agradecimiento por el increíble lanzamiento de WoW Forever, vamos a ofrecer temporalmente un descuento para un año de tiempo de juego. Los jugadores podrán realizar la compra del pase de celebración de WoW y abrir un portal hacia la aventura en todas las versiones del juego, que incluye el recién estrenado World of Warcraft: Forever. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315646\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\" alt=\"Aprovecha World of Warcraft al máximo con el pase de celebración de WoW\" width=\"833\" height=\"468\"></a></p><p>Como agradecimiento por el increíble lanzamiento de WoW Forever, vamos a ofrecer temporalmente un descuento para un año de tiempo de juego. Los jugadores podrán realizar la compra del pase de celebración de WoW y abrir un portal hacia la aventura en todas las versiones del juego, que incluye el recién estrenado World of Warcraft: Forever. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315646\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/aprovecha-world-of-warcraft-al-m%C3%A1ximo-con-el-pase-de-celebraci%C3%B3n-de-wow/81064/1"
     },
     {
       "id": "blizz-1238337",
@@ -868,538 +1400,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/639885/15"
-    },
-    {
-      "id": "blizz-6534386",
-      "postId": 6534386,
-      "topicId": 645966,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-11-25T19:43:12.893Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Alterac Valley Adjustments - 25 November",
-        "es": "Alterac Valley Adjustments - 25 November"
-      },
-      "summary": {
-        "en": "We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivise a focus on the...",
-        "es": "We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivise a focus on the..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivise a focus on the objectives rather than rushing to kill the enemy faction’s General. The intent with these adjustments is for Honor gains to be relatively the same and reputation to be increased per match. Additionally, the difficulty of enemy creatures inside Alterac Valley has been lower than intended, so we’ve increased that, and we’ve made some adjustments to how the Warmasters/Marshals and Faction Generals behave to improve their sturdiness.</p>\n<h2><a name=\"p-6534386-player-versus-player-1\" class=\"anchor\" href=\"#p-6534386-player-versus-player-1\" aria-label=\"Heading link\"></a>Player versus Player</h2>\n<ul>\n<li><strong>Alterac Valley</strong>\n<ul>\n<li>Reputation and Honor from killing the enemy faction General has been significantly reduced. The reputation from objectives (Towers, Graveyards, and Mines) has been increased to compensate. Honor from these objectives has been slightly increased as a redistribution.</li>\n<li>Reputation from killing enemy NPCs has been increased.</li>\n<li>Damage and Health has been increased for all enemy creatures in Alterac Valley.</li>\n<li>Warmasters/Marshals will now leash if they leave their respective rooms, and they now aggro from further away.</li>\n<li>Generals and Warmasters/Marshals all are stronger if the objectives are present. This buff lasts for 20 minutes and starts with 4 stacks. Each objective taken removes a stack.</li>\n<li>Generals now deal more damage.</li>\n<li>Fixed a bug where some Generals were not as powerfully defensive as intended.</li>\n<li>Generals now have increased stealth detection.</li>\n</ul>\n</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivise a focus on the objectives rather than rushing to kill the enemy faction’s General. The intent with these adjustments is for Honor gains to be relatively the same and reputation to be increased per match. Additionally, the difficulty of enemy creatures inside Alterac Valley has been lower than intended, so we’ve increased that, and we’ve made some adjustments to how the Warmasters/Marshals and Faction Generals behave to improve their sturdiness.</p>\n<h2><a name=\"p-6534386-player-versus-player-1\" class=\"anchor\" href=\"#p-6534386-player-versus-player-1\" aria-label=\"Heading link\"></a>Player versus Player</h2>\n<ul>\n<li><strong>Alterac Valley</strong>\n<ul>\n<li>Reputation and Honor from killing the enemy faction General has been significantly reduced. The reputation from objectives (Towers, Graveyards, and Mines) has been increased to compensate. Honor from these objectives has been slightly increased as a redistribution.</li>\n<li>Reputation from killing enemy NPCs has been increased.</li>\n<li>Damage and Health has been increased for all enemy creatures in Alterac Valley.</li>\n<li>Warmasters/Marshals will now leash if they leave their respective rooms, and they now aggro from further away.</li>\n<li>Generals and Warmasters/Marshals all are stronger if the objectives are present. This buff lasts for 20 minutes and starts with 4 stacks. Each objective taken removes a stack.</li>\n<li>Generals now deal more damage.</li>\n<li>Fixed a bug where some Generals were not as powerfully defensive as intended.</li>\n<li>Generals now have increased stealth detection.</li>\n</ul>\n</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-25-november/645966/1"
-    },
-    {
-      "id": "blizz-31062986",
-      "postId": 31062986,
-      "topicId": 2429074,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-11-25T19:42:28.736Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Alterac Valley Adjustments - November 25",
-        "es": "Alterac Valley Adjustments - November 25"
-      },
-      "summary": {
-        "en": "We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the...",
-        "es": "We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the objectives rather than rushing to kill the enemy faction’s General. The intent with these adjustments is for Honor gains to be relatively the same and reputation to be increased per match. Additionally, the difficulty of enemy creatures inside Alterac Valley has been lower than intended, so we’ve increased that, and we’ve made some adjustments to how the Warmasters/Marshals and Faction Generals behave to improve their sturdiness.</p>\n<h2><a name=\"p-31062986-player-versus-player-1\" class=\"anchor\" href=\"#p-31062986-player-versus-player-1\" aria-label=\"Heading link\"></a>Player versus Player</h2>\n<ul>\n<li><strong>Alterac Valley</strong>\n<ul>\n<li>Reputation and Honor from killing the enemy faction General has been significantly reduced. The reputation from objectives (Towers, Graveyards, and Mines) has been increased to compensate. Honor from these objectives has been slightly increased as a redistribution.</li>\n<li>Reputation from killing enemy NPCs has been increased.</li>\n<li>Damage and Health has been increased for all enemy creatures in Alterac Valley.</li>\n<li>Warmasters/Marshals will now leash if they leave their respective rooms, and they now aggro from further away.</li>\n<li>Generals and Warmasters/Marshals all are stronger if the objectives are present. This buff lasts for 20 minutes and starts with 4 stacks. Each objective taken removes a stack.</li>\n<li>Generals now deal more damage.</li>\n<li>Fixed a bug where some Generals were not as powerfully defensive as intended.</li>\n<li>Generals now have increased stealth detection.</li>\n</ul>\n</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the objectives rather than rushing to kill the enemy faction’s General. The intent with these adjustments is for Honor gains to be relatively the same and reputation to be increased per match. Additionally, the difficulty of enemy creatures inside Alterac Valley has been lower than intended, so we’ve increased that, and we’ve made some adjustments to how the Warmasters/Marshals and Faction Generals behave to improve their sturdiness.</p>\n<h2><a name=\"p-31062986-player-versus-player-1\" class=\"anchor\" href=\"#p-31062986-player-versus-player-1\" aria-label=\"Heading link\"></a>Player versus Player</h2>\n<ul>\n<li><strong>Alterac Valley</strong>\n<ul>\n<li>Reputation and Honor from killing the enemy faction General has been significantly reduced. The reputation from objectives (Towers, Graveyards, and Mines) has been increased to compensate. Honor from these objectives has been slightly increased as a redistribution.</li>\n<li>Reputation from killing enemy NPCs has been increased.</li>\n<li>Damage and Health has been increased for all enemy creatures in Alterac Valley.</li>\n<li>Warmasters/Marshals will now leash if they leave their respective rooms, and they now aggro from further away.</li>\n<li>Generals and Warmasters/Marshals all are stronger if the objectives are present. This buff lasts for 20 minutes and starts with 4 stacks. Each objective taken removes a stack.</li>\n<li>Generals now deal more damage.</li>\n<li>Fixed a bug where some Generals were not as powerfully defensive as intended.</li>\n<li>Generals now have increased stealth detection.</li>\n</ul>\n</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074/1"
-    },
-    {
-      "id": "blizz-31062075",
-      "postId": 31062075,
-      "topicId": 2429017,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:40:39.509Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "WoW Celebration Pass, WoW Forever's \"Al'Aketh Rising\" Comic, December Trading Post, and More in WoW…",
-        "es": "WoW Celebración Pass, WoW Forever's \"Al'Aketh Rising\" Comic, December Trading Post, and More in WoW…"
-      },
-      "summary": {
-        "en": "[WoW Celebration Pass, WoW Forever&#39;s &quot;Al&#39;Aketh Rising&quot; Comic, December Trading Post, and More in WoW…] Celebrate World of Warcraft: Forever with 365 days of WoW G...",
-        "es": "[WoW Celebración Pass, WoW Forever&#39;s &quot;Al&#39;Aketh Rising&quot; Comic, December Trading Post, and More in WoW…] Celebrate World of Warcraft: Forever with 365 days of WoW G..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"WoW Celebration Pass, WoW Forever's &quot;Al'Aketh Rising&quot; Comic, December Trading Post, and More in WoW…\" width=\"833\" height=\"468\"></a></p><p>Celebrate World of Warcraft: Forever with 365 days of WoW Game Time at a special price. This week also brings the \"Al'Aketh Rising\" comic, the December Trading Post, a Cuddly Seafoam Grrgle Twitch Drop, and Mythic 2/6 gear in the Labyrinth of Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24315647\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"WoW Celebration Pass, WoW Forever's &quot;Al'Aketh Rising&quot; Comic, December Trading Post, and More in WoW…\" width=\"833\" height=\"468\"></a></p><p>Celebrate World of Warcraft: Forever with 365 days of WoW Game Time at a special price. This week also brings the \"Al'Aketh Rising\" comic, the December Trading Post, a Cuddly Seafoam Grrgle Twitch Drop, and Mythic 2/6 gear in the Labyrinth of Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24315647\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-celebration-pass-wow-forevers-alaketh-rising-comic-december-trading-post-and-more-in-wow%E2%80%A6/2429017/1"
-    },
-    {
-      "id": "blizz-31061969",
-      "postId": 31061969,
-      "topicId": 2429007,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-11-25T18:32:04.328Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Balance Druid Adjustments - November 25",
-        "es": "Balance Druid Adjustments - November 25"
-      },
-      "summary": {
-        "en": "With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. \nClasses\nDruid \n\nImproved Wrath i...",
-        "es": "With changes that are Ya Disponible, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. \nClasses\nDruid \n\nImproved Wr..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance.</p>\n<h2><a name=\"p-31061969-classes-1\" class=\"anchor\" href=\"#p-31061969-classes-1\" aria-label=\"Heading link\"></a>Classes</h2>\n<p><strong>Druid</strong></p>\n<ul>\n<li>Improved Wrath is now renamed Starlight Wrath.\n<ul>\n<li>Starlight Wrath also reduces the cast time of Starfire by 0.1/0.2/0.3/0.4/0.5 seconds.</li>\n</ul>\n</li>\n<li>Improved Moonfire is now renamed Moon and Stars.\n<ul>\n<li>Moon and Stars also grants Starfire a 50/100% chance not lose casting time when the Druid takes damage.</li>\n</ul>\n</li>\n<li>Improved Starfire reduced from to 2 points (was 5 points), and now grants 8/15% chance with 1/2 talent points. Druids with 3 or more points spent in this talent will have all their talent points reset and unspent.</li>\n<li>Eclipse now also increases the critical strike chance of Wrath by 7/13/20% at all times.</li>\n<li>Moonfury talent removed and replaced with Dreamstate.\n<ul>\n<li>Dreamstate grants the Druid 20/40/60/80/100% of the benefit of Innervate when casting Innervate on a target other than self.</li>\n</ul>\n</li>\n<li>Moonkin Form now also increases Arcane and Nature damage done by 10% while in that form.</li>\n</ul>\n<p>These changes are intended to reduce the number of points Balance Druids need to invest to make Starfire viable, to reduce the reliance on the Nature’s Focus talent in Restoration, improve the flow of abilities by increasing Wrath’s critical strike chance, and improve the feel of Moonkin Form by granting it a damage increase.</p>\n<p>Overall, Balance Druids should have more talent points free to take optional utility talents.</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Equilibrio.</p>\n<h2><a name=\"p-31061969-classes-1\" class=\"anchor\" href=\"#p-31061969-classes-1\" aria-label=\"Heading link\"></a>Classes</h2>\n<p><strong>DRUIDA</strong></p>\n<ul>\n<li>Improved Wrath ahora es renamed Starlight Wrath.\n<ul>\n<li>Starlight Wrath also reduces the cast time of Starfire by 0.1/0.2/0.3/0.4/0.5 seconds.</li>\n</ul>\n</li>\n<li>Improved Moonfire ahora es renamed Moon and Stars.\n<ul>\n<li>Moon and Stars also grants Starfire a 50/100% chance not lose casting time when the Druid takes damage.</li>\n</ul>\n</li>\n<li>Improved Starfire reduced from to 2 points (was 5 points), and now grants 8/15% chance with 1/2 talent points. Druids with 3 or more points spent in this talent will have all their talent points reset and unspent.</li>\n<li>Eclipse now also increases the critical strike chance of Wrath by 7/13/20% at all times.</li>\n<li>Moonfury talent removed and replaced with Dreamstate.\n<ul>\n<li>Dreamstate grants the Druid 20/40/60/80/100% of the benefit of Innervate when casting Innervate on a target other than self.</li>\n</ul>\n</li>\n<li>Moonkin Form now also increases Arcano and Nature damage done by 10% while in that form.</li>\n</ul>\n<p>These changes are intended to reduce the number of points Equilibrio Druids need to invest to make Starfire viable, to reduce the reliance on the Nature’s Focus talent in Restauración, improve the flow of abilities by increasing Wrath’s critical strike chance, and improve the feel of Moonkin Form by granting it a damage increase.</p>\n<p>Overall, Equilibrio Druids should have more talent points free to take optional utility talents.</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007/1"
-    },
-    {
-      "id": "blizz-31061756",
-      "postId": 31061756,
-      "topicId": 2428989,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:13:22.712Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Get More from World of Warcraft with the WoW Celebration Pass",
-        "es": "Get More from World of Warcraft with the WoW Celebración Pass"
-      },
-      "summary": {
-        "en": "[Get More from World of Warcraft with the WoW Celebration Pass] As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of g...",
-        "es": "[Get More from World of Warcraft with the WoW Celebración Pass] As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of g..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\" alt=\"Get More from World of Warcraft with the WoW Celebration Pass\" width=\"833\" height=\"468\"></a></p><p>As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of game time. Players can purchase the WoW Celebration Pass and open the portal to adventure in every version of the game, including the newly released World of Warcraft: Forever. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24315646\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\" alt=\"Get More from World of Warcraft with the WoW Celebration Pass\" width=\"833\" height=\"468\"></a></p><p>As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of game time. Players can purchase the WoW Celebration Pass and open the portal to adventure in every version of the game, including the newly released World of Warcraft: Forever. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24315646\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/get-more-from-world-of-warcraft-with-the-wow-celebration-pass/2428989/1"
-    },
-    {
-      "id": "blizz-31061588",
-      "postId": 31061588,
-      "topicId": 2428976,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:00:07.794Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!",
-        "es": "Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!"
-      },
-      "summary": {
-        "en": "[Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!] Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST unti...",
-        "es": "[Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!] Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST unti..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!\" width=\"833\" height=\"468\"></a></p><p>Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST until December 29 at 10:00 am PST to claim the Cuddly Seafoam Grrgle Housing decor item. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316570\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!\" width=\"833\" height=\"468\"></a></p><p>Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST until December 29 at 10:00 am PST to claim the Cuddly Seafoam Grrgle Housing decor item. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316570\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/twitch-drop-get-the-cuddly-seafoam-grrgle-housing-decor-item-december-1/2428976/1"
-    },
-    {
-      "id": "blizz-31061587",
-      "postId": 31061587,
-      "topicId": 2428975,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:00:07.538Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!",
-        "es": "Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!"
-      },
-      "summary": {
-        "en": "[Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!] Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST unti...",
-        "es": "[Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!] Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST unti..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!\" width=\"833\" height=\"468\"></a></p><p>Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST until December 29 at 10:00 am PST to claim the Cuddly Seafoam Grrgle Housing decor item. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316570\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item December 1!\" width=\"833\" height=\"468\"></a></p><p>Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from December 1 at 10:00 am PST until December 29 at 10:00 am PST to claim the Cuddly Seafoam Grrgle Housing decor item. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316570\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/twitch-drop-get-the-cuddly-seafoam-grrgle-housing-decor-item-december-1/2428975/1"
-    },
-    {
-      "id": "blizz-6534260",
-      "postId": 6534260,
-      "topicId": 645942,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:41:31.774Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "WoW Celebration Pass, WoW Forever's \"Al'Aketh Rising\" Comic, December Trading Post, and More in WoW…",
-        "es": "WoW Celebración Pass, WoW Forever's \"Al'Aketh Rising\" Comic, December Trading Post, and More in WoW…"
-      },
-      "summary": {
-        "en": "[WoW Celebration Pass, WoW Forever&#39;s &quot;Al&#39;Aketh Rising&quot; Comic, December Trading Post, and More in WoW…] Celebrate World of Warcraft: Forever with 365 days of WoW G...",
-        "es": "[WoW Celebración Pass, WoW Forever&#39;s &quot;Al&#39;Aketh Rising&quot; Comic, December Trading Post, and More in WoW…] Celebrate World of Warcraft: Forever with 365 days of WoW G..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"WoW Celebration Pass, WoW Forever's &quot;Al'Aketh Rising&quot; Comic, December Trading Post, and More in WoW…\" width=\"833\" height=\"468\"></a></p><p>Celebrate World of Warcraft: Forever with 365 days of WoW Game Time at a special price. This week also brings the \"Al'Aketh Rising\" comic, the December Trading Post, a Cuddly Seafoam Grrgle Twitch Drop, and Mythic 2/6 gear in the Labyrinth of Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24315647\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"WoW Celebration Pass, WoW Forever's &quot;Al'Aketh Rising&quot; Comic, December Trading Post, and More in WoW…\" width=\"833\" height=\"468\"></a></p><p>Celebrate World of Warcraft: Forever with 365 days of WoW Game Time at a special price. This week also brings the \"Al'Aketh Rising\" comic, the December Trading Post, a Cuddly Seafoam Grrgle Twitch Drop, and Mythic 2/6 gear in the Labyrinth of Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24315647\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/wow-celebration-pass-wow-forevers-alaketh-rising-comic-december-trading-post-and-more-in-wow%E2%80%A6/645942/1"
-    },
-    {
-      "id": "blizz-6534241",
-      "postId": 6534241,
-      "topicId": 645939,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-11-25T18:32:19.498Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Balance Druid Adjustments - 25 November",
-        "es": "Balance Druid Adjustments - 25 November"
-      },
-      "summary": {
-        "en": "With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. \nClasses\nDruid \n\nImproved Wrath i...",
-        "es": "With changes that are Ya Disponible, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. \nClasses\nDruid \n\nImproved Wr..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance.</p>\n<h2><a name=\"p-6534241-classes-1\" class=\"anchor\" href=\"#p-6534241-classes-1\" aria-label=\"Heading link\"></a>Classes</h2>\n<p><strong>Druid</strong></p>\n<ul>\n<li>Improved Wrath is now renamed Starlight Wrath.\n<ul>\n<li>Starlight Wrath also reduces the cast time of Starfire by 0.1/0.2/0.3/0.4/0.5 seconds.</li>\n</ul>\n</li>\n<li>Improved Moonfire is now renamed Moon and Stars.\n<ul>\n<li>Moon and Stars also grants Starfire a 50/100% chance not lose casting time when the Druid takes damage.</li>\n</ul>\n</li>\n<li>Improved Starfire reduced from to 2 points (was 5 points), and now grants 8/15% chance with 1/2 talent points. Druids with 3 or more points spent in this talent will have all their talent points reset and unspent.</li>\n<li>Eclipse now also increases the critical strike chance of Wrath by 7/13/20% at all times.</li>\n<li>Moonfury talent removed and replaced with Dreamstate.\n<ul>\n<li>Dreamstate grants the Druid 20/40/60/80/100% of the benefit of Innervate when casting Innervate on a target other than self.</li>\n</ul>\n</li>\n<li>Moonkin Form now also increases Arcane and Nature damage done by 10% while in that form.</li>\n</ul>\n<p>These changes are intended to reduce the number of points Balance Druids need to invest to make Starfire viable, to reduce the reliance on the Nature’s Focus talent in Restoration, improve the flow of abilities by increasing Wrath’s critical strike chance, and improve the feel of Moonkin Form by granting it a damage increase.</p>\n<p>Overall, Balance Druids should have more talent points free to take optional utility talents.</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Equilibrio.</p>\n<h2><a name=\"p-6534241-classes-1\" class=\"anchor\" href=\"#p-6534241-classes-1\" aria-label=\"Heading link\"></a>Classes</h2>\n<p><strong>DRUIDA</strong></p>\n<ul>\n<li>Improved Wrath ahora es renamed Starlight Wrath.\n<ul>\n<li>Starlight Wrath also reduces the cast time of Starfire by 0.1/0.2/0.3/0.4/0.5 seconds.</li>\n</ul>\n</li>\n<li>Improved Moonfire ahora es renamed Moon and Stars.\n<ul>\n<li>Moon and Stars also grants Starfire a 50/100% chance not lose casting time when the Druid takes damage.</li>\n</ul>\n</li>\n<li>Improved Starfire reduced from to 2 points (was 5 points), and now grants 8/15% chance with 1/2 talent points. Druids with 3 or more points spent in this talent will have all their talent points reset and unspent.</li>\n<li>Eclipse now also increases the critical strike chance of Wrath by 7/13/20% at all times.</li>\n<li>Moonfury talent removed and replaced with Dreamstate.\n<ul>\n<li>Dreamstate grants the Druid 20/40/60/80/100% of the benefit of Innervate when casting Innervate on a target other than self.</li>\n</ul>\n</li>\n<li>Moonkin Form now also increases Arcano and Nature damage done by 10% while in that form.</li>\n</ul>\n<p>These changes are intended to reduce the number of points Equilibrio Druids need to invest to make Starfire viable, to reduce the reliance on the Nature’s Focus talent in Restauración, improve the flow of abilities by increasing Wrath’s critical strike chance, and improve the feel of Moonkin Form by granting it a damage increase.</p>\n<p>Overall, Equilibrio Druids should have more talent points free to take optional utility talents.</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/balance-druid-adjustments-25-november/645939/1"
-    },
-    {
-      "id": "blizz-6534194",
-      "postId": 6534194,
-      "topicId": 645934,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:13:57.039Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Get More from World of Warcraft with the WoW Celebration Pass",
-        "es": "Get More from World of Warcraft with the WoW Celebración Pass"
-      },
-      "summary": {
-        "en": "[Get More from World of Warcraft with the WoW Celebration Pass] As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of g...",
-        "es": "[Get More from World of Warcraft with the WoW Celebración Pass] As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of g..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\" alt=\"Get More from World of Warcraft with the WoW Celebration Pass\" width=\"833\" height=\"468\"></a></p><p>As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of game time. Players can purchase the WoW Celebration Pass and open the portal to adventure in every version of the game, including the newly released World of Warcraft: Forever. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24315646\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/nn/NNJZQKWB11RB1795218977265.png\" alt=\"Get More from World of Warcraft with the WoW Celebration Pass\" width=\"833\" height=\"468\"></a></p><p>As a thank you for the incredible launch of WoW Forever, we’re offering a limited time discount for a full year of game time. Players can purchase the WoW Celebration Pass and open the portal to adventure in every version of the game, including the newly released World of Warcraft: Forever. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24315646\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/get-more-from-world-of-warcraft-with-the-wow-celebration-pass/645934/1"
-    },
-    {
-      "id": "blizz-6534157",
-      "postId": 6534157,
-      "topicId": 645928,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:00:08.568Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item 1 December!",
-        "es": "Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item 1 December!"
-      },
-      "summary": {
-        "en": "[Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item 1 December!] Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from 1 December at 18:00 GMT until 2...",
-        "es": "[Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item 1 December!] Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from 1 December at 18:00 GMT until 2..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item 1 December!\" width=\"833\" height=\"468\"></a></p><p>Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from 1 December at 18:00 GMT until 29 December at 18:00 GMT to claim the Cuddly Seafoam Grrgle Housing decor item. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24316570\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"Twitch Drop: Get the Cuddly Seafoam Grrgle Housing Decor Item 1 December!\" width=\"833\" height=\"468\"></a></p><p>Watch 4 hours of any eligible World of Warcraft stream on Twitch.tv from 1 December at 18:00 GMT until 29 December at 18:00 GMT to claim the Cuddly Seafoam Grrgle Housing decor item. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24316570\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/twitch-drop-get-the-cuddly-seafoam-grrgle-housing-decor-item-1-december/645928/1"
-    },
-    {
-      "id": "blizz-6532275",
-      "postId": 6532275,
-      "topicId": 635623,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Linxy (Community Manager)",
-      "dateRaw": "2026-11-25T00:35:47.941Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "World of Warcraft: Midnight Hotfixes - 24 November",
-        "es": "World of Warcraft: Midnight Correcciones en Vivo - 24 November"
-      },
-      "summary": {
-        "en": "November 24, 2026 \nItems \n\n\nAscendant Venomstones will now drop in greater quantities depending on content difficulty. More details about this change will be shared in an upcoming ...",
-        "es": "November 24, 2026 \nItems \n\n\nAscendant Venomstones will now drop in greater quantities depending on content difficulty. More details about this change will be shared in an upcoming ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 24, 2026</strong></p>\n<p><strong>Items</strong></p>\n<ul>\n<li>\n<p>Ascendant Venomstones will now drop in greater quantities depending on content difficulty. More details about this change will be shared in an upcoming article.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th style=\"text-align:left\"><strong>Content Type</strong></th>\n<th style=\"text-align:left\"><strong>Ascendant Venomstone Quantity</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Mythic Raid Bosses</td>\n<td style=\"text-align:left\">4</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Heroic Raid Bosses</td>\n<td style=\"text-align:left\">2</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+10)</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+14)</td>\n<td style=\"text-align:left\">2</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+18)</td>\n<td style=\"text-align:left\">3</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Delve Bountiful Coffers (Tier 11)</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Nightmare Prey Equipment Caches</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n</tbody>\n</table>\n</div></li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 24, 2026</strong></p>\n<p><strong>Items</strong></p>\n<ul>\n<li>\n<p>Ascendant Venomstones will now drop in greater quantities depending on content difficulty. More details about this change will be shared in an upcoming article.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th style=\"text-align:left\"><strong>Content Type</strong></th>\n<th style=\"text-align:left\"><strong>Ascendant Venomstone Quantity</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Mythic Raid Bosses</td>\n<td style=\"text-align:left\">4</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Heroic Raid Bosses</td>\n<td style=\"text-align:left\">2</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+10)</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+14)</td>\n<td style=\"text-align:left\">2</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+18)</td>\n<td style=\"text-align:left\">3</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Delve Bountiful Coffers (Tier 11)</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Nightmare Prey Equipment Caches</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n</tbody>\n</table>\n</div></li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-24-november/635623/34"
-    },
-    {
-      "id": "blizz-31053351",
-      "postId": 31053351,
-      "topicId": 2382684,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Linxy (Community Manager)",
-      "dateRaw": "2026-11-25T00:35:15.046Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "World of Warcraft: Midnight Hotfixes - November 24",
-        "es": "World of Warcraft: Midnight Correcciones en Vivo - November 24"
-      },
-      "summary": {
-        "en": "November 24, 2026 \nItems \n\n\nAscendant Venomstones will now drop in greater quantities depending on content difficulty. More details about this change will be shared in an upcoming ...",
-        "es": "November 24, 2026 \nItems \n\n\nAscendant Venomstones will now drop in greater quantities depending on content difficulty. More details about this change will be shared in an upcoming ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 24, 2026</strong></p>\n<p><strong>Items</strong></p>\n<ul>\n<li>\n<p>Ascendant Venomstones will now drop in greater quantities depending on content difficulty. More details about this change will be shared in an upcoming article.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th style=\"text-align:left\"><strong>Content Type</strong></th>\n<th style=\"text-align:left\"><strong>Ascendant Venomstone Quantity</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Mythic Raid Bosses</td>\n<td style=\"text-align:left\">4</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Heroic Raid Bosses</td>\n<td style=\"text-align:left\">2</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+10)</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+14)</td>\n<td style=\"text-align:left\">2</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+18)</td>\n<td style=\"text-align:left\">3</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Delve Bountiful Coffers (Tier 11)</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Nightmare Prey Equipment Caches</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n</tbody>\n</table>\n</div></li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 24, 2026</strong></p>\n<p><strong>Items</strong></p>\n<ul>\n<li>\n<p>Ascendant Venomstones will now drop in greater quantities depending on content difficulty. More details about this change will be shared in an upcoming article.</p>\n<div class=\"md-table\">\n<table>\n<thead>\n<tr>\n<th style=\"text-align:left\"><strong>Content Type</strong></th>\n<th style=\"text-align:left\"><strong>Ascendant Venomstone Quantity</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"text-align:left\">Mythic Raid Bosses</td>\n<td style=\"text-align:left\">4</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Heroic Raid Bosses</td>\n<td style=\"text-align:left\">2</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+10)</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+14)</td>\n<td style=\"text-align:left\">2</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Mythic Keystone Dungeon (+18)</td>\n<td style=\"text-align:left\">3</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Delve Bountiful Coffers (Tier 11)</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n<tr>\n<td style=\"text-align:left\">Nightmare Prey Equipment Caches</td>\n<td style=\"text-align:left\">1</td>\n</tr>\n</tbody>\n</table>\n</div></li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-november-24/2382684/175"
-    },
-    {
-      "id": "blizz-1237484",
-      "postId": 1237484,
-      "topicId": 80957,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-17T18:00:10.180Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Midnight: Ecos del Núcleo del Mundo estará disponible el 2 de diciembre",
-        "es": "Midnight: Ecos del Núcleo del Mundo estará disponible el 2 de diciembre"
-      },
-      "summary": {
-        "en": "[Midnight: Ecos del Núcleo del Mundo estará disponible el 2 de diciembre] La historia de Azeroth aguarda bajo la Vía del Núcleo. Vuelve a Dornogal, afronta los macabros relatos del...",
-        "es": "[Midnight: Ecos del Núcleo del Mundo estará disponible el 2 de diciembre] La historia de Azeroth aguarda bajo la Vía del Núcleo. Vuelve a Dornogal, afronta los macabros relatos del..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/qt/QT4VNJYOTJO61794603658091.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/qt/QT4VNJYOTJO61794603658091.png\" alt=\"Midnight: Ecos del Núcleo del Mundo estará disponible el 2 de diciembre\" width=\"833\" height=\"468\"></a></p><p>La historia de Azeroth aguarda bajo la Vía del Núcleo. Vuelve a Dornogal, afronta los macabros relatos del narrador en Historias de leyenda y da un Paseo por la historia a través de los acontecimientos que han dado forma a Azeroth con Li Li Cerveza de Trueno. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24317679\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/qt/QT4VNJYOTJO61794603658091.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/qt/QT4VNJYOTJO61794603658091.png\" alt=\"Midnight: Ecos del Núcleo del Mundo estará disponible el 2 de diciembre\" width=\"833\" height=\"468\"></a></p><p>La historia de Azeroth aguarda bajo la Vía del Núcleo. Vuelve a Dornogal, afronta los macabros relatos del narrador en Historias de leyenda y da un Paseo por la historia a través de los acontecimientos que han dado forma a Azeroth con Li Li Cerveza de Trueno. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24317679\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/midnight-ecos-del-n%C3%BAcleo-del-mundo-estar%C3%A1-disponible-el-2-de-diciembre/80957/1"
-    },
-    {
-      "id": "blizz-6531548",
-      "postId": 6531548,
-      "topicId": 645664,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-24T18:03:25.317Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”",
-        "es": "Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”"
-      },
-      "summary": {
-        "en": "[Don’t Miss the World of Warcraft: Forever Comic, “Al&#39;Aketh Rising”] Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing thr...",
-        "es": "[Don’t Miss the World of Warcraft: Forever Comic, “Al&#39;Aketh Rising”] Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing thr..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\" alt=\"Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”\" width=\"833\" height=\"468\"></a></p><p>Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing threat. To find out why, she plays along, but quickly finds herself overwhelmed by hidden agendas and fanatic devotion. And in a land ruled by wind, blind devotion can become a storm. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24317680\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\" alt=\"Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”\" width=\"833\" height=\"468\"></a></p><p>Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing threat. To find out why, she plays along, but quickly finds herself overwhelmed by hidden agendas and fanatic devotion. And in a land ruled by wind, blind devotion can become a storm. </p><p><a href=\"https://worldofwarcraft.com/en-gb/news/24317680\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/don%E2%80%99t-miss-the-world-of-warcraft-forever-comic-%E2%80%9Calaketh-rising%E2%80%9D/645664/1"
-    },
-    {
-      "id": "blizz-31047605",
-      "postId": 31047605,
-      "topicId": 2427978,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-24T18:03:28.309Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”",
-        "es": "Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”"
-      },
-      "summary": {
-        "en": "[Don’t Miss the World of Warcraft: Forever Comic, “Al&#39;Aketh Rising”] Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing thr...",
-        "es": "[Don’t Miss the World of Warcraft: Forever Comic, “Al&#39;Aketh Rising”] Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing thr..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\" alt=\"Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”\" width=\"833\" height=\"468\"></a></p><p>Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing threat. To find out why, she plays along, but quickly finds herself overwhelmed by hidden agendas and fanatic devotion. And in a land ruled by wind, blind devotion can become a storm. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24317680\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\" alt=\"Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”\" width=\"833\" height=\"468\"></a></p><p>Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing threat. To find out why, she plays along, but quickly finds herself overwhelmed by hidden agendas and fanatic devotion. And in a land ruled by wind, blind devotion can become a storm. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24317680\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/don%E2%80%99t-miss-the-world-of-warcraft-forever-comic-%E2%80%9Calaketh-rising%E2%80%9D/2427978/1"
-    },
-    {
-      "id": "blizz-6529860",
-      "postId": 6529860,
-      "topicId": 639885,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-11-24T02:07:58.856Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "WoW: Forever Hotfixes - November 23, 2026",
-        "es": "WoW: Forever Correcciones en Vivo - November 23, 2026"
-      },
-      "summary": {
-        "en": "November 23, 2026 \nClasses \n\nDruid\n\nThe 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds.\n\n\nPriest\n\nMind Vision should no l...",
-        "es": "November 23, 2026 \nClasses \n\nDruid\n\nThe 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds.\n\n\nPriest\n\nMind Vision should no l..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 23, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>Druid</strong>\n<ul>\n<li>The 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds.</li>\n</ul>\n</li>\n<li><strong>Priest</strong>\n<ul>\n<li>Mind Vision should no longer proc effects.</li>\n<li><strong>Shadow</strong>\n<ul>\n<li>Fixed an issue where Dark Inspiration was not granting the correct amount of %Spirit increase if Mind Flay was used to activate it.</li>\n<li>Fixed an issue where Chastise was not usable in Shadowform.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Warlock</strong>\n<ul>\n<li><strong>Destruction</strong>\n<ul>\n<li>Fixed an issue where Intensity was not working on Incinerate.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Warrior</strong>\n<ul>\n<li>Fixed an issue where players could have and use Mortal Strike from their spellbook, even without the Mortal Strike talent. This does not remove it from their spellbook but prevents it from being used without the talent point spent.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Uldaman</strong>\n<ul>\n<li>The Obsidian Sentinel drops loot as intended.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>The Filcher’s Cowl no longer has a level requirement.</li>\n</ul>\n<p><strong>Professions</strong></p>\n<ul>\n<li><strong>Cooking</strong>\n<ul>\n<li>Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder, and Clam Linguine each now offer the correct Well Fed bonuses and have been recategorized in the recipe list under “Stamina Food”.</li>\n<li>Murloc Fin Soup has had its recovery and Well-Fed amounts increased to the next tier of food, bringing it closer to other food of that level.</li>\n</ul>\n</li>\n<li><strong>Engineering</strong>\n<ul>\n<li>Fixed a bug that caused Goblin Engineer’s Renewal Gift and Gnome Engineer’s Renewal Gift to appear as broken, unusable question marks in the inventory.</li>\n<li>Fixed a bug that prevented “The Mortar: Reloaded” recipe from being learned upon learning the “Goblin Mortar” recipe.</li>\n</ul>\n</li>\n<li><strong>Leatherworking</strong>\n<ul>\n<li>Fixed a bug that prevented Pattern: Centaur Hoofwarmers from being learnable.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Riverglades - Dunston Willis once again runs near the end of the escort “Dunston Checks Out.”</li>\n<li>Wetlands - After further study, the quest “For Further Study” now has rewards.</li>\n<li>Wetlands - The quest “Uncovering the Past” now rewards Ironforge reputation.</li>\n<li>Wetlands - The quest “Gleaning Our Future” now rewards Ironforge reputation.</li>\n</ul>\n<p><strong>Races</strong></p>\n<ul>\n<li>Fixed an issue where Wisp Form could be applied to players while they were alive.</li>\n</ul>\n<p><strong>Spells</strong></p>\n<ul>\n<li>Fixed an issue where a few spells and abilities were causing more weapon procs than intended.</li>\n<li>Fixed an issue where World Buffs would fall off when changing areas. They will still fall off when entering raid instances.</li>\n<li>Fixed an issue where Fengus’ Ferocity was granting twice as much Spell Power as intended.</li>\n<li>Fixed an issue where Darkmoon Faire buffs were granting twice as much power as intended.</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 23, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>DRUIDA</strong>\n<ul>\n<li>The 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds.</li>\n</ul>\n</li>\n<li><strong>SACERDOTE</strong>\n<ul>\n<li>Mind Vision should no longer proc effects.</li>\n<li><strong>Sombras</strong>\n<ul>\n<li>Fixed an issue where Dark Inspiration was not granting the correct amount of %Spirit increase if Mind Flay was used to activate it.</li>\n<li>Fixed an issue where Chastise was not usable in Shadowform.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>BRUJO</strong>\n<ul>\n<li><strong>Destrucción</strong>\n<ul>\n<li>Fixed an issue where Intensity was not working on Incinerate.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>GUERRERO</strong>\n<ul>\n<li>Fixed an issue where players could have and use Mortal Strike from their spellbook, even without the Mortal Strike talent. This does not remove it from their spellbook but prevents it from being used without the talent point spent.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Uldaman</strong>\n<ul>\n<li>The Obsidian Sentinel drops loot as intended.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>The Filcher’s Cowl no longer has a level requirement.</li>\n</ul>\n<p><strong>Professions</strong></p>\n<ul>\n<li><strong>Cooking</strong>\n<ul>\n<li>Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder, and Clam Linguine each now offer the correct Well Fed bonuses and have been recategorized in the recipe list under “Stamina Food”.</li>\n<li>Murloc Fin Soup has had its recovery and Well-Fed amounts increased to the next tier of food, bringing it closer to other food of that level.</li>\n</ul>\n</li>\n<li><strong>Engineering</strong>\n<ul>\n<li>Fixed a bug that caused Goblin Engineer’s Renewal Gift and Gnome Engineer’s Renewal Gift to appear as broken, unusable question marks in the inventory.</li>\n<li>Fixed a bug that prevented “The Mortar: Reloaded” recipe from being learned upon learning the “Goblin Mortar” recipe.</li>\n</ul>\n</li>\n<li><strong>Leatherworking</strong>\n<ul>\n<li>Fixed a bug that prevented Pattern: Centaur Hoofwarmers from being learnable.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Riverglades - Dunston Willis once again runs near the end of the escort “Dunston Checks Out.”</li>\n<li>Wetlands - After further study, the quest “For Further Study” now has rewards.</li>\n<li>Wetlands - The quest “Uncovering the Past” now rewards Ironforge reputation.</li>\n<li>Wetlands - The quest “Gleaning Our Future” now rewards Ironforge reputation.</li>\n</ul>\n<p><strong>Races</strong></p>\n<ul>\n<li>Fixed an issue where Wisp Form could be applied to players while they were alive.</li>\n</ul>\n<p><strong>Spells</strong></p>\n<ul>\n<li>Fixed an issue where a few spells and abilities were causing more weapon procs than intended.</li>\n<li>Fixed an issue where World Buffs would fall off when changing areas. They will still fall off when entering raid instances.</li>\n<li>Fixed an issue where Fengus’ Ferocity was granting twice as much Spell Power as intended.</li>\n<li>Fixed an issue where Darkmoon Faire buffs were granting twice as much power as intended.</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/639885/14"
-    },
-    {
-      "id": "blizz-31039019",
-      "postId": 31039019,
-      "topicId": 2403040,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-11-24T02:06:52.713Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "WoW: Forever Hotfixes - November 23, 2026",
-        "es": "WoW: Forever Correcciones en Vivo - November 23, 2026"
-      },
-      "summary": {
-        "en": "November 23, 2026 \nClasses \n\nDruid\n\nThe 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds.\n\n\nPriest\n\nMind Vision should no l...",
-        "es": "November 23, 2026 \nClasses \n\nDruid\n\nThe 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds.\n\n\nPriest\n\nMind Vision should no l..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 23, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>Druid</strong>\n<ul>\n<li>The 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds.</li>\n</ul>\n</li>\n<li><strong>Priest</strong>\n<ul>\n<li>Mind Vision should no longer proc effects.</li>\n<li><strong>Shadow</strong>\n<ul>\n<li>Fixed an issue where Dark Inspiration was not granting the correct amount of %Spirit increase if Mind Flay was used to activate it.</li>\n<li>Fixed an issue where Chastise was not usable in Shadowform.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Warlock</strong>\n<ul>\n<li><strong>Destruction</strong>\n<ul>\n<li>Fixed an issue where Intensity was not working on Incinerate.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Warrior</strong>\n<ul>\n<li>Fixed an issue where players could have and use Mortal Strike from their spellbook, even without the Mortal Strike talent. This does not remove it from their spellbook but prevents it from being used without the talent point spent.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Uldaman</strong>\n<ul>\n<li>The Obsidian Sentinel drops loot as intended.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>The Filcher’s Cowl no longer has a level requirement.</li>\n</ul>\n<p><strong>Professions</strong></p>\n<ul>\n<li><strong>Cooking</strong>\n<ul>\n<li>Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder, and Clam Linguine each now offer the correct Well Fed bonuses and have been recategorized in the recipe list under “Stamina Food”.</li>\n<li>Murloc Fin Soup has had its recovery and Well-Fed amounts increased to the next tier of food, bringing it closer to other food of that level.</li>\n</ul>\n</li>\n<li><strong>Engineering</strong>\n<ul>\n<li>Fixed a bug that caused Goblin Engineer’s Renewal Gift and Gnome Engineer’s Renewal Gift to appear as broken, unusable question marks in the inventory.</li>\n<li>Fixed a bug that prevented “The Mortar: Reloaded” recipe from being learned upon learning the “Goblin Mortar” recipe.</li>\n</ul>\n</li>\n<li><strong>Leatherworking</strong>\n<ul>\n<li>Fixed a bug that prevented Pattern: Centaur Hoofwarmers from being learnable.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Riverglades - Dunston Willis once again runs near the end of the escort “Dunston Checks Out.”</li>\n<li>Wetlands - After further study, the quest “For Further Study” now has rewards.</li>\n<li>Wetlands - The quest “Uncovering the Past” now rewards Ironforge reputation.</li>\n<li>Wetlands - The quest “Gleaning Our Future” now rewards Ironforge reputation.</li>\n</ul>\n<p><strong>Races</strong></p>\n<ul>\n<li>Fixed an issue where Wisp Form could be applied to players while they were alive.</li>\n</ul>\n<p><strong>Spells</strong></p>\n<ul>\n<li>Fixed an issue where a few spells and abilities were causing more weapon procs than intended.</li>\n<li>Fixed an issue where World Buffs would fall off when changing areas. They will still fall off when entering raid instances.</li>\n<li>Fixed an issue where Fengus’ Ferocity was granting twice as much Spell Power as intended.</li>\n<li>Fixed an issue where Darkmoon Faire buffs were granting twice as much power as intended.</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 23, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>DRUIDA</strong>\n<ul>\n<li>The 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds.</li>\n</ul>\n</li>\n<li><strong>SACERDOTE</strong>\n<ul>\n<li>Mind Vision should no longer proc effects.</li>\n<li><strong>Sombras</strong>\n<ul>\n<li>Fixed an issue where Dark Inspiration was not granting the correct amount of %Spirit increase if Mind Flay was used to activate it.</li>\n<li>Fixed an issue where Chastise was not usable in Shadowform.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>BRUJO</strong>\n<ul>\n<li><strong>Destrucción</strong>\n<ul>\n<li>Fixed an issue where Intensity was not working on Incinerate.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>GUERRERO</strong>\n<ul>\n<li>Fixed an issue where players could have and use Mortal Strike from their spellbook, even without the Mortal Strike talent. This does not remove it from their spellbook but prevents it from being used without the talent point spent.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Uldaman</strong>\n<ul>\n<li>The Obsidian Sentinel drops loot as intended.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>The Filcher’s Cowl no longer has a level requirement.</li>\n</ul>\n<p><strong>Professions</strong></p>\n<ul>\n<li><strong>Cooking</strong>\n<ul>\n<li>Boiled Clams, Clam Chowder, Goblin Deviled Clams, Giant Clam Scorcho, Undermine Clam Chowder, and Clam Linguine each now offer the correct Well Fed bonuses and have been recategorized in the recipe list under “Stamina Food”.</li>\n<li>Murloc Fin Soup has had its recovery and Well-Fed amounts increased to the next tier of food, bringing it closer to other food of that level.</li>\n</ul>\n</li>\n<li><strong>Engineering</strong>\n<ul>\n<li>Fixed a bug that caused Goblin Engineer’s Renewal Gift and Gnome Engineer’s Renewal Gift to appear as broken, unusable question marks in the inventory.</li>\n<li>Fixed a bug that prevented “The Mortar: Reloaded” recipe from being learned upon learning the “Goblin Mortar” recipe.</li>\n</ul>\n</li>\n<li><strong>Leatherworking</strong>\n<ul>\n<li>Fixed a bug that prevented Pattern: Centaur Hoofwarmers from being learnable.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Riverglades - Dunston Willis once again runs near the end of the escort “Dunston Checks Out.”</li>\n<li>Wetlands - After further study, the quest “For Further Study” now has rewards.</li>\n<li>Wetlands - The quest “Uncovering the Past” now rewards Ironforge reputation.</li>\n<li>Wetlands - The quest “Gleaning Our Future” now rewards Ironforge reputation.</li>\n</ul>\n<p><strong>Races</strong></p>\n<ul>\n<li>Fixed an issue where Wisp Form could be applied to players while they were alive.</li>\n</ul>\n<p><strong>Spells</strong></p>\n<ul>\n<li>Fixed an issue where a few spells and abilities were causing more weapon procs than intended.</li>\n<li>Fixed an issue where World Buffs would fall off when changing areas. They will still fall off when entering raid instances.</li>\n<li>Fixed an issue where Fengus’ Ferocity was granting twice as much Spell Power as intended.</li>\n<li>Fixed an issue where Darkmoon Faire buffs were granting twice as much power as intended.</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/15"
-    },
-    {
-      "id": "blizz-31002979",
-      "postId": 31002979,
-      "topicId": 2403040,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-11-21T00:18:29.701Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "WoW: Forever Hotfixes - November 23, 2026",
-        "es": "WoW: Forever Correcciones en Vivo - November 23, 2026"
-      },
-      "summary": {
-        "en": "November 20, 2026 \nClasses \n\nRogue\n\nCombat\n\nBlade Flurry will now correctly cause Shank’s damage to hit an additional target.\n\n\n\n\nWarlock\n\nDemonology\n\nFixed a bug where the effects...",
-        "es": "November 20, 2026 \nClasses \n\nRogue\n\nCombat\n\nBlade Flurry will now correctly cause Shank’s damage to hit an additional target.\n\n\n\n\nWarlock\n\nDemonology\n\nFixed a bug where the effects..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 20, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>Rogue</strong>\n<ul>\n<li><strong>Combat</strong>\n<ul>\n<li>Blade Flurry will now correctly cause Shank’s damage to hit an additional target.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Warlock</strong>\n<ul>\n<li><strong>Demonology</strong>\n<ul>\n<li>Fixed a bug where the effects of the Demonic Aegis talent could be snapshotted into your Demon Armor or Demon Skin and then untalented to retain the effects. Demonic Aegis and Demon Skin are removed when your talents are unlearned.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li>Players can now reset and enter each dungeon a maximum of 5 times per hour (was 10).</li>\n<li><strong>Blackrock Spire</strong>\n<ul>\n<li>A rebel stone pillar should no longer trap unsuspecting adventurers.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Orgrimmar - Mayhoa Skyhoof no longer has glowing eyes.</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Stormshroud Armor 3-piece bonus changed to a 3% chance (was 4%) on melee attack of restoring 18 energy (was 30).</li>\n</ul>\n<p><strong>Professions</strong></p>\n<ul>\n<li>Toron Rockhoof has repaired his forge and anvil in Summit of Eternity and they should now be usable for blacksmithing and smelting.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>The Hinterlands - Witch Doctor Ti’ik now drops multiple copies of his head when killed by a group that have the quest “Witch Doctor Ti’ik.” It be da voodoo, mon.</li>\n<li>Feralas - Fixed an issue where Perfect Yeti Hide could drop again while you’re already on the quest it starts, “Perfect Yeti Hide.”</li>\n<li>Tanaris - Gor’marok now respawns more quickly for the quest “The Dunemaul Compound.”</li>\n<li>Riverglades - Dunston Willis no longer runs partway through the quest “Dunston Checks Out.”</li>\n</ul>\n<p><strong>User Interface</strong></p>\n<ul>\n<li>Resolved an issue that caused some players to see fewer groups than intended when looking for a group.</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>November 20, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>PÍCARO</strong>\n<ul>\n<li><strong>Combat</strong>\n<ul>\n<li>Blade Flurry will now correctly cause Shank’s damage to hit an additional target.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>BRUJO</strong>\n<ul>\n<li><strong>Demonología</strong>\n<ul>\n<li>Fixed a bug where the effects of the Demonic Aegis talent could be snapshotted into your Demon Armor or Demon Skin and then untalented to retain the effects. Demonic Aegis and Demon Skin are removed when your talents are unlearned.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li>Players can now reset and enter each dungeon a maximum of 5 times per hour (was 10).</li>\n<li><strong>Blackrock Spire</strong>\n<ul>\n<li>A rebel stone pillar should no longer trap unsuspecting adventurers.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Orgrimmar - Mayhoa Skyhoof no longer has glowing eyes.</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Stormshroud Armor 3-piece bonus changed to a 3% chance (antes era 4%) on melee attack of restoring 18 energy (was 30).</li>\n</ul>\n<p><strong>Professions</strong></p>\n<ul>\n<li>Toron Rockhoof has repaired his forge and anvil in Summit of Eternity and they should now be usable for blacksmithing and smelting.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>The Hinterlands - Witch Doctor Ti’ik now drops multiple copies of his head when killed by a group that have the quest “Witch Doctor Ti’ik.” It be da voodoo, mon.</li>\n<li>Feralas - Fixed an issue where Perfect Yeti Hide could drop again while you’re already on the quest it starts, “Perfect Yeti Hide.”</li>\n<li>Tanaris - Gor’marok now respawns more quickly for the quest “The Dunemaul Compound.”</li>\n<li>Riverglades - Dunston Willis no longer runs partway through the quest “Dunston Checks Out.”</li>\n</ul>\n<p><strong>User Interface</strong></p>\n<ul>\n<li>Resolved an issue that caused some players to see fewer groups than intended when looking for a group.</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/14"
     }
   ],
   "blizzardNews": [
