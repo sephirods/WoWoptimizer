@@ -8879,5 +8879,347 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Explore the new dungeon Alcaz Prison in WoW: Forever and its rewards."
     }
+  },
+  "blizz-31171982": {
+    "es": {
+      "tldr": [
+        "Se ha abordado la causa del problema de eliminación de presets de UI.",
+        "Los jugadores pueden iniciar sesión sin temor a perder configuraciones.",
+        "Se investiga la posibilidad de restaurar configuraciones perdidas."
+      ],
+      "seo_description": "Se resuelve el problema de eliminación de presets de UI en WoW."
+    },
+    "en": {
+      "tldr": [
+        "The root cause of UI preset deletion has been addressed.",
+        "Players can log in without fear of losing settings.",
+        "Investigation into restoring lost settings is ongoing."
+      ],
+      "seo_description": "The UI preset deletion issue in WoW has been resolved."
+    }
+  },
+  "blizz-31171534": {
+    "es": {
+      "tldr": [
+        "Correcciones en vivo para varias clases en WoW.",
+        "Se solucionan problemas con habilidades de Paladín y Pícaro.",
+        "Cambios en la mazmorras y NPCs también se implementan."
+      ],
+      "seo_description": "Correcciones en vivo para clases y mazmorras en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Live hotfixes for various classes in WoW.",
+        "Issues with Paladin and Rogue abilities have been fixed.",
+        "Changes to dungeons and NPCs are also implemented."
+      ],
+      "seo_description": "Live hotfixes for classes and dungeons in WoW."
+    }
+  },
+  "blizz-31167908": {
+    "es": {
+      "tldr": [
+        "Nuevas bandas se desbloquean el 9 de diciembre.",
+        "Incluye Barrow Deeps, Hyjal Summit y Onyxia’s Lair.",
+        "Se requiere el Amuleto Drakefire para entrar a Onyxia."
+      ],
+      "seo_description": "Nuevas bandas en WoW se desbloquean el 9 de diciembre."
+    },
+    "en": {
+      "tldr": [
+        "New raids unlock on December 9.",
+        "Includes Barrow Deeps, Hyjal Summit, and Onyxia’s Lair.",
+        "Drakefire Amulet required to enter Onyxia."
+      ],
+      "seo_description": "New raids in WoW unlock on December 9."
+    }
+  },
+  "blizz-31166674": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre Vixilath (Heroico).",
+        "Incluir detalles sobre el grupo y la clase/jc.",
+        "Se agradece la participación en el PTR."
+      ],
+      "seo_description": "Comparte tu experiencia con Vixilath (Heroico) en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on Vixilath (Heroic).",
+        "Include details about group and class/spec.",
+        "Thanks for participating in the PTR."
+      ],
+      "seo_description": "Share your experience with Vixilath (Heroic) in WoW."
+    }
+  },
+  "blizz-31166648": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre Forgewatcher Eccutus (Heroico).",
+        "Incluir detalles sobre el grupo y la clase/jc.",
+        "Se agradece la participación en el PTR."
+      ],
+      "seo_description": "Comparte tu experiencia con Forgewatcher Eccutus (Heroico) en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on Forgewatcher Eccutus (Heroic).",
+        "Include details about group and class/spec.",
+        "Thanks for participating in the PTR."
+      ],
+      "seo_description": "Share your experience with Forgewatcher Eccutus (Heroic) in WoW."
+    }
+  },
+  "blizz-31166622": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre Keth'rezar, Oblivion's Grasp (Heroico).",
+        "Incluir detalles sobre el grupo y la clase/jc.",
+        "Se agradece la participación en el PTR."
+      ],
+      "seo_description": "Comparte tu experiencia con Keth'rezar (Heroico) en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on Keth'rezar, Oblivion's Grasp (Heroic).",
+        "Include details about group and class/spec.",
+        "Thanks for participating in the PTR."
+      ],
+      "seo_description": "Share your experience with Keth'rezar (Heroic) in WoW."
+    }
+  },
+  "blizz-31166592": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre Azhemoth (Heroic).",
+        "Indicar tipo de grupo y clase/jugador.",
+        "Mencionar mecánicas que parezcan demasiado estrictas."
+      ],
+      "seo_description": "Comparte tu experiencia con Azhemoth (Heroic) y proporciona feedback sobre mecánicas y diseño de encuentros."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on Azhemoth (Heroic).",
+        "Specify group type and class/spec played.",
+        "Mention any overly strict mechanics."
+      ],
+      "seo_description": "Share your experience with Azhemoth (Heroic) and provide feedback on mechanics and encounter design."
+    }
+  },
+  "blizz-31166315": {
+    "es": {
+      "tldr": [
+        "Feedback sobre recompensas de objetos no de clase.",
+        "Preguntas sobre claridad y poder de los objetos.",
+        "Los objetos Fabled estarán disponibles en futuras actualizaciones."
+      ],
+      "seo_description": "Comparte tu feedback sobre recompensas de objetos no de clase y su claridad en efectos y mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Feedback on non-class set item rewards.",
+        "Questions about clarity and power of items.",
+        "Fabled items will be available in future updates."
+      ],
+      "seo_description": "Share your feedback on non-class set item rewards and their clarity in effects and mechanics."
+    }
+  },
+  "blizz-1239023": {
+    "es": {
+      "tldr": [
+        "Las bandas se desbloquean el 10 de diciembre.",
+        "Incluyen Cavernas del Túmulo, Cima Hyjal y Guarida de Onyxia.",
+        "Necesitarás el amuleto Pirodraco para entrar en la Guarida de Onyxia."
+      ],
+      "seo_description": "Las bandas de World of Warcraft: Forever se desbloquean el 10 de diciembre. Prepárate para la aventura."
+    },
+    "en": {
+      "tldr": [
+        "Raids unlock on December 10.",
+        "Includes Tomb of Sargeras, Hyjal Summit, and Onyxia's Lair.",
+        "You'll need the Draconic Amulet to enter Onyxia's Lair."
+      ],
+      "seo_description": "World of Warcraft: Forever raids unlock on December 10. Get ready for the adventure."
+    }
+  },
+  "blizz-1239022": {
+    "es": {
+      "tldr": [
+        "Las bandas se desbloquean el 10 de diciembre.",
+        "Incluyen Cavernas del Túmulo, Cima Hyjal y Guarida de Onyxia.",
+        "Necesitarás el amuleto Pirodraco para entrar en la Guarida de Onyxia."
+      ],
+      "seo_description": "Las bandas de World of Warcraft: Forever se desbloquean el 10 de diciembre. Prepárate para la aventura."
+    },
+    "en": {
+      "tldr": [
+        "Raids unlock on December 10.",
+        "Includes Tomb of Sargeras, Hyjal Summit, and Onyxia's Lair.",
+        "You'll need the Draconic Amulet to enter Onyxia's Lair."
+      ],
+      "seo_description": "World of Warcraft: Forever raids unlock on December 10. Get ready for the adventure."
+    }
+  },
+  "blizz-1239019": {
+    "es": {
+      "tldr": [
+        "La Furia de La Fuente del Sol llega el 15 de enero.",
+        "Kael'thas invocará a Kil'jaeden en Azeroth.",
+        "Únete a la Ofensiva Sol Devastado en la Meseta."
+      ],
+      "seo_description": "Prepárate para la Furia de La Fuente del Sol el 15 de enero y enfrenta a Kil'jaeden."
+    },
+    "en": {
+      "tldr": [
+        "The Sunwell Fury arrives on January 15.",
+        "Kael'thas will summon Kil'jaeden in Azeroth.",
+        "Join the Sunstrider Offensive on the Sunwell Plateau."
+      ],
+      "seo_description": "Prepare for the Sunwell Fury on January 15 and face Kil'jaeden."
+    }
+  },
+  "blizz-6555451": {
+    "es": {
+      "tldr": [
+        "Se ha solucionado el problema de pérdida de presets de UI.",
+        "Puedes jugar sin perder macros y configuraciones.",
+        "Se investiga la posibilidad de restaurar configuraciones perdidas."
+      ],
+      "seo_description": "El problema de pérdida de presets de UI ha sido abordado. Juega sin preocupaciones."
+    },
+    "en": {
+      "tldr": [
+        "The UI presets loss issue has been addressed.",
+        "You can play without losing macros and settings.",
+        "Investigating the possibility of restoring lost settings."
+      ],
+      "seo_description": "The UI presets loss issue has been addressed. Play without concerns."
+    }
+  },
+  "blizz-6555412": {
+    "es": {
+      "tldr": [
+        "Correcciones en clases y habilidades para Paladín, Pícaro y Brujo.",
+        "Mejoras en la experiencia de juego en Stratholme.",
+        "Actualizaciones sobre NPCs y eventos en Stormwind."
+      ],
+      "seo_description": "Correcciones en vivo para clases y mejoras en Stratholme en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Class and ability fixes for Paladin, Rogue, and Warlock.",
+        "Improvements to gameplay experience in Stratholme.",
+        "Updates on NPCs and events in Stormwind."
+      ],
+      "seo_description": "Live hotfixes for classes and improvements in Stratholme in WoW: Forever."
+    }
+  },
+  "blizz-6554902": {
+    "es": {
+      "tldr": [
+        "Nuevas bandas Barrow Deeps, Hyjal Summit y Onyxia’s Lair se desbloquean.",
+        "Disponibles el 9 de diciembre a las 23:00 GMT.",
+        "Guía sobre el Amuleto Drakefire para entrar a Onyxia’s Lair."
+      ],
+      "seo_description": "Las nuevas bandas de WoW: Forever se desbloquean el 9 de diciembre."
+    },
+    "en": {
+      "tldr": [
+        "New raids Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock.",
+        "Available on December 9 at 23:00 GMT.",
+        "Guide on the Drakefire Amulet to enter Onyxia’s Lair."
+      ],
+      "seo_description": "New raids in WoW: Forever unlock on December 9."
+    }
+  },
+  "blizz-6554728": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre Vixilath (Heroic).",
+        "Detalles sobre el grupo y la clase son importantes.",
+        "Agradecimiento por probar en el PTR."
+      ],
+      "seo_description": "Comparte tu experiencia con Vixilath (Heroic) en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on Vixilath (Heroic).",
+        "Details about group and class are important.",
+        "Thank you for testing on the PTR."
+      ],
+      "seo_description": "Share your experience with Vixilath (Heroic) in WoW: Forever."
+    }
+  },
+  "blizz-6554726": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre Forgewatcher Eccutus (Heroic).",
+        "Importancia de detalles sobre el grupo y la clase.",
+        "Agradecimiento por participar en el PTR."
+      ],
+      "seo_description": "Comparte tu experiencia con Forgewatcher Eccutus (Heroic) en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on Forgewatcher Eccutus (Heroic).",
+        "Importance of details about group and class.",
+        "Thank you for participating in the PTR."
+      ],
+      "seo_description": "Share your experience with Forgewatcher Eccutus (Heroic) in WoW: Forever."
+    }
+  },
+  "blizz-6554724": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre Keth’rezar, Oblivion’s Grasp (Heroic).",
+        "Detalles sobre el grupo y la clase son relevantes.",
+        "Agradecimiento por probar en el PTR."
+      ],
+      "seo_description": "Comparte tu experiencia con Keth’rezar, Oblivion’s Grasp (Heroic) en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on Keth’rezar, Oblivion’s Grasp (Heroic).",
+        "Details about group and class are relevant.",
+        "Thank you for testing on the PTR."
+      ],
+      "seo_description": "Share your experience with Keth’rezar, Oblivion’s Grasp (Heroic) in WoW: Forever."
+    }
+  },
+  "blizz-6554723": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre Azhemoth (Heroic).",
+        "Importancia de detalles sobre el grupo y la clase.",
+        "Agradecimiento por participar en el PTR."
+      ],
+      "seo_description": "Comparte tu experiencia con Azhemoth (Heroic) en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on Azhemoth (Heroic).",
+        "Importance of details about group and class.",
+        "Thank you for participating in the PTR."
+      ],
+      "seo_description": "Share your experience with Azhemoth (Heroic) in WoW: Forever."
+    }
+  },
+  "blizz-6554706": {
+    "es": {
+      "tldr": [
+        "Se busca feedback sobre recompensas de objetos no de clase.",
+        "Preguntas sobre claridad y efectividad de los objetos.",
+        "Los objetos Fabled estarán disponibles en futuras pruebas."
+      ],
+      "seo_description": "Comparte tu opinión sobre los objetos no de clase en WoW: Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Feedback is requested on non-class set item rewards.",
+        "Questions about clarity and effectiveness of items.",
+        "Fabled items will be available in future PTR builds."
+      ],
+      "seo_description": "Share your thoughts on non-class items in WoW: Midnight."
+    }
   }
 };
