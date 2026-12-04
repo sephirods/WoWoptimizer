@@ -254,34 +254,6 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/las-bandas-de-world-of-warcraft-forever-estar%C3%A1n-disponibles-el-10-de-diciembre/81138/1"
     },
     {
-      "id": "blizz-1239022",
-      "postId": 1239022,
-      "topicId": 81137,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-03T20:00:24.173Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre",
-        "es": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre"
-      },
-      "summary": {
-        "en": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf...",
-        "es": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/las-bandas-de-world-of-warcraft-forever-estar%C3%A1n-disponibles-el-10-de-diciembre/81137/1"
-    },
-    {
       "id": "blizz-1239019",
       "postId": 1239019,
       "topicId": 81136,
@@ -448,6 +420,34 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/aprovecha-world-of-warcraft-al-m%C3%A1ximo-con-el-pase-de-celebraci%C3%B3n-de-wow/81064/1"
+    },
+    {
+      "id": "blizz-1238337",
+      "postId": 1238337,
+      "topicId": 81063,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-11-25T18:00:08.868Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma…",
+        "es": "¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma…"
+      },
+      "summary": {
+        "en": "[¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina] Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, ...",
+        "es": "[¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina] Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, ..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina\" width=\"833\" height=\"468\"></a></p><p>Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, sigue 4 horas de cualquier retransmisión de World of Warcraft que cumpla los requisitos en Twitch.tv para hacerte con el adorno para los hogares mrgluche adorable de espuma marina. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316570\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina\" width=\"833\" height=\"468\"></a></p><p>Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, sigue 4 horas de cualquier retransmisión de World of Warcraft que cumpla los requisitos en Twitch.tv para hacerte con el adorno para los hogares mrgluche adorable de espuma marina. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316570\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/%C2%A1est%C3%A1-disponible-un-drop-de-twitch-consigue-el-adorno-para-los-hogares-mrgluche-adorable-de-espuma%E2%80%A6/81063/1"
     },
     {
       "id": "blizz-6555451",
@@ -672,6 +672,34 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-non-class-set-item-rewards/647942/1"
+    },
+    {
+      "id": "blizz-1239022",
+      "postId": 1239022,
+      "topicId": 81137,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-03T20:00:24.173Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre",
+        "es": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre"
+      },
+      "summary": {
+        "en": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf...",
+        "es": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/las-bandas-de-world-of-warcraft-forever-estar%C3%A1n-disponibles-el-10-de-diciembre/81137/1"
     },
     {
       "id": "blizz-31158278",
@@ -924,34 +952,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81128/1"
-    },
-    {
-      "id": "blizz-1238337",
-      "postId": 1238337,
-      "topicId": 81063,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:00:08.868Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma…",
-        "es": "¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma…"
-      },
-      "summary": {
-        "en": "[¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina] Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, ...",
-        "es": "[¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina] Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina\" width=\"833\" height=\"468\"></a></p><p>Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, sigue 4 horas de cualquier retransmisión de World of Warcraft que cumpla los requisitos en Twitch.tv para hacerte con el adorno para los hogares mrgluche adorable de espuma marina. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316570\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina\" width=\"833\" height=\"468\"></a></p><p>Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, sigue 4 horas de cualquier retransmisión de World of Warcraft que cumpla los requisitos en Twitch.tv para hacerte con el adorno para los hogares mrgluche adorable de espuma marina. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316570\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/%C2%A1est%C3%A1-disponible-un-drop-de-twitch-consigue-el-adorno-para-los-hogares-mrgluche-adorable-de-espuma%E2%80%A6/81063/1"
     },
     {
       "id": "blizz-1238266",
