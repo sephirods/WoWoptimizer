@@ -9221,5 +9221,59 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Share your thoughts on non-class items in WoW: Midnight."
     }
+  },
+  "blizz-24320506": {
+    "es": {
+      "tldr": [
+        "Las bandas de WoW: Forever se lanzan el 10 de diciembre.",
+        "Tres bandas disponibles: Cavernas del Túmulo, Cima Hyjal y Guarida de Onyxia.",
+        "Reinicio semanal de bandas en diferentes regiones."
+      ],
+      "seo_description": "Las bandas de WoW: Forever llegan el 10 de diciembre con nuevos desafíos en Azeroth."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever raids launch on December 9.",
+        "Three raids available: Barrow Deeps, Hyjal Summit, and Onyxia’s Lair.",
+        "Weekly raid resets across different regions."
+      ],
+      "seo_description": "WoW: Forever raids go live on December 9 with new challenges in Azeroth."
+    }
+  },
+  "blizz-24316572": {
+    "es": {
+      "tldr": [
+        "La actualización de BCC: La Furia de La Fuente del Sol llega el 15 de enero.",
+        "Únete a la Ofensiva Sol Devastado contra Kil'jaeden.",
+        "Nuevas misiones diarias y recompensas en la Isla de Quel'Danas."
+      ],
+      "seo_description": "La Furia de La Fuente del Sol llega el 15 de enero con nuevas misiones y desafíos."
+    },
+    "en": {
+      "tldr": [
+        "BCC: Fury of the Sunwell launches on January 14.",
+        "Join the Shattered Sun Offensive against Kil'jaeden.",
+        "New daily quests and rewards on the Isle of Quel'Danas."
+      ],
+      "seo_description": "Fury of the Sunwell arrives January 14 with new quests and challenges."
+    }
+  },
+  "blizz-24317684": {
+    "es": {
+      "tldr": [
+        "No te pierdas el pódcast de WoW: Forever sobre preparación para bandas.",
+        "Presentador y diseñadores discuten estrategias de raid.",
+        "Asegúrate de estar listo para los desafíos venideros."
+      ],
+      "seo_description": "Escucha el pódcast de WoW: Forever para prepararte para las bandas."
+    },
+    "en": {
+      "tldr": [
+        "Don't miss the WoW: Forever podcast on raid preparation.",
+        "Host and designers discuss raid strategies.",
+        "Get ready for the upcoming challenges."
+      ],
+      "seo_description": "Tune in to the WoW: Forever podcast to prepare for raiding."
+    }
   }
 };
