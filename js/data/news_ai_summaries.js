@@ -9833,5 +9833,77 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Discover Midnight: Echoes of the Worldcore and more in WoW. Listen to the WoW: Forever podcast."
     }
+  },
+  "wh-384112": {
+    "es": {
+      "tldr": [
+        "Se corrige el problema de 'ninja pulling' en el Omnium Folio.",
+        "Se añaden decoraciones de invierno al catálogo de vivienda.",
+        "Se resuelven varios problemas de misiones y reputaciones."
+      ],
+      "seo_description": "Corrección del 'ninja pulling' en el Omnium Folio y mejoras en misiones y reputaciones."
+    },
+    "en": {
+      "tldr": [
+        "Fix for 'ninja pulling' issue in the Omnium Folio.",
+        "Winter Veil decorations added to housing catalog.",
+        "Various quest and reputation issues resolved."
+      ],
+      "seo_description": "Fix for 'ninja pulling' in the Omnium Folio and improvements in quests and reputations."
+    }
+  },
+  "wh-384110": {
+    "es": {
+      "tldr": [
+        "Nerfeos a todas las especializaciones de cazadores.",
+        "Cambios en la Fortaleza de Hocicnegro para mejorar la jugabilidad.",
+        "Ajustes en habilidades y daño de cazadores."
+      ],
+      "seo_description": "Nerfeos a cazadores y cambios en la Fortaleza de Hocicnegro para mejorar la jugabilidad."
+    },
+    "en": {
+      "tldr": [
+        "Nerfs to all Hunter specs.",
+        "Changes in Blackmaw Hold to improve gameplay.",
+        "Adjustments to Hunter abilities and damage."
+      ],
+      "seo_description": "Nerfs to Hunters and changes in Blackmaw Hold to improve gameplay."
+    }
+  },
+  "wh-384109": {
+    "es": {
+      "tldr": [
+        "Se ha resuelto un problema con la compra de tiempo de juego.",
+        "Los jugadores ya no experimentan retrasos en la aplicación del tiempo de juego.",
+        "Blizzard se disculpa por las molestias causadas."
+      ],
+      "seo_description": "Problema con la compra de tiempo de juego resuelto, sin más retrasos."
+    },
+    "en": {
+      "tldr": [
+        "Issue with game time purchasing resolved.",
+        "Players no longer experience delays in game time application.",
+        "Blizzard apologizes for the inconvenience."
+      ],
+      "seo_description": "Game time purchasing issue resolved, no more delays."
+    }
+  },
+  "wh-384106": {
+    "es": {
+      "tldr": [
+        "Se ha datamineado el diario de mazmorras del parche 12.2.",
+        "La banda del Núcleo del Mundo presenta 8 jefes, incluyendo a Xal'atath.",
+        "Los héroes deben detener a Xal'atath antes de que consuma el alma del mundo."
+      ],
+      "seo_description": "Diario de mazmorras del parche 12.2: la banda del Núcleo del Mundo y sus jefes."
+    },
+    "en": {
+      "tldr": [
+        "Patch 12.2 dungeon journal datamined.",
+        "The Worldcore raid features 8 bosses, including Xal'atath.",
+        "Heroes must stop Xal'atath before she consumes the Worldsoul."
+      ],
+      "seo_description": "Patch 12.2 dungeon journal: The Worldcore raid and its bosses."
+    }
   }
 };
