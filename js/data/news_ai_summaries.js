@@ -10013,5 +10013,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Subscription purchase issues in WoW: Forever, now resolved."
     }
+  },
+  "wh-384113": {
+    "es": {
+      "tldr": [
+        "Vuelven conjuntos de transfiguración de élite JcJ en el parche 12.2.",
+        "Se han datamineado nuevos Arsenales y Regalias de conjuntos antiguos.",
+        "Incluye temporadas de Dragonflight, Shadowlands y más."
+      ],
+      "seo_description": "Descubre los conjuntos de transfiguración de élite JcJ que regresan en el parche 12.2."
+    },
+    "en": {
+      "tldr": [
+        "Returning PvP Elite transmog sets in Patch 12.2.",
+        "New Arsenals and Regalias for old sets have been datamined.",
+        "Includes seasons from Dragonflight, Shadowlands, and more."
+      ],
+      "seo_description": "Discover the returning PvP Elite transmog sets in Patch 12.2."
+    }
   }
 };
