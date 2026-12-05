@@ -10031,5 +10031,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Discover the returning PvP Elite transmog sets in Patch 12.2."
     }
+  },
+  "wh-384103": {
+    "es": {
+      "tldr": [
+        "La decoración del Festival del Velo Invernal ya está disponible.",
+        "Los artículos cuestan 1,700 cada uno.",
+        "Prepárate para gastar más en una casa completamente decorada."
+      ],
+      "seo_description": "Decora tu hogar para el Festival del Velo Invernal con nuevos artículos disponibles ahora."
+    },
+    "en": {
+      "tldr": [
+        "Winter Veil decorations are now available.",
+        "Items cost 1,700 each.",
+        "Be ready to spend more for a fully decorated home."
+      ],
+      "seo_description": "Decorate your home for Winter Veil with new items available now."
+    }
+  },
+  "wh-384058": {
+    "es": {
+      "tldr": [
+        "La Terraza de los Forjadores es una nueva mazmorras para niveles 55-60.",
+        "Ofrece 3 misiones para la Horda y la Alianza.",
+        "Es un mazmorras no lineal con mecánicas de jefes simples."
+      ],
+      "seo_description": "Descubre la nueva mazmorras Terraza de los Forjadores en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "The Shapers' Terrace is a new dungeon for levels 55-60.",
+        "Offers 3 quests for Horde and Alliance.",
+        "It's a non-linear dungeon with simple boss mechanics."
+      ],
+      "seo_description": "Discover the new dungeon Shapers' Terrace in WoW: Forever."
+    }
   }
 };
