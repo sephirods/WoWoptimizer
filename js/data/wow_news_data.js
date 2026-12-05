@@ -2,6 +2,90 @@
 window.WOW_NEWS_DATABASE = {
   "blueTracker": [
     {
+      "id": "blizz-31190437",
+      "postId": 31190437,
+      "topicId": 2437078,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-05T02:24:43.897Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "World of Warcraft: Midnight Hotfixes - December 4",
+        "es": "World of Warcraft: Midnight Correcciones en Vivo - December 4"
+      },
+      "summary": {
+        "en": "December 4, 2026 \nHousing \n\nWinter Veil Pine Tree decor can now be added to the Housing catalog.\n\nOmnium Folio \n\nFixed an issue where the Runes could target an out of combat creatu...",
+        "es": "December 4, 2026 \nHousing \n\nWinter Veil Pine Tree decor can now be added to the Housing catalog.\n\nOmnium Folio \n\nFixed an issue where the Runes could target an out of combat creatu..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 4, 2026</strong></p>\n<p><strong>Housing</strong></p>\n<ul>\n<li>Winter Veil Pine Tree decor can now be added to the Housing catalog.</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue where the Runes could target an out of combat creature if the main target became immune for any reason.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Fixed an issue where Turalyon could be visible during “The Coreway Advance” storyline if the character was in-progress on The War Within campaign.</li>\n<li>Resolved an issue where the scenes with Tyr or Brinthe could be interrupted on “Access Granted” and “Family Road Trip.”</li>\n</ul>\n<p><strong>Reputation</strong></p>\n<ul>\n<li>Fixed an issue where some reputations could reset when engaging in older content.</li>\n</ul>\n<p><strong>User Interface and Accessibility</strong></p>\n<ul>\n<li>Fixed an issue that could cause the loss of macros, UI settings, or keybinds.\n<ul>\n<li><em>Developers’ notes: We’re continuing to dig into whether previously lost settings can be restored.</em></li>\n</ul>\n</li>\n</ul></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 4, 2026</strong></p>\n<p><strong>Housing</strong></p>\n<ul>\n<li>Winter Veil Pine Tree decor can now be added to the Housing catalog.</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue where the Runes could target an out of combat creature if the main target became immune for any reason.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Fixed an issue where Turalyon could be visible during “The Coreway Advance” storyline if the character was in-progress on The War Within campaign.</li>\n<li>Resolved an issue where the scenes with Tyr or Brinthe could be interrupted on “Access Granted” and “Family Road Trip.”</li>\n</ul>\n<p><strong>Reputation</strong></p>\n<ul>\n<li>Fixed an issue where some reputations could reset when engaging in older content.</li>\n</ul>\n<p><strong>User Interface and Accessibility</strong></p>\n<ul>\n<li>Fixed an issue that could cause the loss of macros, UI settings, or keybinds.\n<ul>\n<li><em>Developers’ notes: We’re continuing to dig into whether previously lost settings can be restored.</em></li>\n</ul>\n</li>\n</ul></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-4/2437078/11"
+    },
+    {
+      "id": "blizz-31190252",
+      "postId": 31190252,
+      "topicId": 2403040,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-05T02:13:31.925Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "WoW: Forever Hotfixes - December 4, 2026",
+        "es": "WoW: Forever Correcciones en Vivo - December 4, 2026"
+      },
+      "summary": {
+        "en": "December 4, 2026 \nClasses \n\nHunter\n\nDevelopers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.\nStrider Kick now shar...",
+        "es": "December 4, 2026 \nClasses \n\nHunter\n\nDevelopers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.\nStrider Kick now shar..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 4, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>Hunter</strong>\n<ul>\n<li><em>Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.</em></li>\n<li>Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.</li>\n<li>Damage on all ranks of Arcane Shot reduced by approximately 30%.</li>\n<li>Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.</li>\n<li>Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.</li>\n<li>Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%).</li>\n<li>Volley now has a 30 second cooldown.</li>\n<li>Summon Hawk damage reduced by approximately 25%.\n<ul>\n<li><em>Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.</em></li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Blackmaw Hold</strong>\n<ul>\n<li>Elder Bloodmane’s Purge spell can no longer remove player buffs.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Reginald Windsor is now immune to Sap and other similar effects during the quest “The Great Masquerade.”</li>\n</ul></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 4, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>CAZADOR</strong>\n<ul>\n<li><em>Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.</em></li>\n<li>Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.</li>\n<li>Damage on all ranks of Arcano Shot reduced by approximately 30%.</li>\n<li>Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.</li>\n<li>Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.</li>\n<li>Lone Wolf ahora aumenta damage done while the Hunter has no pet by 15% (antes era 20%).</li>\n<li>Volley now has a 30 second cooldown.</li>\n<li>Summon Hawk damage reduced by approximately 25%.\n<ul>\n<li><em>Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.</em></li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Blackmaw Hold</strong>\n<ul>\n<li>Elder Bloodmane’s Purge spell can no longer remove player buffs.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Reginald Windsor ahora es immune to Sap and other similar effects during the quest “The Great Masquerade.”</li>\n</ul></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040/19"
+    },
+    {
+      "id": "blizz-31190077",
+      "postId": 31190077,
+      "topicId": 2439601,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-05T02:01:39.472Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Subscription Purchase Issue - December 4",
+        "es": "Subscription Purchase Issue - December 4"
+      },
+      "summary": {
+        "en": "A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the complet...",
+        "es": "A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the complet..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the completion of the purchase and the game time being applied to the account.</p>\n<p>We have resolved the issue and have seen that players are no longer experiencing delays. We apologize for the inconvenience.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the completion of the purchase and the game time being applied to the account.</p>\n<p>We have resolved the issue and have seen that players are no longer experiencing delays. We apologize for the inconvenience.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1"
+    },
+    {
       "id": "blizz-31184124",
       "postId": 31184124,
       "topicId": 2438971,
@@ -140,90 +224,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-the-oracle-heroic/2438904/1"
-    },
-    {
-      "id": "blizz-31180718",
-      "postId": 31180718,
-      "topicId": 2438903,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Whimsickle (WoW Developer)",
-      "dateRaw": "2026-12-04T18:37:03.268Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Feedback: Gemellus Prime (Heroic)",
-        "es": "Feedback: Gemellus Prime (Heroic)"
-      },
-      "summary": {
-        "en": "Hello, \nPlease share any feedback you have about your experience with Gemellus Prime (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of you...",
-        "es": "Hello, \nPlease share any feedback you have about your experience with Gemellus Prime (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of you..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Gemellus Prime (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Gemellus Prime (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-gemellus-prime-heroic/2438903/1"
-    },
-    {
-      "id": "blizz-31180324",
-      "postId": 31180324,
-      "topicId": 2438880,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-04T18:00:16.628Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW…",
-        "es": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW…"
-      },
-      "summary": {
-        "en": "[Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly] Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn ...",
-        "es": "[Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly] Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/x6/X6HD78UJ8ZFJ1796343958030.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/x6/X6HD78UJ8ZFJ1796343958030.png\" alt=\"Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly\" width=\"833\" height=\"468\"></a></p><p>Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn what’s beneath the Coreway, explore Talebound’s twisted tales, where danger lurks on every page, and more. Then tune in to the WoW: Forever Podcast as the developers call a Ready Check for the raids ahead. Looking ahead, BCCA: Fury of the Sunwell arrives January 14.</p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316574\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/x6/X6HD78UJ8ZFJ1796343958030.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/x6/X6HD78UJ8ZFJ1796343958030.png\" alt=\"Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly\" width=\"833\" height=\"468\"></a></p><p>Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn what’s beneath the Coreway, explore Talebound’s twisted tales, where danger lurks on every page, and more. Then tune in to the WoW: Forever Podcast as the developers call a Ready Check for the raids ahead. Looking ahead, BCCA: Furia of the Sunwell arrives January 14.</p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316574\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow%E2%80%A6/2438880/1"
-    },
-    {
-      "id": "blizz-31171982",
-      "postId": 31171982,
-      "topicId": 2435830,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Linxy (Community Manager)",
-      "dateRaw": "2026-12-04T00:37:13.047Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Game just deleted ALL my UI presets",
-        "es": "Game just deleted ALL my UI presets"
-      },
-      "summary": {
-        "en": "We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re...",
-        "es": "We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re continuing to dig into whether previously lost settings can be restored.</p>\n<p>We know it really sucks to lose your settings, and we’re sorry you’ve had to deal with this. Thanks for sticking with us while we investigate solutions.</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re continuing to dig into whether previously lost settings can be restored.</p>\n<p>We know it really sucks to lose your settings, and we’re sorry you’ve had to deal with this. Thanks for sticking with us while we investigate solutions.</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/game-just-deleted-all-my-ui-presets/2435830/173"
     },
     {
       "id": "blizz-1239068",
@@ -450,6 +450,90 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/aprovecha-world-of-warcraft-al-m%C3%A1ximo-con-el-pase-de-celebraci%C3%B3n-de-wow/81064/1"
     },
     {
+      "id": "blizz-6559280",
+      "postId": 6559280,
+      "topicId": 647742,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-05T02:21:00.349Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "World of Warcraft: Midnight Hotfixes - 4 December",
+        "es": "World of Warcraft: Midnight Correcciones en Vivo - 4 December"
+      },
+      "summary": {
+        "en": "December 4, 2026 \nHousing \n\nWinter Veil Pine Tree decor can now be added to the Housing catalog.\n\nOmnium Folio \n\nFixed an issue where the Runes could target an out of combat creatu...",
+        "es": "December 4, 2026 \nHousing \n\nWinter Veil Pine Tree decor can now be added to the Housing catalog.\n\nOmnium Folio \n\nFixed an issue where the Runes could target an out of combat creatu..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 4, 2026</strong></p>\n<p><strong>Housing</strong></p>\n<ul>\n<li>Winter Veil Pine Tree decor can now be added to the Housing catalog.</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue where the Runes could target an out of combat creature if the main target became immune for any reason.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Fixed an issue where Turalyon could be visible during “The Coreway Advance” storyline if the character was in-progress on The War Within campaign.</li>\n<li>Resolved an issue where the scenes with Tyr or Brinthe could be interrupted on “Access Granted” and “Family Road Trip.”</li>\n</ul>\n<p><strong>Reputation</strong></p>\n<ul>\n<li>Fixed an issue where some reputations could reset when engaging in older content.</li>\n</ul>\n<p><strong>User Interface and Accessibility</strong></p>\n<ul>\n<li>Fixed an issue that could cause the loss of macros, UI settings, or keybinds.\n<ul>\n<li><em>Developers’ notes: We’re continuing to dig into whether previously lost settings can be restored.</em></li>\n</ul>\n</li>\n</ul></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 4, 2026</strong></p>\n<p><strong>Housing</strong></p>\n<ul>\n<li>Winter Veil Pine Tree decor can now be added to the Housing catalog.</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue where the Runes could target an out of combat creature if the main target became immune for any reason.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Fixed an issue where Turalyon could be visible during “The Coreway Advance” storyline if the character was in-progress on The War Within campaign.</li>\n<li>Resolved an issue where the scenes with Tyr or Brinthe could be interrupted on “Access Granted” and “Family Road Trip.”</li>\n</ul>\n<p><strong>Reputation</strong></p>\n<ul>\n<li>Fixed an issue where some reputations could reset when engaging in older content.</li>\n</ul>\n<p><strong>User Interface and Accessibility</strong></p>\n<ul>\n<li>Fixed an issue that could cause the loss of macros, UI settings, or keybinds.\n<ul>\n<li><em>Developers’ notes: We’re continuing to dig into whether previously lost settings can be restored.</em></li>\n</ul>\n</li>\n</ul></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-4-december/647742/6"
+    },
+    {
+      "id": "blizz-6559273",
+      "postId": 6559273,
+      "topicId": 639885,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-05T02:14:09.807Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "WoW: Forever Hotfixes - December 4, 2026",
+        "es": "WoW: Forever Correcciones en Vivo - December 4, 2026"
+      },
+      "summary": {
+        "en": "December 4, 2026 \nClasses \n\nHunter\n\nDevelopers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.\nStrider Kick now shar...",
+        "es": "December 4, 2026 \nClasses \n\nHunter\n\nDevelopers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.\nStrider Kick now shar..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 4, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>Hunter</strong>\n<ul>\n<li><em>Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.</em></li>\n<li>Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.</li>\n<li>Damage on all ranks of Arcane Shot reduced by approximately 30%.</li>\n<li>Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.</li>\n<li>Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.</li>\n<li>Lone Wolf now increases damage done while the Hunter has no pet by 15% (was 20%).</li>\n<li>Volley now has a 30 second cooldown.</li>\n<li>Summon Hawk damage reduced by approximately 25%.\n<ul>\n<li><em>Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.</em></li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Blackmaw Hold</strong>\n<ul>\n<li>Elder Bloodmane’s Purge spell can no longer remove player buffs.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Reginald Windsor is now immune to Sap and other similar effects during the quest “The Great Masquerade.”</li>\n</ul></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 4, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>CAZADOR</strong>\n<ul>\n<li><em>Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP.</em></li>\n<li>Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix.</li>\n<li>Damage on all ranks of Arcano Shot reduced by approximately 30%.</li>\n<li>Hunter’s Mark now grants 90 Ranged Attack Power at max rank (was 143), with lower ranks reduced proportionately.</li>\n<li>Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100), with lower ranks reduced proportionately.</li>\n<li>Lone Wolf ahora aumenta damage done while the Hunter has no pet by 15% (antes era 20%).</li>\n<li>Volley now has a 30 second cooldown.</li>\n<li>Summon Hawk damage reduced by approximately 25%.\n<ul>\n<li><em>Developers’ notes: This change accounts for an unintended increase to pet damage that was part of a previous fix.</em></li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Blackmaw Hold</strong>\n<ul>\n<li>Elder Bloodmane’s Purge spell can no longer remove player buffs.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Reginald Windsor ahora es immune to Sap and other similar effects during the quest “The Great Masquerade.”</li>\n</ul></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/639885/18"
+    },
+    {
+      "id": "blizz-6559243",
+      "postId": 6559243,
+      "topicId": 648322,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-05T02:01:08.943Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Subscription Purchase Issue - 5 December",
+        "es": "Subscription Purchase Issue - 5 December"
+      },
+      "summary": {
+        "en": "A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the complet...",
+        "es": "A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the complet..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the completion of the purchase and the game time being applied to the account.</p>\n<p>We have resolved the issue and have seen that players are no longer experiencing delays. We apologize for the inconvenience.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the completion of the purchase and the game time being applied to the account.</p>\n<p>We have resolved the issue and have seen that players are no longer experiencing delays. We apologize for the inconvenience.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/subscription-purchase-issue-5-december/648322/1"
+    },
+    {
       "id": "blizz-6558148",
       "postId": 6558148,
       "topicId": 648194,
@@ -588,6 +672,90 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-the-oracle-heroic/648181/1"
+    },
+    {
+      "id": "blizz-31180718",
+      "postId": 31180718,
+      "topicId": 2438903,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Whimsickle (WoW Developer)",
+      "dateRaw": "2026-12-04T18:37:03.268Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Gemellus Prime (Heroic)",
+        "es": "Feedback: Gemellus Prime (Heroic)"
+      },
+      "summary": {
+        "en": "Hello, \nPlease share any feedback you have about your experience with Gemellus Prime (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of you...",
+        "es": "Hello, \nPlease share any feedback you have about your experience with Gemellus Prime (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of you..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Gemellus Prime (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Gemellus Prime (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-gemellus-prime-heroic/2438903/1"
+    },
+    {
+      "id": "blizz-31180324",
+      "postId": 31180324,
+      "topicId": 2438880,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-04T18:00:16.628Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW…",
+        "es": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW…"
+      },
+      "summary": {
+        "en": "[Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly] Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn ...",
+        "es": "[Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly] Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn ..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/x6/X6HD78UJ8ZFJ1796343958030.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/x6/X6HD78UJ8ZFJ1796343958030.png\" alt=\"Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly\" width=\"833\" height=\"468\"></a></p><p>Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn what’s beneath the Coreway, explore Talebound’s twisted tales, where danger lurks on every page, and more. Then tune in to the WoW: Forever Podcast as the developers call a Ready Check for the raids ahead. Looking ahead, BCCA: Fury of the Sunwell arrives January 14.</p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316574\">View Full Article</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/x6/X6HD78UJ8ZFJ1796343958030.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/x6/X6HD78UJ8ZFJ1796343958030.png\" alt=\"Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly\" width=\"833\" height=\"468\"></a></p><p>Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn what’s beneath the Coreway, explore Talebound’s twisted tales, where danger lurks on every page, and more. Then tune in to the WoW: Forever Podcast as the developers call a Ready Check for the raids ahead. Looking ahead, BCCA: Furia of the Sunwell arrives January 14.</p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316574\">View Full Article</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow%E2%80%A6/2438880/1"
+    },
+    {
+      "id": "blizz-31171982",
+      "postId": 31171982,
+      "topicId": 2435830,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-04T00:37:13.047Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Game just deleted ALL my UI presets",
+        "es": "Game just deleted ALL my UI presets"
+      },
+      "summary": {
+        "en": "We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re...",
+        "es": "We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re continuing to dig into whether previously lost settings can be restored.</p>\n<p>We know it really sucks to lose your settings, and we’re sorry you’ve had to deal with this. Thanks for sticking with us while we investigate solutions.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>We believe we’ve addressed the root cause of this issue, and you should now be able to log in and play without concern about further loss of macros, UI settings, or keybinds. We’re continuing to dig into whether previously lost settings can be restored.</p>\n<p>We know it really sucks to lose your settings, and we’re sorry you’ve had to deal with this. Thanks for sticking with us while we investigate solutions.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/game-just-deleted-all-my-ui-presets/2435830/173"
     },
     {
       "id": "blizz-6557483",
@@ -1232,174 +1400,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/midnight-1217-known-issues-and-information-updated-december-2/2435304/10"
-    },
-    {
-      "id": "blizz-31140781",
-      "postId": 31140781,
-      "topicId": 2435304,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Linxy (Community Manager)",
-      "dateRaw": "2026-12-02T00:25:05.813Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Midnight: 12.1.7 Known Issues and Information - Updated December 2",
-        "es": "Midnight: 12.1.7 Problemas Conocidos and Information - Updated December 2"
-      },
-      "summary": {
-        "en": "The Midnight: Echoes of the Worldcore content update is now live. Please read on for a list of known issues that we’re working on and further information about this update. \n\nUpdat...",
-        "es": "The Midnight: Echoes of the Worldcore content update is Ya Disponible. Please read on for a list of Problemas Conocidos that we’re working on and further information about this upd..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>The <em>Midnight: Echoes of the Worldcore</em> content update is now live. Please read on for a list of known issues that we’re working on and further information about this update.</p>\n<blockquote>\n<p><em>Updated: December 2 at 5:45pm PST</em></p>\n</blockquote>\n<h1><a name=\"p-31140781-echoes-of-the-worldcore-information-1\" class=\"anchor\" href=\"#p-31140781-echoes-of-the-worldcore-information-1\" aria-label=\"Heading link\"></a>ECHOES OF THE WORLDCORE INFORMATION</h1>\n<h3><a name=\"p-31140781-omnium-folio-2\" class=\"anchor\" href=\"#p-31140781-omnium-folio-2\" aria-label=\"Heading link\"></a>Omnium Folio</h3>\n<p>With the new runes added to the Omnium Folio, players will need to reassign their existing points, giving them the opportunity to select the new nodes as they work toward unlocking their next point.</p>\n<h1><a name=\"p-31140781-echoes-of-the-worldcore-known-issues-3\" class=\"anchor\" href=\"#p-31140781-echoes-of-the-worldcore-known-issues-3\" aria-label=\"Heading link\"></a>ECHOES OF THE WORLDCORE KNOWN ISSUES</h1>\n<h3><a name=\"p-31140781-classes-4\" class=\"anchor\" href=\"#p-31140781-classes-4\" aria-label=\"Heading link\"></a>Classes</h3>\n<ul>\n<li><code>new</code> The Hunter Animal Companion slot sometimes disappears in the Stable.</li>\n<li><code>fixed</code> <s>Death Knights are unable to engrave Runeforging to weapons.</s></li>\n</ul>\n<h3><a name=\"p-31140781-housing-5\" class=\"anchor\" href=\"#p-31140781-housing-5\" aria-label=\"Heading link\"></a>Housing</h3>\n<ul>\n<li><code>new</code> Winter Veil Pine Tree decor sometimes can’t be added to the Housing catalog.</li>\n<li>Tattered Theater Curtain has a visible gap between the front and back curtains.</li>\n<li>Player respawns outside the room for 1–5 seconds if the Entry room has been moved.</li>\n<li>Blue Vulpera Cushion shows additional cushions in model.</li>\n<li>Some seating decor positions players at an incorrect height when seated.</li>\n<li>Striped Theater Curtain has a dye slot that is not affecting the color.</li>\n</ul>\n<h3><a name=\"p-31140781-items-6\" class=\"anchor\" href=\"#p-31140781-items-6\" aria-label=\"Heading link\"></a>Items</h3>\n<ul>\n<li><code>new</code> Unable to add Winter Veil Pine Tree decor to the Housing catalog.</li>\n<li>Tabards are clipping through chest armor pieces.</li>\n</ul>\n<h3><a name=\"p-31140781-omnium-folio-7\" class=\"anchor\" href=\"#p-31140781-omnium-folio-7\" aria-label=\"Heading link\"></a>Omnium Folio</h3>\n<ul>\n<li><code>new</code> Runes can sometimes hit out of combat creatures.</li>\n</ul>\n<h3><a name=\"p-31140781-reputation-8\" class=\"anchor\" href=\"#p-31140781-reputation-8\" aria-label=\"Heading link\"></a>Reputation</h3>\n<ul>\n<li><code>new</code> Nightfallen reputation may sometimes reset to Neutral.</li>\n</ul>\n<h3><a name=\"p-31140781-user-interface-and-accessibility-9\" class=\"anchor\" href=\"#p-31140781-user-interface-and-accessibility-9\" aria-label=\"Heading link\"></a>User Interface and Accessibility</h3>\n<ul>\n<li><code>new</code> Some UI settings may reset after switching from Talebound to Midnight.</li>\n<li><code>new</code> World rendering may flicker when Anti-Aliasing is set to Multisample Techniques.\n<ul>\n<li><em>Note: Changing Anti-Aliasing settings to not use Multisample Techniques resolves the issue.</em></li>\n</ul>\n</li>\n<li>Gaining a level while in Edit Mode causes any unsaved changes to reset.</li>\n<li>Cooldown Manager shows a “No buff to track” tooltip for empty trinket buff slots instead of hiding them.</li>\n<li>Lighting changes on the character select screen.</li>\n</ul>\n<h2><a name=\"p-31140781-world-10\" class=\"anchor\" href=\"#p-31140781-world-10\" aria-label=\"Heading link\"></a>World</h2>\n<ul>\n<li><code>new</code> Cannot enter <em>Dragonflight</em> raids and dungeons.</li>\n<li><code>fixed</code> <s>Some instances of disconnections in Silvermoon and in the Venomous Abyss raid.</s>\n<ul>\n<li><em>Note: Reset the raid instance if you’re still encountering disconnects.</em></li>\n</ul>\n</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>The <em>Midnight: Echoes of the Worldcore</em> content update ahora es live. Please read on for a list of known issues that we’re working on and further information about this update.</p>\n<blockquote>\n<p><em>Updated: December 2 at 5:45pm PST</em></p>\n</blockquote>\n<h1><a name=\"p-31140781-echoes-of-the-worldcore-information-1\" class=\"anchor\" href=\"#p-31140781-echoes-of-the-worldcore-information-1\" aria-label=\"Heading link\"></a>ECHOES OF THE WORLDCORE INFORMATION</h1>\n<h3><a name=\"p-31140781-omnium-folio-2\" class=\"anchor\" href=\"#p-31140781-omnium-folio-2\" aria-label=\"Heading link\"></a>Omnium Folio</h3>\n<p>With the new runes added to the Omnium Folio, players will need to reassign their existing points, giving them the opportunity to select the new nodes as they work toward unlocking their next point.</p>\n<h1><a name=\"p-31140781-echoes-of-the-worldcore-known-issues-3\" class=\"anchor\" href=\"#p-31140781-echoes-of-the-worldcore-known-issues-3\" aria-label=\"Heading link\"></a>ECHOES OF THE WORLDCORE KNOWN ISSUES</h1>\n<h3><a name=\"p-31140781-classes-4\" class=\"anchor\" href=\"#p-31140781-classes-4\" aria-label=\"Heading link\"></a>Classes</h3>\n<ul>\n<li><code>new</code> The Hunter Animal Companion slot sometimes disappears in the Stable.</li>\n<li><code>fixed</code> <s>Death Knights are unable to engrave Runeforging to weapons.</s></li>\n</ul>\n<h3><a name=\"p-31140781-housing-5\" class=\"anchor\" href=\"#p-31140781-housing-5\" aria-label=\"Heading link\"></a>Housing</h3>\n<ul>\n<li><code>new</code> Winter Veil Pine Tree decor sometimes can’t be added to the Housing catalog.</li>\n<li>Tattered Theater Curtain has a visible gap between the front and back curtains.</li>\n<li>Player respawns outside the room for 1–5 seconds if the Entry room has been moved.</li>\n<li>Blue Vulpera Cushion shows additional cushions in model.</li>\n<li>Some seating decor positions players at an incorrect height when seated.</li>\n<li>Striped Theater Curtain has a dye slot that is not affecting the color.</li>\n</ul>\n<h3><a name=\"p-31140781-items-6\" class=\"anchor\" href=\"#p-31140781-items-6\" aria-label=\"Heading link\"></a>Items</h3>\n<ul>\n<li><code>new</code> Unable to add Winter Veil Pine Tree decor to the Housing catalog.</li>\n<li>Tabards are clipping through chest armor pieces.</li>\n</ul>\n<h3><a name=\"p-31140781-omnium-folio-7\" class=\"anchor\" href=\"#p-31140781-omnium-folio-7\" aria-label=\"Heading link\"></a>Omnium Folio</h3>\n<ul>\n<li><code>new</code> Runes can sometimes hit out of combat creatures.</li>\n</ul>\n<h3><a name=\"p-31140781-reputation-8\" class=\"anchor\" href=\"#p-31140781-reputation-8\" aria-label=\"Heading link\"></a>Reputation</h3>\n<ul>\n<li><code>new</code> Nightfallen reputation may sometimes reset to Neutral.</li>\n</ul>\n<h3><a name=\"p-31140781-user-interface-and-accessibility-9\" class=\"anchor\" href=\"#p-31140781-user-interface-and-accessibility-9\" aria-label=\"Heading link\"></a>User Interface and Accessibility</h3>\n<ul>\n<li><code>new</code> Some UI settings may reset after switching from Talebound to Midnight.</li>\n<li><code>new</code> World rendering may flicker when Anti-Aliasing is set to Multisample Techniques.\n<ul>\n<li><em>Note: Changing Anti-Aliasing settings to not use Multisample Techniques resolves the issue.</em></li>\n</ul>\n</li>\n<li>Gaining a level while in Edit Mode causes any unsaved changes to reset.</li>\n<li>Cooldown Manager shows a “No buff to track” tooltip for empty trinket buff slots instead of hiding them.</li>\n<li>Lighting changes on the character select screen.</li>\n</ul>\n<h2><a name=\"p-31140781-world-10\" class=\"anchor\" href=\"#p-31140781-world-10\" aria-label=\"Heading link\"></a>World</h2>\n<ul>\n<li><code>new</code> Cannot enter <em>Dragonflight</em> raids and dungeons.</li>\n<li><code>fixed</code> <s>Some instances of disconnections in Silvermoon and in the Venomous Abyss raid.</s>\n<ul>\n<li><em>Note: Reset the raid instance if you’re still encountering disconnects.</em></li>\n</ul>\n</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/midnight-1217-known-issues-and-information-updated-december-2/2435304/1"
-    },
-    {
-      "id": "blizz-31138095",
-      "postId": 31138095,
-      "topicId": 2403040,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-01T21:58:48.088Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "WoW: Forever Hotfixes - December 1, 2026",
-        "es": "WoW: Forever Correcciones en Vivo - December 1, 2026"
-      },
-      "summary": {
-        "en": "December 1, 2026 \nClasses \n\nStamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.\nHealth granted by bandages, food, and healing ...",
-        "es": "December 1, 2026 \nClasses \n\nStamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.\nHealth granted by bandages, food, and healing ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 1, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li>Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.</li>\n<li>Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%.</li>\n<li>Mana gained from drinks increased by 25%.</li>\n<li><em>Developers’ notes: With the changes above, we’re increasing the health of a typical leveling character by about 25%, varying by class and gearing. We expect typical players at level 60 with dungeon or Honor gear to gain about 35% health with this adjustment. Please see the first notes in the <strong>Dungeons</strong>, <strong>Enemies and NPCs</strong>, and <strong>Player versus Player</strong> sections below.</em></li>\n<li><strong>Druid</strong>\n<ul>\n<li>Demoralizing Roar now correctly taps targets to the Druid when cast.</li>\n<li><strong>Feral</strong>\n<ul>\n<li>Fixed an issue where Feral Charge (Cat) was causing Prowl to break when the result was No Path Available or No Line of Sight.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Mage</strong>\n<ul>\n<li><strong>Arcane</strong>\n<ul>\n<li>Fixed an issue where Frostfire Bolt was gaining two times the normal benefit from Arcane Blast stacks.</li>\n<li>Fixed an issue where Blizzard was still rolling for Clearcasting activations at lower ranks and rolling twice on max rank.</li>\n</ul>\n</li>\n<li><strong>Fire</strong>\n<ul>\n<li>Fixed an issue where casting Pyroblast back-to-back caused the second Pyroblast to still benefit from your active Heating Up stacks minus 1.</li>\n</ul>\n</li>\n<li><strong>Frost</strong>\n<ul>\n<li>Fingers of Frost no longer rolls 1 time for every target struck by an Area of Effect. It now rolls 1 time per wave of Blizzard.</li>\n<li><em>Developers’ notes: There is still a high likelihood that during the entire channeled duration of Blizzard that Fingers of Frost activates, but this will prevent the spamming of the proc while channeling Blizzard.</em></li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Priest</strong>\n<ul>\n<li>Corrected an interaction where Soulstone would not trigger for a Priest with Spirit of Redemption. Soulstone resurrection should now be available after Spirit of Redemption ends.</li>\n<li>Shadow Focus now increases the chance that your Mana Burn spell lands.</li>\n</ul>\n</li>\n<li><strong>Rogue</strong>\n<ul>\n<li>Fixed an issue where the Hack and Slash talent was failing to reapply correctly after resurrecting in a battleground.</li>\n<li>Sap no longer has a chance to increase your weapon skill.\n<ul>\n<li><em>Developers’ notes: This is changed because Sap doesn’t break stealth like it does in Classic Era.</em></li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Shaman</strong>\n<ul>\n<li>Fixed an issue where Windfury Totem was not granting its increase to attack power on the attack.</li>\n</ul>\n</li>\n<li><strong>Warlock</strong>\n<ul>\n<li>Fixed an issue where succubus and incubus were not getting the correct spell critical strike chance.</li>\n<li><strong>Affliction</strong>\n<ul>\n<li>Fixed a bug where Wrack was being pushed to player’s action bars whenever they learned it or changed specializations.</li>\n</ul>\n</li>\n<li><strong>Demonology</strong>\n<ul>\n<li>Fixed an issue where players would lose their Demonic Sacrifice buff whenever they logged in and had a pet active from the Demonic Pact talent.</li>\n</ul>\n</li>\n<li><strong>Destruction</strong>\n<ul>\n<li>Fixed an issue where Bane of Havoc would fail to continue functioning under certain conditions such as changing your Bane of Havoc target while the original target was not dead, or the original target despawned with Bane of Havoc active.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li>Damage done by enemies in high-level (50+) dungeons increased by 10%.</li>\n<li><em>Developers’ notes: This goes along with the increase to player health noted above. Enemies in lower-level dungeons have not been adjusted.</em></li>\n<li><strong>Blackmaw Hold</strong>\n<ul>\n<li>Blackmaw and Legashi creatures in the exterior portion of Blackmaw Hold should now properly leash at a reasonable distance.</li>\n</ul>\n</li>\n<li><strong>City of Dalaran</strong>\n<ul>\n<li>The lever to open the Sewer Grate entering the city should no longer become inactive and unable to use for long periods of time.</li>\n</ul>\n</li>\n<li><strong>Dire Maul</strong>\n<ul>\n<li>Immol’thar should no longer fail to respawn when reset.</li>\n<li>Tsu’zee should no longer fail to respawn when reset.</li>\n</ul>\n</li>\n<li><strong>Excavation Site: Wetlands</strong>\n<ul>\n<li>Muculet Rot effect reduced.</li>\n</ul>\n</li>\n<li><strong>Scholomance</strong>\n<ul>\n<li>Rattlegore should no longer fail to respawn when reset.</li>\n</ul>\n</li>\n<li><strong>Stratholme</strong>\n<ul>\n<li>Timmy the Cruel should no longer fail to respawn when reset.</li>\n<li>Ramstein the Gorger should no longer fail to respawn when reset.</li>\n<li>The gates and doors inside Stratholme should now properly Close and Open when Baron Rivendare enters and leave combat.</li>\n<li>Loot from Jarien and Sothos is now granted to the party (was lootable by the player who opened the chest).</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Damage done by all outdoor world enemies increased by 20%.</li>\n<li><em>Developers’ notes: This goes along with the increase to player health noted above.</em></li>\n<li>The Blackthorne’s Ward buff that Blackthorne Cultists on the Summit of Eternity cast can no longer be purged by ordinary dispel effects and now correctly reduces damage taken.</li>\n<li>Executor Asharell should no longer despawn immediately after being slain.</li>\n<li>Furze can no longer be engaged in combat.\n<ul>\n<li><em>Developers’ notes: This NPC has a quest for those who are Friendly with Timbermaw Hold.</em></li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>The Magician’s Cord purchased with Undermine Reals is now available to priests and warlocks.</li>\n<li>Don Rodrigo’s Band is no longer class restricted.</li>\n<li>Don Julio’s Band and Don Rodrigo’s Band share a unique equip category, allowing players to only equip one of the two at a time.</li>\n<li>The Plated Armorfish no longer has its Armor multiplied by Bear Form and Dire Bear Form.</li>\n<li>Fixed an issue where some Bleed effects on items like the Barman Shanker were incorrectly flagged to interact partially with the target’s armor.</li>\n</ul>\n<p><strong>Player versus Player</strong></p>\n<ul>\n<li>Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.</li>\n<li>Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%.</li>\n<li>Mana gained from drinks increased by 25%.</li>\n<li><em>Developers’ notes: The above are a part of a larger strategy to address PvP balance concerns, specifically the quick lethality of burst damage in many PvP situations. We will continue to closely monitor PvP, as we expect to make further changes to PvP balance.</em></li>\n<li><strong>Mage</strong>\n<ul>\n<li>Frigid Power is now categorized as Magic and can be dispelled.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Professions</strong></p>\n<ul>\n<li><strong>Cooking</strong>\n<ul>\n<li>Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour.</li>\n<li>Skywall Souffle now only requires one Small Egg to craft.</li>\n</ul>\n</li>\n<li><strong>Engineering</strong>\n<ul>\n<li>The patterns for SAF-T Tabs and SAF-T Copper Bomb have been corrected to require Linen Cloth (was incorrectly a Linen Cloak).</li>\n</ul>\n</li>\n</ul>\n<p><strong>Races</strong></p>\n<ul>\n<li><strong>Undead</strong>\n<ul>\n<li>Touch of the Grave can no longer activate on targets affected by breakable crowd control or roots, such as Frost Nova.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Tanaris - Fixed an issue where the Model 4711-FTZ Power Source would not clean up from bags after completing the quest “Tanaris Field Sampling.”</li>\n<li>Dustwallow Marsh - Fixed an issue where players could fail to spy on Jaina during the quest “The Return of the King?”</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 1, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li>Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.</li>\n<li>Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%.</li>\n<li>Mana gained from drinks increased by 25%.</li>\n<li><em>Developers’ notes: With the changes above, we’re increasing the health of a typical leveling character by about 25%, varying by class and gearing. We expect typical players at level 60 with dungeon or Honor gear to gain about 35% health with this adjustment. Please see the first notes in the <strong>Dungeons</strong>, <strong>Enemies and NPCs</strong>, and <strong>JUGADOR CONTRA JUGADOR (JcJ)</strong> sections below.</em></li>\n<li><strong>DRUIDA</strong>\n<ul>\n<li>Demoralizing Roar now correctly taps targets to the Druid when cast.</li>\n<li><strong>Feral</strong>\n<ul>\n<li>Fixed an issue where Feral Charge (Cat) was causing Prowl to break when the result was No Path Available or No Line of Sight.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>MAGO</strong>\n<ul>\n<li><strong>Arcano</strong>\n<ul>\n<li>Fixed an issue where Frostfire Bolt was gaining two times the normal benefit from Arcano Blast stacks.</li>\n<li>Fixed an issue where Blizzard was still rolling for Clearcasting activations at lower ranks and rolling twice on max rank.</li>\n</ul>\n</li>\n<li><strong>Fuego</strong>\n<ul>\n<li>Fixed an issue where casting Pyroblast back-to-back caused the second Pyroblast to still benefit from your active Heating Up stacks minus 1.</li>\n</ul>\n</li>\n<li><strong>Escarcha</strong>\n<ul>\n<li>Fingers of Escarcha no longer rolls 1 time for every target struck by an Area of Effect. It now rolls 1 time per wave of Blizzard.</li>\n<li><em>Developers’ notes: There is still a high likelihood that during the entire channeled duration of Blizzard that Fingers of Escarcha activates, but this will prevent the spamming of the proc while channeling Blizzard.</em></li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>SACERDOTE</strong>\n<ul>\n<li>Corrected an interaction where Soulstone would not trigger for a Priest with Spirit of Redemption. Soulstone resurrection should now be available after Spirit of Redemption ends.</li>\n<li>Sombras Focus ahora aumenta the chance that your Mana Burn spell lands.</li>\n</ul>\n</li>\n<li><strong>PÍCARO</strong>\n<ul>\n<li>Fixed an issue where the Hack and Slash talent was failing to reapply correctly after resurrecting in a battleground.</li>\n<li>Sap no longer has a chance to increase your weapon skill.\n<ul>\n<li><em>Developers’ notes: This is changed because Sap doesn’t break stealth like it does in Classic Era.</em></li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>CHAMÁN</strong>\n<ul>\n<li>Fixed an issue where Windfury Totem was not granting its increase to attack power on the attack.</li>\n</ul>\n</li>\n<li><strong>BRUJO</strong>\n<ul>\n<li>Fixed an issue where succubus and incubus were not getting the correct spell critical strike chance.</li>\n<li><strong>Aflicción</strong>\n<ul>\n<li>Fixed a bug where Wrack was being pushed to player’s action bars whenever they learned it or changed specializations.</li>\n</ul>\n</li>\n<li><strong>Demonología</strong>\n<ul>\n<li>Fixed an issue where players would lose their Demonic Sacrifice buff whenever they logged in and had a pet active from the Demonic Pact talent.</li>\n</ul>\n</li>\n<li><strong>Destrucción</strong>\n<ul>\n<li>Fixed an issue where Bane of Devastación would fail to continue functioning under certain conditions such as changing your Bane of Devastación target while the original target was not dead, or the original target despawned with Bane of Devastación active.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li>Damage done by enemies in high-level (50+) dungeons increased by 10%.</li>\n<li><em>Developers’ notes: This goes along with the increase to player health noted above. Enemies in lower-level dungeons have not been adjusted.</em></li>\n<li><strong>Blackmaw Hold</strong>\n<ul>\n<li>Blackmaw and Legashi creatures in the exterior portion of Blackmaw Hold should now properly leash at a reasonable distance.</li>\n</ul>\n</li>\n<li><strong>City of Dalaran</strong>\n<ul>\n<li>The lever to open the Sewer Grate entering the city should no longer become inactive and unable to use for long periods of time.</li>\n</ul>\n</li>\n<li><strong>Dire Maul</strong>\n<ul>\n<li>Immol’thar should no longer fail to respawn when reset.</li>\n<li>Tsu’zee should no longer fail to respawn when reset.</li>\n</ul>\n</li>\n<li><strong>Excavation Site: Wetlands</strong>\n<ul>\n<li>Muculet Rot effect reduced.</li>\n</ul>\n</li>\n<li><strong>Scholomance</strong>\n<ul>\n<li>Rattlegore should no longer fail to respawn when reset.</li>\n</ul>\n</li>\n<li><strong>Stratholme</strong>\n<ul>\n<li>Timmy the Cruel should no longer fail to respawn when reset.</li>\n<li>Ramstein the Gorger should no longer fail to respawn when reset.</li>\n<li>The gates and doors inside Stratholme should now properly Close and Open when Baron Rivendare enters and leave combat.</li>\n<li>Loot from Jarien and Sothos ahora es granted to the party (was lootable by the player who opened the chest).</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Damage done by all outdoor world enemies increased by 20%.</li>\n<li><em>Developers’ notes: This goes along with the increase to player health noted above.</em></li>\n<li>The Blackthorne’s Ward buff that Blackthorne Cultists on the Summit of Eternity cast can no longer be purged by ordinary dispel effects and now correctly reduces damage taken.</li>\n<li>Executor Asharell should no longer despawn immediately after being slain.</li>\n<li>Furze can no longer be engaged in combat.\n<ul>\n<li><em>Developers’ notes: This NPC has a quest for those who are Friendly with Timbermaw Hold.</em></li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>The Magician’s Cord purchased with Undermine Reals ahora es available to priests and warlocks.</li>\n<li>Don Rodrigo’s Band is no longer class restricted.</li>\n<li>Don Julio’s Band and Don Rodrigo’s Band share a unique equip category, allowing players to only equip one of the two at a time.</li>\n<li>The Plated Armorfish no longer has its Armor multiplied by Bear Form and Dire Bear Form.</li>\n<li>Fixed an issue where some Bleed effects on items like the Barman Shanker were incorrectly flagged to interact partially with the target’s armor.</li>\n</ul>\n<p><strong>JUGADOR CONTRA JUGADOR (JcJ)</strong></p>\n<ul>\n<li>Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina.</li>\n<li>Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%.</li>\n<li>Mana gained from drinks increased by 25%.</li>\n<li><em>Developers’ notes: The above are a part of a larger strategy to address PvP balance concerns, specifically the quick lethality of burst damage in many PvP situations. We will continue to closely monitor PvP, as we expect to make further changes to PvP balance.</em></li>\n<li><strong>MAGO</strong>\n<ul>\n<li>Frigid Power ahora es categorized as Magic and can be dispelled.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Professions</strong></p>\n<ul>\n<li><strong>Cooking</strong>\n<ul>\n<li>Pincer Bites and Skywall Souffle now require Mild Spices to craft rather than Simple Flour.</li>\n<li>Skywall Souffle now only requires one Small Egg to craft.</li>\n</ul>\n</li>\n<li><strong>Engineering</strong>\n<ul>\n<li>The patterns for SAF-T Tabs and SAF-T Copper Bomb have been corrected to require Linen Cloth (was incorrectly a Linen Cloak).</li>\n</ul>\n</li>\n</ul>\n<p><strong>Races</strong></p>\n<ul>\n<li><strong>Undead</strong>\n<ul>\n<li>Touch of the Grave can no longer activate on targets affected by breakable crowd control or roots, such as Escarcha Nova.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>Tanaris - Fixed an issue where the Model 4711-FTZ Power Source would not clean up from bags after completing the quest “Tanaris Field Sampling.”</li>\n<li>Dustwallow Marsh - Fixed an issue where players could fail to spy on Jaina during the quest “The Return of the King?”</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040/17"
-    },
-    {
-      "id": "blizz-31134514",
-      "postId": 31134514,
-      "topicId": 2434846,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Whimsickle (WoW Developer)",
-      "dateRaw": "2026-12-01T18:06:39.589Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Midnight: Eclipse Testing Schedule",
-        "es": "Midnight: Eclipse Testing Schedule"
-      },
-      "summary": {
-        "en": "Greetings! \nThe raid testing schedule is very fluid and subject to the realities of a test environment. There’s the possibility of having to change the time of a testing session, c...",
-        "es": "Greetings! \nThe Banda testing schedule is very fluid and subject to the realities of a test environment. There’s the possibility of having to change the time of a testing session, ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings!</p>\n<p>The raid testing schedule is very fluid and subject to the realities of a test environment. There’s the possibility of having to change the time of a testing session, change the bosses being tested, or cancel a test entirely due to bugs, server hardware issues, etc.</p>\n<p>Multiple vendors are set up on the PTR in Silvermoon City, Stormwind and Orgrimmar to allow players to quickly and easily test out end-game content (Profession Vendors and Trainers, Class Set Vendors, PvP Gear Vendors, and Trinket Vendors).</p>\n<p>Keep an eye on the PTR forum for the encounter feedback threads and the latest information. Thank you in advance for testing and providing feedback.</p>\n<h2><a name=\"p-31134514-midnight-eclipse-raid-testing-schedule-1\" class=\"anchor\" href=\"#p-31134514-midnight-eclipse-raid-testing-schedule-1\" aria-label=\"Heading link\"></a>Midnight: Eclipse Raid Testing Schedule</h2>\n<p><em>The final boss in the Worldcore will not be available for testing.</em></p>\n<blockquote>\n<h2>Thursday, December 3</h2>\n<ul>\n<li>\n<h2><strong>Heroic</strong></h2>\n<ul>\n<li><strong>Azhemoth</strong> – 11:00 PST (14:00 EST, 20:00 CET)</li>\n<li><strong>Keth’rezar, Oblivion’s Grasp</strong> – 12:00 PST (15:00 EST, 21:00 CET)</li>\n<li><strong>Forgewatcher Eccutus</strong> – 13:00 PST (16:00 EST, 22:00 CET)</li>\n<li><strong>Vixilath</strong> – 14:00 PST (17:00 EST, 23:00 CET)</li>\n</ul>\n</li>\n</ul>\n<h2>Friday, December 4</h2>\n<ul>\n<li>\n<h2><strong>Heroic</strong></h2>\n<ul>\n<li><strong>Gemellus Prime</strong> – 11:00 PST (14:00 EST, 20:00 CET)</li>\n<li><strong>The Oracle</strong> – 12:00 PST (15:00 EST, 21:00 CET)</li>\n<li><strong>Echo of Archaedas</strong> – 13:00 PST (16:00 EST, 22:00 CET)</li>\n<li><strong>Noctinaxx</strong> <strong>(The Gearhold)</strong> – 14:00 PST (17:00 EST, 23:00 CET)</li>\n</ul>\n</li>\n</ul>\n<h2>Thursday, December 10</h2>\n<ul>\n<li>\n<h2><strong>Mythic</strong></h2>\n<ul>\n<li><strong>Azhemoth</strong> – 11:00 PST (14:00 EST, 20:00 CET)</li>\n<li><strong>Keth’rezar, Oblivion’s Grasp</strong> – 12:00 PST (15:00 EST, 21:00 CET)</li>\n<li><strong>Forgewatcher Eccutus</strong> – 13:00 PST (16:00 EST, 22:00 CET)</li>\n<li><strong>Vixilath</strong> – 14:00 PST (17:00 EST, 23:00 CET)</li>\n</ul>\n</li>\n</ul>\n<h2>Friday, December 11</h2>\n<ul>\n<li>\n<h2><strong>Mythic</strong></h2>\n<ul>\n<li><strong>Gemellus Prime</strong>– 11:00 PST (14:00 EST, 20:00 CET)</li>\n<li><strong>The Oracle</strong> – 12:00 PST (15:00 EST, 21:00 CET)</li>\n<li><strong>Echo of Archaedas</strong> – 13:00 PST (16:00 EST, 22:00 CET)</li>\n<li><strong>Noctinaxx</strong> – 14:00 PST (17:00 EST, 23:00 CET)</li>\n</ul>\n</li>\n<li>\n<h2>The Worldcore - Normal</h2>\n<ul>\n<li>Start – 15:00 PST (18:00 EST, 00:00 CET)</li>\n<li>End – Monday, December 14 at 10:00 PST (13:00 EST, 19:00 CET)</li>\n</ul>\n</li>\n<li>\n<h2>The Gearhold - World</h2>\n<ul>\n<li>Start – 15:00 PST (18:00 EST, 00:00 CET)</li>\n<li>End – Monday, December 14 at 10:00 PST (13:00 EST, 19:00 CET)</li>\n</ul>\n</li>\n</ul>\n</blockquote>\n<p>Q: How do I get into the raid zone?</p>\n<p><em>A: In Silvermoon City, Orgrimmar, or Stormwind, you may speak to Nexus-Lord Donjon Rade to teleport into the raid zone while it is open for testing. (The option to teleport will not be available when the zone is not open for testing.)</em></p>\n<p>Q: What character should I use to test the raid?</p>\n<p><em>A: Whichever you prefer. We will be scaling players’ effective level to 90 for raid testing, and their item level to an appropriate threshold for the encounter(s) being tested.</em></p>\n<p>Q: How long does testing last?</p>\n<p><em>A: The primary purpose of testing is to give us the information we need to balance the encounters, evaluate how mechanics are playing out in practice, and identify bugs. Once we’re satisfied that we’ve received that information for a given encounter, we’ll be shutting down testing. Usually this takes around 1 hour per encounter, but there are no guarantees.</em></p>\n<p>Q: How do I report feedback or bugs?</p>\n<p><em>A: We’ll be posting encounter feedback threads each week prior to the start of the raid tests. Additionally, you can also submit your feedback through the in-game Issue Reporter tool.</em></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings!</p>\n<p>The raid testing schedule is very fluid and subject to the realities of a test environment. There’s the possibility of having to change the time of a testing session, change the bosses being tested, or cancel a test entirely due to bugs, server hardware issues, etc.</p>\n<p>Multiple vendors are set up on the PTR in Silvermoon City, Stormwind and Orgrimmar to allow players to quickly and easily test out end-game content (Profession Vendors and Trainers, Class Set Vendors, PvP Gear Vendors, and Trinket Vendors).</p>\n<p>Keep an eye on the PTR forum for the encounter feedback threads and the latest information. Thank you in advance for testing and providing feedback.</p>\n<h2><a name=\"p-31134514-midnight-eclipse-raid-testing-schedule-1\" class=\"anchor\" href=\"#p-31134514-midnight-eclipse-raid-testing-schedule-1\" aria-label=\"Heading link\"></a>Midnight: Eclipse Raid Testing Schedule</h2>\n<p><em>The final boss in the Worldcore will not be available for testing.</em></p>\n<blockquote>\n<h2>Thursday, December 3</h2>\n<ul>\n<li>\n<h2><strong>Heroic</strong></h2>\n<ul>\n<li><strong>Azhemoth</strong> – 11:00 PST (14:00 EST, 20:00 CET)</li>\n<li><strong>Keth’rezar, Oblivion’s Grasp</strong> – 12:00 PST (15:00 EST, 21:00 CET)</li>\n<li><strong>Forgewatcher Eccutus</strong> – 13:00 PST (16:00 EST, 22:00 CET)</li>\n<li><strong>Vixilath</strong> – 14:00 PST (17:00 EST, 23:00 CET)</li>\n</ul>\n</li>\n</ul>\n<h2>Friday, December 4</h2>\n<ul>\n<li>\n<h2><strong>Heroic</strong></h2>\n<ul>\n<li><strong>Gemellus Prime</strong> – 11:00 PST (14:00 EST, 20:00 CET)</li>\n<li><strong>The Oracle</strong> – 12:00 PST (15:00 EST, 21:00 CET)</li>\n<li><strong>Echo of Archaedas</strong> – 13:00 PST (16:00 EST, 22:00 CET)</li>\n<li><strong>Noctinaxx</strong> <strong>(The Gearhold)</strong> – 14:00 PST (17:00 EST, 23:00 CET)</li>\n</ul>\n</li>\n</ul>\n<h2>Thursday, December 10</h2>\n<ul>\n<li>\n<h2><strong>Mythic</strong></h2>\n<ul>\n<li><strong>Azhemoth</strong> – 11:00 PST (14:00 EST, 20:00 CET)</li>\n<li><strong>Keth’rezar, Oblivion’s Grasp</strong> – 12:00 PST (15:00 EST, 21:00 CET)</li>\n<li><strong>Forgewatcher Eccutus</strong> – 13:00 PST (16:00 EST, 22:00 CET)</li>\n<li><strong>Vixilath</strong> – 14:00 PST (17:00 EST, 23:00 CET)</li>\n</ul>\n</li>\n</ul>\n<h2>Friday, December 11</h2>\n<ul>\n<li>\n<h2><strong>Mythic</strong></h2>\n<ul>\n<li><strong>Gemellus Prime</strong>– 11:00 PST (14:00 EST, 20:00 CET)</li>\n<li><strong>The Oracle</strong> – 12:00 PST (15:00 EST, 21:00 CET)</li>\n<li><strong>Echo of Archaedas</strong> – 13:00 PST (16:00 EST, 22:00 CET)</li>\n<li><strong>Noctinaxx</strong> – 14:00 PST (17:00 EST, 23:00 CET)</li>\n</ul>\n</li>\n<li>\n<h2>The Worldcore - Normal</h2>\n<ul>\n<li>Start – 15:00 PST (18:00 EST, 00:00 CET)</li>\n<li>End – Monday, December 14 at 10:00 PST (13:00 EST, 19:00 CET)</li>\n</ul>\n</li>\n<li>\n<h2>The Gearhold - World</h2>\n<ul>\n<li>Start – 15:00 PST (18:00 EST, 00:00 CET)</li>\n<li>End – Monday, December 14 at 10:00 PST (13:00 EST, 19:00 CET)</li>\n</ul>\n</li>\n</ul>\n</blockquote>\n<p>Q: How do I get into the raid zone?</p>\n<p><em>A: In Silvermoon City, Orgrimmar, or Stormwind, you may speak to Nexus-Lord Donjon Rade to teleport into the raid zone while it is open for testing. (The option to teleport will not be available when the zone is not open for testing.)</em></p>\n<p>Q: What character should I use to test the raid?</p>\n<p><em>A: Whichever you prefer. We will be scaling players’ effective level to 90 for raid testing, and their item level to an appropriate threshold for the encounter(s) being tested.</em></p>\n<p>Q: How long does testing last?</p>\n<p><em>A: The primary purpose of testing is to give us the information we need to balance the encounters, evaluate how mechanics are playing out in practice, and identify bugs. Once we’re satisfied that we’ve received that information for a given encounter, we’ll be shutting down testing. Usually this takes around 1 hour per encounter, but there are no guarantees.</em></p>\n<p>Q: How do I report feedback or bugs?</p>\n<p><em>A: We’ll be posting encounter feedback threads each week prior to the start of the raid tests. Additionally, you can also submit your feedback through the in-game Issue Reporter tool.</em></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/midnight-eclipse-testing-schedule/2434846/1"
-    },
-    {
-      "id": "blizz-31133524",
-      "postId": 31133524,
-      "topicId": 2434761,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-01T17:00:14.585Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Reflecting on Midnight Season 2 Rewards and Upcoming Reward Changes",
-        "es": "Reflecting on Midnight Temporada 2 Rewards and Upcoming Reward Changes"
-      },
-      "summary": {
-        "en": "[Reflecting on Midnight Season 2 Rewards and Upcoming Reward Changes] With the Eclipse content update approaching in the not-so-distant future, we we’re taking some time to review ...",
-        "es": "[Reflecting on Midnight Temporada 2 Rewards and Upcoming Reward Changes] With the Eclipse content update approaching in the not-so-distant future, we we’re taking some time to revi..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\" alt=\"Reflecting on Midnight Season 2 Rewards and Upcoming Reward Changes\" width=\"833\" height=\"468\"></a></p><p>With the Eclipse content update approaching in the not-so-distant future, we we’re taking some time to review our Curse of Ula’tek reward system changes and share some of our upcoming plans for our next major content update. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316984\">View Full Article</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/58/58Z1SPNSGWMT1796063186689.webp\" alt=\"Reflecting on Midnight Season 2 Rewards and Upcoming Reward Changes\" width=\"833\" height=\"468\"></a></p><p>With the Eclipse content update approaching in the not-so-distant future, we we’re taking some time to review our Curse of Ula’tek reward system changes and share some of our upcoming plans for our next major content update. </p><p><a href=\"https://worldofwarcraft.com/en-us/news/24316984\">View Full Article</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/reflecting-on-midnight-season-2-rewards-and-upcoming-reward-changes/2434761/1"
-    },
-    {
-      "id": "blizz-1238980",
-      "postId": 1238980,
-      "topicId": 81128,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-03T02:05:13.260Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Resumen de World of Warcraft: Midnight «Eclipse»",
-        "es": "Resumen de World of Warcraft: Midnight «Eclipse»"
-      },
-      "summary": {
-        "en": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M...",
-        "es": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81128/1"
-    },
-    {
-      "id": "blizz-1238266",
-      "postId": 1238266,
-      "topicId": 81038,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-24T18:05:47.709Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "No te pierdas el cómic «La ascensión de los Al'Aketh» de World of Warcraft: Forever",
-        "es": "No te pierdas el cómic «La ascensión de los Al'Aketh» de World of Warcraft: Forever"
-      },
-      "summary": {
-        "en": "[No te pierdas el cómic «La ascensión de los Al&#39;Aketh» de World of Warcraft: Forever] Acompaña a la condestable Aonda de los cielonatos en su viaje a un asentamiento remoto, y ...",
-        "es": "[No te pierdas el cómic «La ascensión de los Al&#39;Aketh» de World of Warcraft: Forever] Acompaña a la condestable Aonda de los cielonatos en su viaje a un asentamiento remoto, y ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\" alt=\"No te pierdas el cómic «La ascensión de los Al'Aketh» de World of Warcraft: Forever\" width=\"833\" height=\"468\"></a></p><p>Acompaña a la condestable Aonda de los cielonatos en su viaje a un asentamiento remoto, y todo a la sombra de una amenaza creciente. Ella decide no levantar sospechas para averiguar qué hay detrás de todo, pero se ve rodeada por planes ocultos y una devoción fanática. Y, en una tierra gobernada por los vientos, la devoción ciega puede transformarse en una tormenta. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24317680\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/vy/VYCRJ3IWOCRE1795064713678.png\" alt=\"No te pierdas el cómic «La ascensión de los Al'Aketh» de World of Warcraft: Forever\" width=\"833\" height=\"468\"></a></p><p>Acompaña a la condestable Aonda de los cielonatos en su viaje a un asentamiento remoto, y todo a la sombra de una amenaza creciente. Ella decide no levantar sospechas para averiguar qué hay detrás de todo, pero se ve rodeada por planes ocultos y una devoción fanática. Y, en una tierra gobernada por los vientos, la devoción ciega puede transformarse en una tormenta. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24317680\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/no-te-pierdas-el-c%C3%B3mic-%C2%ABla-ascensi%C3%B3n-de-los-alaketh%C2%BB-de-world-of-warcraft-forever/81038/1"
     }
   ],
   "blizzardNews": [
