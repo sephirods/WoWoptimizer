@@ -9905,5 +9905,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Patch 12.2 dungeon journal: The Worldcore raid and its bosses."
     }
+  },
+  "blizz-31190437": {
+    "es": {
+      "tldr": [
+        "Se añade decoración de árbol de pino al catálogo de vivienda.",
+        "Se corrigen problemas con Runes y visibilidad de Turalyon.",
+        "Se resuelven problemas de reputación y configuraciones de interfaz."
+      ],
+      "seo_description": "Correcciones en vivo del 4 de diciembre para WoW: Midnight, incluyendo mejoras en vivienda y problemas de reputación."
+    },
+    "en": {
+      "tldr": [
+        "Winter Veil Pine Tree decor added to housing catalog.",
+        "Issues with Runes and Turalyon visibility fixed.",
+        "Reputation and UI settings issues resolved."
+      ],
+      "seo_description": "Live hotfixes for WoW: Midnight on December 4, including housing improvements and reputation issues."
+    }
+  },
+  "blizz-31190252": {
+    "es": {
+      "tldr": [
+        "Reducción de daño para todas las especializaciones de cazador.",
+        "Ajustes en habilidades como Arcano Shot y Hunter's Mark.",
+        "Cambios en mazmorras y misiones para mejorar la jugabilidad."
+      ],
+      "seo_description": "Correcciones en vivo del 4 de diciembre para WoW: Forever, con ajustes significativos para cazadores."
+    },
+    "en": {
+      "tldr": [
+        "Damage reduction for all Hunter specs.",
+        "Adjustments to abilities like Arcane Shot and Hunter's Mark.",
+        "Dungeon and quest changes to improve gameplay."
+      ],
+      "seo_description": "Live hotfixes for WoW: Forever on December 4, featuring significant adjustments for Hunters."
+    }
+  },
+  "blizz-31190077": {
+    "es": {
+      "tldr": [
+        "Problemas al comprar tiempo de juego en WoW: Forever.",
+        "Se resolvió el retraso en la aplicación del tiempo de juego.",
+        "Se disculpan por las molestias causadas a los jugadores."
+      ],
+      "seo_description": "Problemas de compra de suscripción en WoW: Forever, ya resueltos."
+    },
+    "en": {
+      "tldr": [
+        "Issues purchasing game time in WoW: Forever.",
+        "Delay in applying game time resolved.",
+        "Apologies for the inconvenience to players."
+      ],
+      "seo_description": "Subscription purchase issues in WoW: Forever, now resolved."
+    }
+  },
+  "blizz-6559280": {
+    "es": {
+      "tldr": [
+        "Se añade decoración de árbol de pino al catálogo de vivienda.",
+        "Se corrigen problemas con Runes y visibilidad de Turalyon.",
+        "Se resuelven problemas de reputación y configuraciones de interfaz."
+      ],
+      "seo_description": "Correcciones en vivo del 4 de diciembre para WoW: Midnight, incluyendo mejoras en vivienda y problemas de reputación."
+    },
+    "en": {
+      "tldr": [
+        "Winter Veil Pine Tree decor added to housing catalog.",
+        "Issues with Runes and Turalyon visibility fixed.",
+        "Reputation and UI settings issues resolved."
+      ],
+      "seo_description": "Live hotfixes for WoW: Midnight on December 4, including housing improvements and reputation issues."
+    }
+  },
+  "blizz-6559273": {
+    "es": {
+      "tldr": [
+        "Reducción de daño para todas las especializaciones de cazador.",
+        "Ajustes en habilidades como Arcano Shot y Hunter's Mark.",
+        "Cambios en mazmorras y misiones para mejorar la jugabilidad."
+      ],
+      "seo_description": "Correcciones en vivo del 4 de diciembre para WoW: Forever, con ajustes significativos para cazadores."
+    },
+    "en": {
+      "tldr": [
+        "Damage reduction for all Hunter specs.",
+        "Adjustments to abilities like Arcane Shot and Hunter's Mark.",
+        "Dungeon and quest changes to improve gameplay."
+      ],
+      "seo_description": "Live hotfixes for WoW: Forever on December 4, featuring significant adjustments for Hunters."
+    }
+  },
+  "blizz-6559243": {
+    "es": {
+      "tldr": [
+        "Problemas al comprar tiempo de juego en WoW: Forever.",
+        "Se resolvió el retraso en la aplicación del tiempo de juego.",
+        "Se disculpan por las molestias causadas a los jugadores."
+      ],
+      "seo_description": "Problemas de compra de suscripción en WoW: Forever, ya resueltos."
+    },
+    "en": {
+      "tldr": [
+        "Issues purchasing game time in WoW: Forever.",
+        "Delay in applying game time resolved.",
+        "Apologies for the inconvenience to players."
+      ],
+      "seo_description": "Subscription purchase issues in WoW: Forever, now resolved."
+    }
   }
 };
