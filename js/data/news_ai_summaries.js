@@ -9527,5 +9527,311 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Nerfs to mages and warlocks in Patch 12.2 PTR to balance classes."
     }
+  },
+  "wh-384102": {
+    "es": {
+      "tldr": [
+        "Se han datamineado nuevos títulos en el PTR del parche 12.2.",
+        "39 títulos Devouring específicos por clase y especialización.",
+        "Estos títulos están relacionados con el logro del 5% en Mythic+."
+      ],
+      "seo_description": "Descubre los nuevos títulos Devouring en el parche 12.2 de WoW, relacionados con el logro del 5% en Mythic+."
+    },
+    "en": {
+      "tldr": [
+        "New titles datamined in Patch 12.2 PTR.",
+        "39 Devouring titles specific to class and spec.",
+        "These titles relate to the 5% Mythic+ achievement."
+      ],
+      "seo_description": "Explore the new Devouring titles in WoW's Patch 12.2, linked to the 5% Mythic+ achievement."
+    }
+  },
+  "wh-384098": {
+    "es": {
+      "tldr": [
+        "Nuevos trinkets han sido añadidos en las incursiones de Worldcore y Gearhold.",
+        "Uno de los trinkets es muy poderoso para tanques.",
+        "Los trinkets son para todas las clases, incluyendo solo tanques y sanadores."
+      ],
+      "seo_description": "Conoce los nuevos trinkets de las incursiones de la Temporada 3 en WoW, incluyendo uno potente para tanques."
+    },
+    "en": {
+      "tldr": [
+        "New trinkets added in Worldcore and Gearhold raids.",
+        "One trinket is very powerful for tanks.",
+        "Trinkets are available for all classes, including tank and healer specific."
+      ],
+      "seo_description": "Discover new trinkets from Season 3 raids in WoW, including a powerful tank trinket."
+    }
+  },
+  "blizz-31184124": {
+    "es": {
+      "tldr": [
+        "Ajustes de balance de clases se implementarán el 4 y 7 de diciembre.",
+        "Se corregirá un error tipográfico en Garrote.",
+        "Los cambios buscan mejorar el rendimiento de las clases."
+      ],
+      "seo_description": "Próximos ajustes de balance de clases en WoW el 4 y 7 de diciembre, incluyendo correcciones a Garrote."
+    },
+    "en": {
+      "tldr": [
+        "Class tuning adjustments coming on December 4 and 7.",
+        "A typo in Garrote will be fixed.",
+        "Changes aim to improve class performance."
+      ],
+      "seo_description": "Upcoming class tuning adjustments in WoW on December 4 and 7, including fixes to Garrote."
+    }
+  },
+  "blizz-31181612": {
+    "es": {
+      "tldr": [
+        "Se realizarán ajustes de balance de clases en diciembre.",
+        "Se han recopilado datos sobre el rendimiento de las clases.",
+        "Los cambios buscan equilibrar clases que están desbalanceadas."
+      ],
+      "seo_description": "Ajustes de balance de clases en WoW en diciembre, buscando equilibrar el rendimiento de las clases."
+    },
+    "en": {
+      "tldr": [
+        "Class tuning adjustments will occur in December.",
+        "Data on class performance has been collected.",
+        "Changes aim to balance under- and over-performing classes."
+      ],
+      "seo_description": "Class tuning adjustments in WoW coming in December, aiming to balance class performance."
+    }
+  },
+  "blizz-31180757": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre la incursión The Gearhold (Heroic).",
+        "Especificar el tipo de grupo y clase puede ayudar al feedback.",
+        "Agradecen a los jugadores por probar en el PTR."
+      ],
+      "seo_description": "Comparte tu feedback sobre The Gearhold (Heroic) en WoW y ayuda a mejorar la experiencia de juego."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested for The Gearhold (Heroic) raid.",
+        "Specifying group type and class can aid feedback.",
+        "Thanks to players for testing on the PTR."
+      ],
+      "seo_description": "Share your feedback on The Gearhold (Heroic) in WoW to help improve the gameplay experience."
+    }
+  },
+  "blizz-31180742": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre la incursión Echo of Archaedas (Heroic).",
+        "Especificar el tipo de grupo y clase puede proporcionar contexto.",
+        "Agradecen a los jugadores por su tiempo en el PTR."
+      ],
+      "seo_description": "Comparte tu feedback sobre Echo of Archaedas (Heroic) en WoW y contribuye a mejorar el diseño de encuentros."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested for Echo of Archaedas (Heroic) raid.",
+        "Specifying group type and class can provide context.",
+        "Thanks to players for their time on the PTR."
+      ],
+      "seo_description": "Share your feedback on Echo of Archaedas (Heroic) in WoW to help improve encounter design."
+    }
+  },
+  "blizz-31180728": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre The Oracle (Heroic).",
+        "Indicar tipo de grupo, tamaño de la banda y clase/jugador.",
+        "Mencionar mecánicas con penalizaciones estrictas."
+      ],
+      "seo_description": "Comparte tu experiencia con The Oracle (Heroic) y proporciona feedback sobre mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on The Oracle (Heroic).",
+        "Note group type, raid size, and class/spec played.",
+        "Mention mechanics with strict penalties."
+      ],
+      "seo_description": "Share your experience with The Oracle (Heroic) and provide feedback on mechanics."
+    }
+  },
+  "blizz-31180718": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre Gemellus Prime (Heroic).",
+        "Indicar tipo de grupo, tamaño de la banda y clase/jugador.",
+        "Mencionar mecánicas con penalizaciones estrictas."
+      ],
+      "seo_description": "Comparte tu experiencia con Gemellus Prime (Heroic) y proporciona feedback sobre mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested on Gemellus Prime (Heroic).",
+        "Note group type, raid size, and class/spec played.",
+        "Mention mechanics with strict penalties."
+      ],
+      "seo_description": "Share your experience with Gemellus Prime (Heroic) and provide feedback on mechanics."
+    }
+  },
+  "blizz-31180324": {
+    "es": {
+      "tldr": [
+        "Midnight: Ecos del Núcleo del Mundo ya está disponible.",
+        "Explora los relatos retorcidos de Talebound.",
+        "Escucha el pódcast WoW: Forever sobre las próximas bandas."
+      ],
+      "seo_description": "Descubre Midnight: Ecos del Núcleo del Mundo y más en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Midnight: Echoes of the Worldcore is now live.",
+        "Explore Talebound's twisted tales.",
+        "Tune into the WoW: Forever Podcast for upcoming raids."
+      ],
+      "seo_description": "Discover Midnight: Echoes of the Worldcore and more in WoW."
+    }
+  },
+  "blizz-1239068": {
+    "es": {
+      "tldr": [
+        "Midnight: Ecos del Núcleo del Mundo ya está disponible.",
+        "Explora Historias de leyenda y sus peligros.",
+        "Escucha el pódcast WoW: Forever sobre las próximas bandas."
+      ],
+      "seo_description": "Descubre Midnight: Ecos del Núcleo del Mundo y más en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Midnight: Echoes of the Worldcore is now available.",
+        "Explore the dangers of Legendary Stories.",
+        "Listen to the WoW: Forever Podcast about upcoming raids."
+      ],
+      "seo_description": "Discover Midnight: Echoes of the Worldcore and more in WoW."
+    }
+  },
+  "blizz-6558148": {
+    "es": {
+      "tldr": [
+        "Próximos ajustes de balance de clases.",
+        "Se corrigió un error tipográfico sobre Garrote.",
+        "Se esperan cambios en el rendimiento de las clases."
+      ],
+      "seo_description": "Ajustes de balance de clases en WoW: Forever se avecinan."
+    },
+    "en": {
+      "tldr": [
+        "Upcoming class tuning adjustments.",
+        "A typo regarding Garrote has been fixed.",
+        "Changes in class performance are expected."
+      ],
+      "seo_description": "Class tuning adjustments in WoW: Forever are coming."
+    }
+  },
+  "blizz-6557643": {
+    "es": {
+      "tldr": [
+        "Ajustes de balance de clases en camino.",
+        "Se recopilaron datos sobre el rendimiento de las clases.",
+        "Se realizarán hotfixes para equilibrar clases."
+      ],
+      "seo_description": "Ajustes de balance de clases en WoW: Forever se implementarán pronto."
+    },
+    "en": {
+      "tldr": [
+        "Class tuning adjustments are on the way.",
+        "Data on class performance has been collected.",
+        "Hotfixes will be implemented to balance classes."
+      ],
+      "seo_description": "Class tuning adjustments in WoW: Forever will be implemented soon."
+    }
+  },
+  "blizz-6557489": {
+    "es": {
+      "tldr": [
+        "Comparte tu experiencia en The Gearhold (Heroic).",
+        "Indica el tipo de grupo y clase/jc.",
+        "Proporciona feedback sobre mecánicas estrictas."
+      ],
+      "seo_description": "Comparte tu experiencia en The Gearhold (Heroic) y proporciona feedback sobre mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Share your experience in The Gearhold (Heroic).",
+        "Indicate group type and class/spec.",
+        "Provide feedback on strict mechanics."
+      ],
+      "seo_description": "Share your experience in The Gearhold (Heroic) and provide feedback on mechanics."
+    }
+  },
+  "blizz-6557488": {
+    "es": {
+      "tldr": [
+        "Comparte tu experiencia en Echo of Archaedas (Heroic).",
+        "Indica el tipo de grupo y clase/jc.",
+        "Proporciona feedback sobre mecánicas estrictas."
+      ],
+      "seo_description": "Comparte tu experiencia en Echo of Archaedas (Heroic) y proporciona feedback sobre mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Share your experience in Echo of Archaedas (Heroic).",
+        "Indicate group type and class/spec.",
+        "Provide feedback on strict mechanics."
+      ],
+      "seo_description": "Share your experience in Echo of Archaedas (Heroic) and provide feedback on mechanics."
+    }
+  },
+  "blizz-6557485": {
+    "es": {
+      "tldr": [
+        "Comparte tu experiencia en The Oracle (Heroic).",
+        "Indica el tipo de grupo y clase/jc.",
+        "Proporciona feedback sobre mecánicas estrictas."
+      ],
+      "seo_description": "Comparte tu experiencia en The Oracle (Heroic) y proporciona feedback sobre mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Share your experience in The Oracle (Heroic).",
+        "Indicate group type and class/spec.",
+        "Provide feedback on strict mechanics."
+      ],
+      "seo_description": "Share your experience in The Oracle (Heroic) and provide feedback on mechanics."
+    }
+  },
+  "blizz-6557483": {
+    "es": {
+      "tldr": [
+        "Comparte tu experiencia en Gemellus Prime (Heroic).",
+        "Indica el tipo de grupo y clase/jc.",
+        "Proporciona feedback sobre mecánicas estrictas."
+      ],
+      "seo_description": "Comparte tu experiencia en Gemellus Prime (Heroic) y proporciona feedback sobre mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Share your experience in Gemellus Prime (Heroic).",
+        "Indicate group type and class/spec.",
+        "Provide feedback on strict mechanics."
+      ],
+      "seo_description": "Share your experience in Gemellus Prime (Heroic) and provide feedback on mechanics."
+    }
+  },
+  "blizz-6557365": {
+    "es": {
+      "tldr": [
+        "Midnight: Echoes of the Worldcore ya está disponible.",
+        "Explora las historias de Talebound.",
+        "Escucha el podcast WoW: Forever para más novedades."
+      ],
+      "seo_description": "Descubre Midnight: Echoes of the Worldcore y más en WoW. Escucha el podcast WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Midnight: Echoes of the Worldcore is live.",
+        "Explore Talebound's twisted tales.",
+        "Tune in to the WoW: Forever Podcast for updates."
+      ],
+      "seo_description": "Discover Midnight: Echoes of the Worldcore and more in WoW. Listen to the WoW: Forever podcast."
+    }
   }
 };
