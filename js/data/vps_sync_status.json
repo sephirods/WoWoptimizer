@@ -1,12 +1,12 @@
 {
-  "state": "running",
-  "lastRunAt": "2026-12-05T17:29:10Z",
-  "lastRunEpochMs": 1796491750631,
-  "nextScheduledAt": "2026-12-06T05:29:10Z",
-  "durationSec": 185.5,
+  "state": "completed",
+  "lastRunAt": "2026-12-06T05:32:06Z",
+  "lastRunEpochMs": 1796535126275,
+  "nextScheduledAt": "2026-12-06T17:32:06Z",
+  "durationSec": 174.7,
   "triggerRequestedAt": 0,
   "triggerTarget": "all",
-  "currentStep": "Iniciando navegador Camoufox en VPS (modo: all)...",
+  "currentStep": "Sincronización completada con éxito en 174.7s",
   "modules": {
     "archon": {
       "name": "Archon.gg (Presets, BiS, Talentos 1:1 & Healers)",
@@ -14,8 +14,8 @@
         "archon_data.js",
         "archon_healers.js"
       ],
-      "status": "running",
-      "updatedAt": "2026-12-05T17:29:09Z",
+      "status": "ok",
+      "updatedAt": "2026-12-06T05:32:03Z",
       "summary": "40/40 specs (Raid + M+) + 7 Healers",
       "error": null
     },
@@ -24,8 +24,8 @@
       "files": [
         "wow_stat_priorities.js"
       ],
-      "status": "running",
-      "updatedAt": "2026-12-05T17:29:09Z",
+      "status": "ok",
+      "updatedAt": "2026-12-06T05:32:03Z",
       "summary": "40/40 guías extraídas",
       "error": null
     },
@@ -34,8 +34,8 @@
       "files": [
         "wowhead_data.js"
       ],
-      "status": "running",
-      "updatedAt": "2026-12-05T17:29:09Z",
+      "status": "ok",
+      "updatedAt": "2026-12-06T05:32:03Z",
       "summary": "40/40 specs con iconos oficiales",
       "error": null
     },
@@ -44,8 +44,8 @@
       "files": [
         "bloodmallet_data.js"
       ],
-      "status": "running",
-      "updatedAt": "2026-12-05T17:29:09Z",
+      "status": "ok",
+      "updatedAt": "2026-12-06T05:32:03Z",
       "summary": "80/80 simulaciones (1T y 5T)",
       "error": null
     }
