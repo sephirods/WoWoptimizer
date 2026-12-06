@@ -10067,5 +10067,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Discover the new dungeon Shapers' Terrace in WoW: Forever."
     }
+  },
+  "wh-384107": {
+    "es": {
+      "tldr": [
+        "Nuevos conjuntos de armaduras de caballero en el parche 12.2.",
+        "Modelos disponibles en el Trading Post.",
+        "Conjuntos de armaduras incluyen Brass y Platinum sin fuente actual."
+      ],
+      "seo_description": "Descubre los nuevos conjuntos de armaduras de caballero en el parche 12.2."
+    },
+    "en": {
+      "tldr": [
+        "New Knight armor sets in Patch 12.2.",
+        "Models available at the Trading Post.",
+        "Brass and Platinum sets currently have no source."
+      ],
+      "seo_description": "Discover the new Knight armor sets in Patch 12.2."
+    }
+  },
+  "wh-384111": {
+    "es": {
+      "tldr": [
+        "Modelos de armas datamineados del parche 12.2.",
+        "Temas de azerita y vacío en las armas.",
+        "Incluye dagas legendarias y diversas categorías de armas."
+      ],
+      "seo_description": "Explora los nuevos modelos de armas en el parche 12.2."
+    },
+    "en": {
+      "tldr": [
+        "Datamined weapon models from Patch 12.2.",
+        "Azerite and void themes present in weapons.",
+        "Includes legendary daggers and various weapon categories."
+      ],
+      "seo_description": "Explore the new weapon models in Patch 12.2."
+    }
   }
 };
