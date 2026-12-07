@@ -10121,5 +10121,95 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Dave on Dev reveals removed talents can be activated via macro in WoW: Forever; Blizzard may punish exploiters before Dec 9 Global Raid Release."
     }
+  },
+  "wh-384125": {
+    "es": {
+      "tldr": [
+        "La página de temporada Míticas+ se actualiza en el PTR 12.2 con objetivos por especialización",
+        "Los títulos del 1% y 5% superior ahora se basan en ranking por especificación, no población general",
+        "Nuevo tooltip muestra siguiente umbral de puntuación y botón de clasificación (aún no funcional)"
+      ],
+      "seo_description": "Página Míticas+ actualizada en PTR 12.2: rankings por especificación, metas de temporada y clasificación en juego."
+    },
+    "en": {
+      "tldr": [
+        "Mythic+ Season page updated on Patch 12.2 PTR with per-spec seasonal goals",
+        "Top 1% and 5% titles now based on spec-specific ranking instead of overall population",
+        "New tooltip shows next score threshold and leaderboard button (not yet functional)"
+      ],
+      "seo_description": "Mythic+ Season page updated on Patch 12.2 PTR with per-spec rankings, seasonal goals, and upcoming leaderboard."
+    }
+  },
+  "wh-384127": {
+    "es": {
+      "tldr": [
+        "Nuevo relato corto WoW: Forever \"El camino hacia la eternidad\" protagonizado por el Rey Salvaje Blackthorne",
+        "Narrado por Robbie Daymond, explora el mitin de Blackthorne en el Monte Hyjal",
+        "Disponible en PDF y con ilustraciones de Surfside 3D"
+      ],
+      "seo_description": "Nuevo relato WoW: Forever 'El camino hacia la eternidad' con el Rey Salvaje Blackthorne, narrado por Robbie Daymond."
+    },
+    "en": {
+      "tldr": [
+        "New WoW: Forever short story 'The Road to Eternity' features Wild King Blackthorne",
+        "Narrated by Robbie Daymond, explores Blackthorne's rally on Mount Hyjal",
+        "Available as PDF with illustrations by Surfside 3D"
+      ],
+      "seo_description": "New WoW: Forever short story 'The Road to Eternity' features Wild King Blackthorne, narrated by Robbie Daymond."
+    }
+  },
+  "wh-384126": {
+    "es": {
+      "tldr": [
+        "BlizzCon regresa los días 18 y 19 de noviembre de 2028",
+        "Anuncio acompañado de un resumen de la BlizzCon 2026 en YouTube",
+        "Podría coincidir con el final de la saga Worldsoul y revelar el futuro de WoW"
+      ],
+      "seo_description": "BlizzCon vuelve el 18-19 noviembre 2028, posiblemente alineada con el final de la saga Worldsoul."
+    },
+    "en": {
+      "tldr": [
+        "BlizzCon returns on November 18-19, 2028",
+        "Announcement includes a recap of BlizzCon 2026 on YouTube",
+        "May align with Worldsoul Saga conclusion and reveal WoW's future"
+      ],
+      "seo_description": "BlizzCon returns November 18-19, 2028, potentially aligning with Worldsoul Saga conclusion."
+    }
+  },
+  "wh-384115": {
+    "es": {
+      "tldr": [
+        "Guía completa sobre apilamiento de consumibles en WoW: Forever",
+        "Detalla límites por categoría (frascos, elixires, comida, etc.) y qué se apila entre sí",
+        "Ayuda a optimizar preparativos de banda y evitar gastar oro innecesario"
+      ],
+      "seo_description": "Guía definitiva de apilamiento de consumibles en WoW: Forever: frascos, elixires, comida y banda."
+    },
+    "en": {
+      "tldr": [
+        "Complete guide on consumable stacking rules in WoW: Forever",
+        "Details category limits (flasks, elixirs, food, etc.) and what stacks with what",
+        "Helps optimize raid prep and avoid wasting gold on incompatible consumables"
+      ],
+      "seo_description": "Complete guide on consumable stacking in WoW: Forever, covering flasks, elixirs, food, and raid preparation."
+    }
+  },
+  "wh-384104": {
+    "es": {
+      "tldr": [
+        "Nueva decoración para vendedores de Paseo en el Tiempo de WoD y Legión en parche 12.2",
+        "Estas expansiones no están en Turbulent Timeways pero reciben objetos cosméticos",
+        "Objetos datamineados del PTR 12.2 revelan los detalles visuales"
+      ],
+      "seo_description": "Nuevas decoraciones de vendedores Paseo en el Tiempo para WoD y Legión datamineadas en PTR 12.2."
+    },
+    "en": {
+      "tldr": [
+        "New Timewalking vendor decorations for WoD and Legion coming in Patch 12.2",
+        "These expansions not in Turbulent Timeways but still receive cosmetic vendor items",
+        "Items datamined from 12.2 PTR reveal visual details"
+      ],
+      "seo_description": "New Timewalking vendor decorations for Warlords of Draenor and Legion datamined in Patch 12.2 PTR."
+    }
   }
 };
