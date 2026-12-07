@@ -10103,5 +10103,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Explore the new weapon models in Patch 12.2."
     }
+  },
+  "wh-384119": {
+    "es": {
+      "tldr": [
+        "Un vídeo de Dave on Dev revela que talentos eliminados en WoW: Forever siguen en los archivos y se pueden activar con macros.",
+        "Ejemplo: Improved Serpent Sting (talento clásico de 5 puntos) y una segunda versión de Lightning Reflexes funcionan y modifican tooltips.",
+        "Blizzard probablemente sancionará a quienes lo usen, especialmente antes del lanzamiento global de bandas el 9 de diciembre."
+      ],
+      "seo_description": "Dave on Dev muestra cómo activar talentos eliminados en WoW: Forever mediante macros; Blizzard podría sancionar antes del lanzamiento de bandas el 9 dic."
+    },
+    "en": {
+      "tldr": [
+        "Dave on Dev's video shows removed talents in WoW: Forever still exist in game files and can be activated via macro.",
+        "Examples include Improved Serpent Sting (original 5-point Classic talent) and a second version of Lightning Reflexes, which affect tooltips.",
+        "This is a bug; Blizzard will likely take action against players using it, especially with Global Raid Release on Dec 9."
+      ],
+      "seo_description": "Dave on Dev reveals removed talents can be activated via macro in WoW: Forever; Blizzard may punish exploiters before Dec 9 Global Raid Release."
+    }
   }
 };
