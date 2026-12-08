@@ -92,6 +92,29 @@ window.STAGING_BLIZZARD_DATA = [
     "originalUrlEs": "https://worldofwarcraft.blizzard.com/es-es/news/24315285"
   },
   {
+    "id": "blizz-24315648",
+    "source": "blizzard",
+    "author": "Blizzard Entertainment",
+    "dateRaw": "7 de diciembre de 2026",
+    "category": "Oficial",
+    "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+    "title": {
+      "en": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
+      "es": "No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever"
+    },
+    "summary": {
+      "en": "Amid the majestic Mount Hyjal, charismatic leader Blackthorne rallies his followers with promises of destiny, freedom, and eternal life. As their faith in his vision grows, so do q...",
+      "es": "En el majestuoso Monte Hyjal, el carismático líder Endrino reúne a sus seguidores con promesas sobre el destino, la libertad y la vida eterna. A medida que crece la fe en su visión..."
+    },
+    "imageUrl": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/03/032D2RDST9F81796170517134.png",
+    "contentHtml": {
+      "en": "<p></p>\n\n<p>Amid the majestic Mount Hyjal, charismatic leader Blackthorne rallies his followers with promises of destiny, freedom, and eternal life. As their faith in his vision grows, so do questions about the true cost of power—and what it really takes to become the Wild King.</p>\n\n<p>Join Wild King Blackthorne for a special reading of our latest short story, “The Road to Eternity.”</p>\n\n<aside class=\"video-container center-block\">\n<div class=\"video\"></div>\n</aside>\n\n<p><span style=\"color:#DAA520;\"><strong>Written By</strong></span>: Jonathan Maberry<br>\n<span style=\"color:#DAA520;\"><strong>Illustrated By</strong></span>: Surfside 3D<br>\n<span style=\"color:#DAA520;\"><strong>Narrated By</strong></span>: Robbie Daymond as Blackthorne</p>\n\n<p style=\"text-align: center;\"><strong><a class=\"btn btn-default btn-lg\" href=\"https://bnetcmsus-a.akamaihd.net/cms/template_resource/MTI5J4XDRJDE1793638756310.pdf\" target=\"_blank\" type=\"button\">Downloadable PDF</a></strong></p>\n\n<hr class=\"image-divider\">\n<p>Read more stories and stay up to date on the latest World of Warcraft news at <a href=\"https://worldofwarcraft.blizzard.com/news/\" target=\"_blank\">worldofwarcraft.blizzard.com/news</a>.</p>\n",
+      "es": "<p></p>\n\n<p>En el majestuoso Monte Hyjal, el carismático líder Endrino reúne a sus seguidores con promesas sobre el destino, la libertad y la vida eterna. A medida que crece la fe en su visión, también lo hacen las preguntas sobre el verdadero precio del poder y lo que hace falta para convertirse en el Rey Salvaje.</p>\n\n<p>Acompaña al Rey Salvaje Endrino en la narración especial de nuestro nuevo relato corto, «El camino hacia la eternidad».</p>\n\n<aside class=\"video-container center-block\">\n<div class=\"video\"></div>\n</aside>\n\n<p><span style=\"color:#DAA520;\"><strong>Escrito por</strong></span>: Jonathan Maberry<br>\n<span style=\"color:#DAA520;\"><strong>Ilustrado por</strong></span>: Surfside 3D<br>\n<span style=\"color:#DAA520;\"><strong>Narrado por</strong></span>: Robbie Daymond en el papel de Endrino</p>\n\n<p style=\"text-align: center;\"><strong><a class=\"btn btn-default btn-lg\" href=\"https://bnetcmsus-a.akamaihd.net/cms/template_resource/S6MUWZ9ZE0I31793638757974.pdf\" target=\"_blank\" type=\"button\">Descargar PDF</a></strong></p>\n\n<hr class=\"image-divider\">\n<p>Puedes encontrar más relatos y ponerte al día con las últimas novedades de World of Warcraft en <a href=\"https://worldofwarcraft.blizzard.com/es-es/news\" target=\"_blank\">https://worldofwarcraft.blizzard.com/es-es/news</a>.</p>\n"
+    },
+    "originalUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24315648",
+    "originalUrlEs": "https://worldofwarcraft.blizzard.com/es-es/news/24315648"
+  },
+  {
     "id": "blizz-24315749",
     "source": "blizzard",
     "author": "Blizzard Entertainment",
@@ -1125,28 +1148,5 @@ window.STAGING_BLIZZARD_DATA = [
     },
     "originalUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24301455",
     "originalUrlEs": "https://worldofwarcraft.blizzard.com/es-es/news/24301455"
-  },
-  {
-    "id": "blizz-24313105",
-    "source": "blizzard",
-    "author": "Blizzard Entertainment",
-    "dateRaw": "26 de octubre de 2026",
-    "category": "Oficial",
-    "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-    "title": {
-      "en": "Watch the WoW: Forever Short Story, “Unbowed”",
-      "es": "No te pierdas el relato corto «Inquebrantable» de WoW: Forever"
-    },
-    "summary": {
-      "en": "Cormack, a former Scarlet Crusader in life, now raised as Forsaken, struggles to accept his undead existence. After confronting both his past and the beliefs that defined him, he i...",
-      "es": "Cormack, miembro de la Cruzada Escarlata durante su vida y ahora resucitado como Renegado, tiene problemas para aceptar su existencia como no-muerto. Después de enfrentarse tanto a..."
-    },
-    "imageUrl": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/a6/A6472MJY97H41792605774727.png",
-    "contentHtml": {
-      "en": "<p></p>\n\n<p>Cormack, a former Scarlet Crusader in life, now raised as Forsaken, struggles to accept his undead existence. After confronting both his past and the beliefs that defined him, he is left to ask himself: can a Forsaken still serve the Light?</p>\n\n<p>Join Cormack for a special fireside telling of our newest short story, “Unbowed”.</p>\n\n<aside class=\"video-container center-block\">\n<div class=\"video\"></div>\n</aside>\n\n<p><span style=\"color:#DAA520;\"><strong>Written By</strong></span>: Sean Copeland<br>\n<span style=\"color:#DAA520;\"><strong>Illustrated By</strong></span>: Surfside 3D<br>\n<span style=\"color:#DAA520;\"><strong>Narrated By</strong></span>: Jesse Burch as Cormack</p>\n\n<p style=\"text-align: center;\"><strong><a class=\"btn btn-default btn-lg\" href=\"https://bnetcmsus-a.akamaihd.net/cms/template_resource/GU1EME7LW5WB1792604705816.pdf\" target=\"_blank\" type=\"button\">Downloadable PDF</a></strong></p>\n\n<hr class=\"image-divider\">\n<p>Read more stories and stay up to date on the latest World of Warcraft news at <a href=\"https://worldofwarcraft.blizzard.com/news/\" target=\"_blank\">worldofwarcraft.blizzard.com/news</a>.</p>\n",
-      "es": "<p></p>\n\n<p>Cormack, miembro de la Cruzada Escarlata durante su vida y ahora resucitado como Renegado, tiene problemas para aceptar su existencia como no-muerto. Después de enfrentarse tanto a su pasado como a las creencias que lo definieron como persona, solo le queda una pregunta por resolver: ¿los Renegados pueden servir a la Luz?</p>\n\n<p>Acompaña a Cormack en un nuevo relato corto que contaremos junto a la hoguera: «Inquebrantable».</p>\n\n<aside class=\"video-container center-block\">\n<div class=\"video\"></div>\n</aside>\n\n<p><span style=\"color:#DAA520;\"><strong>Escrito por</strong></span>: Sean Copeland<br>\n<span style=\"color:#DAA520;\"><strong>Ilustrado por</strong></span>: Surfside 3D<br>\n<span style=\"color:#DAA520;\"><strong>Narrado por</strong></span>: Jesse Burch como Cormack</p>\n\n<p style=\"text-align: center;\"><strong><a class=\"btn btn-default btn-lg\" href=\"https://bnetcmsus-a.akamaihd.net/cms/template_resource/AZ5FP5HQGVHW1792604705836.pdf\" target=\"_blank\" type=\"button\">Descargar PDF</a></strong></p>\n\n<hr class=\"image-divider\">\n<p>Puedes encontrar más relatos y ponerte al día con las últimas novedades de World of Warcraft en <a href=\"https://worldofwarcraft.blizzard.com/es-es/news\" target=\"_blank\">https://worldofwarcraft.blizzard.com/es-es/news</a>.</p>\n"
-    },
-    "originalUrl": "https://worldofwarcraft.blizzard.com/en-us/news/24313105",
-    "originalUrlEs": "https://worldofwarcraft.blizzard.com/es-es/news/24313105"
   }
 ];
