@@ -10247,5 +10247,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Watch Wild King Blackthorne read the new WoW short story 'The Road to Eternity', exploring the cost of power and the path to becoming Wild King."
     }
+  },
+  "blizz-24315648": {
+    "es": {
+      "tldr": [
+        "Nuevo relato corto «El camino hacia la eternidad» protagonizado por el Rey Salvaje Endrino",
+        "Narrado por Robbie Daymond, escrito por Jonathan Maberry e ilustrado por Surfside 3D",
+        "Disponible en PDF y como narración en la web oficial de World of Warcraft"
+      ],
+      "seo_description": "Descubre el relato corto de WoW: Forever sobre el Rey Salvaje Endrino, con narración de Robbie Daymond y PDF descargable."
+    },
+    "en": {
+      "tldr": [
+        "New short story \"The Road to Eternity\" featuring Wild King Blackthorne",
+        "Narrated by Robbie Daymond, written by Jonathan Maberry, illustrated by Surfside 3D",
+        "Available as downloadable PDF and narrated reading on official WoW site"
+      ],
+      "seo_description": "Watch the WoW: Forever short story \"The Road to Eternity\" narrated by Robbie Daymond, with PDF download."
+    }
+  },
+  "wh-384132": {
+    "es": {
+      "tldr": [
+        "Precio de vendedor de 6 materiales de fabricación de mazmorras de final de juego reducido un 80% (de 2 50 a 50)",
+        "Recompensas de misión semanal (Undermine Satchel) ahora son Ataduras al recoger (Bind on Pickup)",
+        "Afecta a materiales como Corazón de gólem, Chispa del creador, Esencia de anarquía, Motor de no-muerte, Gritos embotellados y Dedo índice de liche"
+      ],
+      "seo_description": "Hotfix en WoW: Forever reduce precio de vendedor de materiales de mazmorra un 80% y vuelve Bind on Pickup las recompensas semanales."
+    },
+    "en": {
+      "tldr": [
+        "Vendor price of 6 end-game dungeon crafting materials reduced by 80% (from 2 50 to 50)",
+        "Weekly quest rewards (Undermine Satchel) now Bind on Pickup",
+        "Affects Golem Heart, Maker's Spark, Essence of Anarchy, Undeath Engine, Bottled Screams, Lich's Index Finger"
+      ],
+      "seo_description": "WoW: Forever hotfix cuts vendor price of dungeon crafting mats by 80% and makes weekly rewards Bind on Pickup."
+    }
+  },
+  "wh-384130": {
+    "es": {
+      "tldr": [
+        "El Folio Omnium otorga menos poder en el parche 12.1.7 debido a nuevos errores",
+        "Runa de Fuego Desatado solo daña enemigos sin Runa de Persistencia, reduciendo su daño",
+        "Las runas de estadísticas tienen una tasa de activación ~20% menor tras el cambio"
+      ],
+      "seo_description": "Nuevos bugs en el Folio Omnium (parche 12.1.7) limitan Runa de Fuego Desatado y bajan proc rate de runas de stats."
+    },
+    "en": {
+      "tldr": [
+        "Omnium Folio provides less power in patch 12.1.7 due to new bugs",
+        "Rune of Unleashed Fire only damages enemies without Rune of Lingering, reducing damage",
+        "Stat runes proc rate ~20% lower after the change"
+      ],
+      "seo_description": "New bugs in Omnium Folio (patch 12.1.7) restrict Rune of Unleashed Fire and lower stat rune proc rates."
+    }
+  },
+  "blizz-31231126": {
+    "es": {
+      "tldr": [
+        "Restauración de atajos, macros, CVars y ajustes de Modo Edición programada para el 9 de diciembre (10 en EU/KR/TW)",
+        "Rollback a copia de seguridad anterior a la actualización Midnight: Echoes of the Worldcore por bug de Talebound",
+        "Los jugadores pueden conservar cambios posteriores siguiendo instrucciones de recuperación local"
+      ],
+      "seo_description": "Blizzard restaurará configuraciones de teclado, macros y CVars el 9 dic tras bug de Talebound; opción a mantener cambios recientes."
+    },
+    "en": {
+      "tldr": [
+        "Keybindings, macros, CVars, and Edit Mode settings restoration scheduled Dec 9 (Dec 10 EU/KR/TW)",
+        "Rollback to backup before Midnight: Echoes of the Worldcore update due to Talebound bug",
+        "Players can preserve post-update changes via local recovery instructions"
+      ],
+      "seo_description": "Blizzard to restore keybindings, macros, CVars on Dec 9 after Talebound bug; option to keep recent changes."
+    }
+  },
+  "blizz-31230877": {
+    "es": {
+      "tldr": [
+        "Hotfixes del 7 dic: se corrige emote \"lol\" que hacía golpear el aire, ranura extra de mascota para Cazadores con Compañero Animal",
+        "Arreglos en La Abismo Venenoso Ula'tek, Runas Vantus, montura Primeval Skyfriend, escenario de Jaina y Folio Omnium (Runa de Fuego Desatado y RPPM)",
+        "Talebound: GamePadEnabled activado por defecto y corrección de XP"
+      ],
+      "seo_description": "Hotfixes de Midnight 7 dic: corrigen emote lol, mascota cazador, mazmorra Ula'tek, Folio Omnium y Talebound GamePad."
+    },
+    "en": {
+      "tldr": [
+        "Dec 7 hotfixes: fix \"lol\" emote punching air, Hunter Animal Companion bonus pet slot",
+        "Fixes for Venomous Abyss Ula'tek, Vantus Runes, Primeval Skyfriend mount, Jaina scenario, Omnium Folio (Unleashed Fire & RPPM)",
+        "Talebound: GamePadEnabled now default, XP fix"
+      ],
+      "seo_description": "Midnight Dec 7 hotfixes address lol emote, hunter pet slot, Ula'tek dungeon, Omnium Folio runes, and Talebound GamePad."
+    }
+  },
+  "blizz-31230039": {
+    "es": {
+      "tldr": [
+        "Hotfixes de WoW: Forever 7 dic 2026: reembolso de talentos de Sacerdote y Cazador de desarrollo temprano",
+        "Ajustes de clase para Druida: Reacción Natural (esquiva), Piel Gruesa (armadura), Lacerar (daño y amenaza) y multipliers de amenaza de Mutilar y Lacerar",
+        "Objetivo: equilibrar clases tras datos de nivelación a 60 y feedback de jugadores"
+      ],
+      "seo_description": "Hotfixes Forever 7 dic: reembolso talentos tempranos y tuning Druida (esquiva, armadura, Lacerar, amenaza) para balance de clases."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever Dec 7 2026 hotfixes: refund early-dev Priest and Hunter talents",
+        "Druid tuning: Natural Reaction dodge, Thick Hide armor, Lacerate damage/threat multipliers adjusted",
+        "Goal: balance classes after leveling-to-60 data and player feedback"
+      ],
+      "seo_description": "Forever Dec 7 hotfixes refund early talents and tune Druid dodge, armor, Lacerate damage and threat for class balance."
+    }
   }
 };
