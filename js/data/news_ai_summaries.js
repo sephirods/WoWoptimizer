@@ -10355,5 +10355,77 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Forever Dec 7 hotfixes refund early talents and tune Druid dodge, armor, Lacerate damage and threat for class balance."
     }
+  },
+  "blizz-1239357": {
+    "es": {
+      "tldr": [
+        "Nuevo relato corto 'El camino hacia la eternidad' disponible",
+        "Protagonizado por el Rey Salvaje Endrino",
+        "Explora el precio del poder y el camino al trono"
+      ],
+      "seo_description": "Descubre el nuevo relato corto de WoW: Forever 'El camino hacia la eternidad' con el Rey Salvaje Endrino."
+    },
+    "en": {
+      "tldr": [
+        "New short story 'The Path to Eternity' released",
+        "Features Wild King Endrino",
+        "Explores the price of power and path to the throne"
+      ],
+      "seo_description": "Discover the new WoW: Forever short story 'The Path to Eternity' featuring Wild King Endrino."
+    }
+  },
+  "blizz-6566825": {
+    "es": {
+      "tldr": [
+        "Restauración de keybindings, macros, CVars y Edit Mode el 10 diciembre",
+        "Rollback a copia de seguridad previa a Echoes of the Worldcore",
+        "Opción de conservar cambios recientes mediante backup local"
+      ],
+      "seo_description": "Blizzard restaurará ajustes el 10 dic tras bug de Talebound. Aprende a conservar tus keybindings y macros."
+    },
+    "en": {
+      "tldr": [
+        "Keybindings, macros, CVars, Edit Mode restoration on Dec 10",
+        "Rollback to backup before Echoes of the Worldcore",
+        "Option to preserve recent changes via local backup"
+      ],
+      "seo_description": "Blizzard restoring settings Dec 10 after Talebound bug. Learn to keep your keybindings and macros."
+    }
+  },
+  "blizz-6566814": {
+    "es": {
+      "tldr": [
+        "Corregido emote 'lol' que hacía golpear el aire",
+        "Solucionado slot de mascota extra para Cazador con Compañero Animal",
+        "Arreglos en mazmorra mítica, runas Vantus, montura y escenario de Jaina"
+      ],
+      "seo_description": "Hotfixes 7 dic: corrigen emote 'lol', mascota Cazador, mazmorra mítica, runas Vantus y más en Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Fixed 'lol' emote causing air punch",
+        "Hunter Animal Companion bonus pet slot fixed",
+        "Mythic dungeon, Vantus Runes, mount, Jaina scenario fixes"
+      ],
+      "seo_description": "Dec 7 hotfixes: fix 'lol' emote, Hunter pet, mythic dungeon, Vantus Runes, mount and more in Midnight."
+    }
+  },
+  "blizz-6566774": {
+    "es": {
+      "tldr": [
+        "Eliminados talentos no intencionados de Sacerdote y Cazador, puntos reembolsados",
+        "Druida: aumento de esquiva, armadura y daño de Lacerate",
+        "Reducidos multiplicadores de amenaza de Maul y Lacerate"
+      ],
+      "seo_description": "Hotfixes Forever 7 dic: eliminan talentos no intencionados, ajustan Druida: más esquiva, armadura y daño Lacerate."
+    },
+    "en": {
+      "tldr": [
+        "Unintended Priest/Hunter talents removed, points refunded",
+        "Druid: increased dodge, armor, Lacerate damage",
+        "Reduced Maul and Lacerate threat multipliers"
+      ],
+      "seo_description": "Forever Dec 7 hotfixes: remove unintended talents, tune Druid: more dodge, armor, Lacerate damage, less threat."
+    }
   }
 };
