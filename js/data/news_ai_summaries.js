@@ -10211,5 +10211,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "New Timewalking vendor decorations for Warlords of Draenor and Legion datamined in Patch 12.2 PTR."
     }
+  },
+  "blizz-6566003": {
+    "es": {
+      "tldr": [
+        "Wild King Blackthorne realiza una lectura especial del nuevo relato corto",
+        "La historia revela el verdadero costo del poder",
+        "Descubre lo que se necesita para convertirse en el Rey Salvaje"
+      ],
+      "seo_description": "Mira al Rey Salvaje Blackthorne leer el nuevo relato de WoW 'El camino a la eternidad', explorando el costo del poder y la senda para convertirse en Rey Salvaje."
+    },
+    "en": {
+      "tldr": [
+        "Wild King Blackthorne performs a special reading of the latest short story",
+        "The story uncovers the true cost of power",
+        "Discover what it takes to become the Wild King"
+      ],
+      "seo_description": "Watch Wild King Blackthorne read the new WoW short story 'The Road to Eternity', exploring the cost of power and the path to becoming Wild King."
+    }
+  },
+  "blizz-6566002": {
+    "es": {
+      "tldr": [
+        "Wild King Blackthorne realiza una lectura especial del nuevo relato corto",
+        "La historia revela el verdadero costo del poder",
+        "Descubre lo que se necesita para convertirse en el Rey Salvaje"
+      ],
+      "seo_description": "Mira al Rey Salvaje Blackthorne leer el nuevo relato de WoW 'El camino a la eternidad', explorando el costo del poder y la senda para convertirse en Rey Salvaje."
+    },
+    "en": {
+      "tldr": [
+        "Wild King Blackthorne performs a special reading of the latest short story",
+        "The story uncovers the true cost of power",
+        "Discover what it takes to become the Wild King"
+      ],
+      "seo_description": "Watch Wild King Blackthorne read the new WoW short story 'The Road to Eternity', exploring the cost of power and the path to becoming Wild King."
+    }
   }
 };
