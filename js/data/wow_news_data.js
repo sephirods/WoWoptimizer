@@ -2,6 +2,34 @@
 window.WOW_NEWS_DATABASE = {
   "blueTracker": [
     {
+      "id": "blizz-31238682",
+      "postId": 31238682,
+      "topicId": 2443549,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "SpeedyRogue (WoW Developer)",
+      "dateRaw": "2026-12-08T17:24:14.078Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Midnight Season 3 Dungeon Testing December 8th",
+        "es": "Feedback: Midnight Temporada 3 Mazmorra Testing December 8th"
+      },
+      "summary": {
+        "en": "Greetings! \nMidnight Season 3 dungeon testing resumes on Tuesday, December 8th. The following dungeons will be available for our next testing pool: \n\nMaisara Caverns\nIron Docks\nThe...",
+        "es": "Greetings! \nMidnight Temporada 3 Mazmorra testing resumes on Tuesday, December 8th. The following Mazmorras will be available for our next testing pool: \n\nMaisara Caverns\nIron Dock..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings!</p>\n<p>Midnight Season 3 dungeon testing resumes on Tuesday, December 8th. The following dungeons will be available for our next testing pool:</p>\n<ul>\n<li>Maisara Caverns</li>\n<li>Iron Docks</li>\n<li>The Stonecore</li>\n<li>The Underrot</li>\n</ul>\n<p>During the test period, you’ll be able to acquire and customize Mythic Keystones by talking to the Keystone Vendor in Stormwind, Orgrimmar, or Silvermoon. The nearby Dungeon Teleports NPC will assist you with transportation to the dungeon. This NPC also appears at the beginning of each dungeon on Mythic difficulty to teleport players back to a capital city if needed.</p>\n<p>Provided that the items equipped on your character are at least item level 226, they will scale automatically to an appropriate level to support Dungeon testing.</p>\n<p><strong><span class=\"bbcode-u\">Dungeon Adjustments</span></strong></p>\n<p>We previously shared some of the changes we considered for our returning dungeons: <a href=\"https://worldofwarcraft.blizzard.com/en-us/news/24307305/take-a-dip-into-the-midnight-season-3-dungeon-pool-preview\">https://worldofwarcraft.blizzard.com/en-us/news/24307305/take-a-dip-into-the-midnight-season-3-dungeon-pool-preview</a>.</p>\n<p>Here’s a high-level overview of the adjustments we made for this week’s dungeon pool:</p>\n<p><strong>Maisara Caverns</strong></p>\n<p>In Maisara Caverns, we made changes to captive and buff locations in the opening section to give players new paths to explore. We also adjusted abilities in the Muro’jin and Nekraxx boss encounters to improve clarity around core mechanics. For non-boss creatures, we changed Wandering Souls to no longer debuff players when touched, and we adjusted the abilities found on Hollow Soulrenders.</p>\n<p><strong>Iron Docks</strong></p>\n<p>Iron Docks has undergone a substantial refresh to bring the dungeon up to modern standards. We adjusted non-boss enemies throughout the dungeon, with attention to the number of creatures that stay in place and attack from range. We updated all four boss encounters to modernize their abilities and provide fresh challenges. Iron Stars are a unique part of Iron Docks that we want to preserve, so we updated them to make runs less dependent on their precise use while keeping them powerful and satisfying.</p>\n<p><strong>The Stonecore</strong></p>\n<p>We fully revamped The Stonecore. Our goal was to modernize the dungeon both visually and mechanically while preserving the memorable moments from its Cataclysm iteration. Alongside new designs for every enemy and boss encounter, we gave some creatures a new look with updated models.</p>\n<p><strong>The Underrot</strong></p>\n<p>For The Underrot’s return, we built on its existing gameplay with an aim to freshen up the experience and offer new routing options. We updated the Elder Leaxa boss encounter to place less emphasis on its interrupt gameplay and revisited the Cragmaw boss encounter to encourage more use of the boss’s chamber. We also redesigned the Unbound Abomination encounter to improve the clarity and intuitiveness of its mechanics. Throughout the rest of the dungeon, we refreshed non-boss enemies and updated their placement, with particular attention to giving new routes through the final section. We also looked to reduce caster density.</p>\n<p>Thanks for testing and sharing your thoughts with us! We’ll be reviewing your feedback closely and will continue to post updates throughout PTR testing as changes roll out.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings!</p>\n<p>Midnight Season 3 dungeon testing resumes on Tuesday, December 8th. The following dungeons will be available for our next testing pool:</p>\n<ul>\n<li>Maisara Caverns</li>\n<li>Iron Docks</li>\n<li>The Stonecore</li>\n<li>The Underrot</li>\n</ul>\n<p>During the test period, you’ll be able to acquire and customize Mythic Keystones by talking to the Keystone Vendor in Stormwind, Orgrimmar, or Silvermoon. The nearby Dungeon Teleports NPC will assist you with transportation to the dungeon. This NPC also appears at the beginning of each dungeon on Mythic difficulty to teleport players back to a capital city if needed.</p>\n<p>Provided that the items equipped on your character are at least item level 226, they will scale automatically to an appropriate level to support Dungeon testing.</p>\n<p><strong><span class=\"bbcode-u\">Dungeon Adjustments</span></strong></p>\n<p>We previously shared some of the changes we considered for our returning dungeons: <a href=\"https://worldofwarcraft.blizzard.com/en-us/news/24307305/take-a-dip-into-the-midnight-season-3-dungeon-pool-preview\">https://worldofwarcraft.blizzard.com/en-us/news/24307305/take-a-dip-into-the-midnight-season-3-dungeon-pool-preview</a>.</p>\n<p>Here’s a high-level overview of the adjustments we made for this week’s dungeon pool:</p>\n<p><strong>Maisara Caverns</strong></p>\n<p>In Maisara Caverns, we made changes to captive and buff locations in the opening section to give players new paths to explore. We also adjusted abilities in the Muro’jin and Nekraxx boss encounters to improve clarity around core mechanics. For non-boss creatures, we changed Wandering Souls to no longer debuff players when touched, and we adjusted the abilities found on Hollow Soulrenders.</p>\n<p><strong>Iron Docks</strong></p>\n<p>Iron Docks has undergone a substantial refresh to bring the dungeon up to modern standards. We adjusted non-boss enemies throughout the dungeon, with attention to the number of creatures that stay in place and attack from range. We updated all four boss encounters to modernize their abilities and provide fresh challenges. Iron Stars are a unique part of Iron Docks that we want to preserve, so we updated them to make runs less dependent on their precise use while keeping them powerful and satisfying.</p>\n<p><strong>The Stonecore</strong></p>\n<p>We fully revamped The Stonecore. Our goal was to modernize the dungeon both visually and mechanically while preserving the memorable moments from its Cataclysm iteration. Alongside new designs for every enemy and boss encounter, we gave some creatures a new look with updated models.</p>\n<p><strong>The Underrot</strong></p>\n<p>For The Underrot’s return, we built on its existing gameplay with an aim to freshen up the experience and offer new routing options. We updated the Elder Leaxa boss encounter to place less emphasis on its interrupt gameplay and revisited the Cragmaw boss encounter to encourage more use of the boss’s chamber. We also redesigned the Unbound Abomination encounter to improve the clarity and intuitiveness of its mechanics. Throughout the rest of the dungeon, we refreshed non-boss enemies and updated their placement, with particular attention to giving new routes through the final section. We also looked to reduce caster density.</p>\n<p>Thanks for testing and sharing your thoughts with us! We’ll be reviewing your feedback closely and will continue to post updates throughout PTR testing as changes roll out.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-midnight-season-3-dungeon-testing-december-8th/2443549/1"
+    },
+    {
       "id": "blizz-31231126",
       "postId": 31231126,
       "topicId": 2442908,
@@ -198,34 +226,6 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1"
     },
     {
-      "id": "blizz-31184124",
-      "postId": 31184124,
-      "topicId": 2438971,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-04T21:13:46.713Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Class Tuning Incoming – December 4, 7",
-        "es": "Ajustes de Balance de Clases Próximamente – December 4, 7"
-      },
-      "summary": {
-        "en": "Fixed the typo there. One of those changes is to Garrote....",
-        "es": "Fixed the typo there. One of those changes is to Garrote...."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><aside class=\"quote no-group\" data-username=\"Stacyxo-whitemane\" data-display-name=\"Stacyxo\" data-post=\"274\" data-topic=\"2438971\">\n<div class=\"title\"><img alt=\"\" width=\"20\" height=\"20\" src=\"https://render.worldofwarcraft.com/classic1x-us/character/whitemane/203/54520011-avatar.jpg?alt=/wow/static/images/2d/avatar/1-1.jpg\" class=\"avatar\"> Stacyxo:<div class=\"quote-controls\"></div></div>\n<blockquote>\n<p>we is cookin</p>\n</blockquote>\n</aside>\n<p>Fixed the typo there. One of those changes is to Garrote.</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><aside class=\"quote no-group\" data-username=\"Stacyxo-whitemane\" data-display-name=\"Stacyxo\" data-post=\"274\" data-topic=\"2438971\">\n<div class=\"title\"><img alt=\"\" width=\"20\" height=\"20\" src=\"https://render.worldofwarcraft.com/classic1x-us/character/whitemane/203/54520011-avatar.jpg?alt=/wow/static/images/2d/avatar/1-1.jpg\" class=\"avatar\"> Stacyxo:<div class=\"quote-controls\"></div></div>\n<blockquote>\n<p>we is cookin</p>\n</blockquote>\n</aside>\n<p>Fixed the typo there. One of those changes is to Garrote.</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/537"
-    },
-    {
       "id": "blizz-1239358",
       "postId": 1239358,
       "topicId": 81193,
@@ -252,34 +252,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/no-te-pierdas-el-relato-corto-%C2%ABel-camino-hacia-la-eternidad%C2%BB-de-wow-forever/81193/1"
-    },
-    {
-      "id": "blizz-1239357",
-      "postId": 1239357,
-      "topicId": 81192,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-07T18:02:09.959Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever",
-        "es": "No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever"
-      },
-      "summary": {
-        "en": "[No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever] Acompaña al Rey Salvaje Endrino en la narración especial de nuestro último relato corto. Descubre el ...",
-        "es": "[No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever] Acompaña al Rey Salvaje Endrino en la narración especial de nuestro último relato corto. Descubre el ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/03/032D2RDST9F81796170517134.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/03/032D2RDST9F81796170517134.png\" alt=\"No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever\" width=\"833\" height=\"468\"></a></p><p>Acompaña al Rey Salvaje Endrino en la narración especial de nuestro último relato corto. Descubre el verdadero precio del poder y lo que hace falta para convertirse en el Rey Salvaje. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315648\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/03/032D2RDST9F81796170517134.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/03/032D2RDST9F81796170517134.png\" alt=\"No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever\" width=\"833\" height=\"468\"></a></p><p>Acompaña al Rey Salvaje Endrino en la narración especial de nuestro último relato corto. Descubre el verdadero precio del poder y lo que hace falta para convertirse en el Rey Salvaje. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315648\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/no-te-pierdas-el-relato-corto-%C2%ABel-camino-hacia-la-eternidad%C2%BB-de-wow-forever/81192/1"
     },
     {
       "id": "blizz-1239068",
@@ -448,6 +420,62 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/notas-de-la-actualizaci%C3%B3n-de-contenido-midnight-ecos-del-n%C3%BAcleo-del-mundo/81105/1"
+    },
+    {
+      "id": "blizz-1238339",
+      "postId": 1238339,
+      "topicId": 81065,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-11-25T18:41:39.399Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…",
+        "es": "Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…"
+      },
+      "summary": {
+        "en": "[Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…] Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio e...",
+        "es": "[Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…] Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio e..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…\" width=\"833\" height=\"468\"></a></p><p>Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio especial. Esta semana también llega el cómic «La ascensión de los Al'Aketh», el puesto comercial de diciembre, el Drop de Twitch mrgluche adorable de espuma marina y el equipo de mito 2/6 en el laberinto de Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315647\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…\" width=\"833\" height=\"468\"></a></p><p>Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio especial. Esta semana también llega el cómic «La ascensión de los Al'Aketh», el puesto comercial de diciembre, el Drop de Twitch mrgluche adorable de espuma marina y el equipo de mito 2/6 en el laberinto de Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315647\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/esta-semana-en-wow-pase-de-celebraci%C3%B3n-de-wow-c%C3%B3mic-de-wow-forever-%C2%ABla-ascensi%C3%B3n-de-los%E2%80%A6/81065/1"
+    },
+    {
+      "id": "blizz-6568330",
+      "postId": 6568330,
+      "topicId": 649264,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "SpeedyRogue (WoW Developer)",
+      "dateRaw": "2026-12-08T17:25:11.994Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Feedback: Midnight Season 3 Dungeon Testing December 8th",
+        "es": "Feedback: Midnight Temporada 3 Mazmorra Testing December 8th"
+      },
+      "summary": {
+        "en": "Greetings! \nMidnight Season 3 dungeon testing resumes on Tuesday, December 8th. The following dungeons will be available for our next testing pool: \n\nMaisara Caverns\nIron Docks\nThe...",
+        "es": "Greetings! \nMidnight Temporada 3 Mazmorra testing resumes on Tuesday, December 8th. The following Mazmorras will be available for our next testing pool: \n\nMaisara Caverns\nIron Dock..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings!</p>\n<p>Midnight Season 3 dungeon testing resumes on Tuesday, December 8th. The following dungeons will be available for our next testing pool:</p>\n<ul>\n<li>Maisara Caverns</li>\n<li>Iron Docks</li>\n<li>The Stonecore</li>\n<li>The Underrot</li>\n</ul>\n<p>During the test period, you’ll be able to acquire and customize Mythic Keystones by talking to the Keystone Vendor in Stormwind, Orgrimmar, or Silvermoon. The nearby Dungeon Teleports NPC will assist you with transportation to the dungeon. This NPC also appears at the beginning of each dungeon on Mythic difficulty to teleport players back to a capital city if needed.</p>\n<p>Provided that the items equipped on your character are at least item level 226, they will scale automatically to an appropriate level to support Dungeon testing.</p>\n<p><strong><span class=\"bbcode-u\">Dungeon Adjustments</span></strong></p>\n<p>We previously shared some of the changes we considered for our returning dungeons: <a href=\"https://worldofwarcraft.blizzard.com/en-us/news/24307305/take-a-dip-into-the-midnight-season-3-dungeon-pool-preview\">https://worldofwarcraft.blizzard.com/en-us/news/24307305/take-a-dip-into-the-midnight-season-3-dungeon-pool-preview</a>.</p>\n<p>Here’s a high-level overview of the adjustments we made for this week’s dungeon pool:</p>\n<p><strong>Maisara Caverns</strong></p>\n<p>In Maisara Caverns, we made changes to captive and buff locations in the opening section to give players new paths to explore. We also adjusted abilities in the Muro’jin and Nekraxx boss encounters to improve clarity around core mechanics. For non-boss creatures, we changed Wandering Souls to no longer debuff players when touched, and we adjusted the abilities found on Hollow Soulrenders.</p>\n<p><strong>Iron Docks</strong></p>\n<p>Iron Docks has undergone a substantial refresh to bring the dungeon up to modern standards. We adjusted non-boss enemies throughout the dungeon, with attention to the number of creatures that stay in place and attack from range. We updated all four boss encounters to modernize their abilities and provide fresh challenges. Iron Stars are a unique part of Iron Docks that we want to preserve, so we updated them to make runs less dependent on their precise use while keeping them powerful and satisfying.</p>\n<p><strong>The Stonecore</strong></p>\n<p>We fully revamped The Stonecore. Our goal was to modernize the dungeon both visually and mechanically while preserving the memorable moments from its Cataclysm iteration. Alongside new designs for every enemy and boss encounter, we gave some creatures a new look with updated models.</p>\n<p><strong>The Underrot</strong></p>\n<p>For The Underrot’s return, we built on its existing gameplay with an aim to freshen up the experience and offer new routing options. We updated the Elder Leaxa boss encounter to place less emphasis on its interrupt gameplay and revisited the Cragmaw boss encounter to encourage more use of the boss’s chamber. We also redesigned the Unbound Abomination encounter to improve the clarity and intuitiveness of its mechanics. Throughout the rest of the dungeon, we refreshed non-boss enemies and updated their placement, with particular attention to giving new routes through the final section. We also looked to reduce caster density.</p>\n<p>Thanks for testing and sharing your thoughts with us! We’ll be reviewing your feedback closely and will continue to post updates throughout PTR testing as changes roll out.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings!</p>\n<p>Midnight Season 3 dungeon testing resumes on Tuesday, December 8th. The following dungeons will be available for our next testing pool:</p>\n<ul>\n<li>Maisara Caverns</li>\n<li>Iron Docks</li>\n<li>The Stonecore</li>\n<li>The Underrot</li>\n</ul>\n<p>During the test period, you’ll be able to acquire and customize Mythic Keystones by talking to the Keystone Vendor in Stormwind, Orgrimmar, or Silvermoon. The nearby Dungeon Teleports NPC will assist you with transportation to the dungeon. This NPC also appears at the beginning of each dungeon on Mythic difficulty to teleport players back to a capital city if needed.</p>\n<p>Provided that the items equipped on your character are at least item level 226, they will scale automatically to an appropriate level to support Dungeon testing.</p>\n<p><strong><span class=\"bbcode-u\">Dungeon Adjustments</span></strong></p>\n<p>We previously shared some of the changes we considered for our returning dungeons: <a href=\"https://worldofwarcraft.blizzard.com/en-us/news/24307305/take-a-dip-into-the-midnight-season-3-dungeon-pool-preview\">https://worldofwarcraft.blizzard.com/en-us/news/24307305/take-a-dip-into-the-midnight-season-3-dungeon-pool-preview</a>.</p>\n<p>Here’s a high-level overview of the adjustments we made for this week’s dungeon pool:</p>\n<p><strong>Maisara Caverns</strong></p>\n<p>In Maisara Caverns, we made changes to captive and buff locations in the opening section to give players new paths to explore. We also adjusted abilities in the Muro’jin and Nekraxx boss encounters to improve clarity around core mechanics. For non-boss creatures, we changed Wandering Souls to no longer debuff players when touched, and we adjusted the abilities found on Hollow Soulrenders.</p>\n<p><strong>Iron Docks</strong></p>\n<p>Iron Docks has undergone a substantial refresh to bring the dungeon up to modern standards. We adjusted non-boss enemies throughout the dungeon, with attention to the number of creatures that stay in place and attack from range. We updated all four boss encounters to modernize their abilities and provide fresh challenges. Iron Stars are a unique part of Iron Docks that we want to preserve, so we updated them to make runs less dependent on their precise use while keeping them powerful and satisfying.</p>\n<p><strong>The Stonecore</strong></p>\n<p>We fully revamped The Stonecore. Our goal was to modernize the dungeon both visually and mechanically while preserving the memorable moments from its Cataclysm iteration. Alongside new designs for every enemy and boss encounter, we gave some creatures a new look with updated models.</p>\n<p><strong>The Underrot</strong></p>\n<p>For The Underrot’s return, we built on its existing gameplay with an aim to freshen up the experience and offer new routing options. We updated the Elder Leaxa boss encounter to place less emphasis on its interrupt gameplay and revisited the Cragmaw boss encounter to encourage more use of the boss’s chamber. We also redesigned the Unbound Abomination encounter to improve the clarity and intuitiveness of its mechanics. Throughout the rest of the dungeon, we refreshed non-boss enemies and updated their placement, with particular attention to giving new routes through the final section. We also looked to reduce caster density.</p>\n<p>Thanks for testing and sharing your thoughts with us! We’ll be reviewing your feedback closely and will continue to post updates throughout PTR testing as changes roll out.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-midnight-season-3-dungeon-testing-december-8th/649264/1"
     },
     {
       "id": "blizz-6566825",
@@ -644,6 +672,62 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/639885/18"
+    },
+    {
+      "id": "blizz-31184124",
+      "postId": 31184124,
+      "topicId": 2438971,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-04T21:13:46.713Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Class Tuning Incoming – December 4, 7",
+        "es": "Ajustes de Balance de Clases Próximamente – December 4, 7"
+      },
+      "summary": {
+        "en": "Fixed the typo there. One of those changes is to Garrote....",
+        "es": "Fixed the typo there. One of those changes is to Garrote...."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><aside class=\"quote no-group\" data-username=\"Stacyxo-whitemane\" data-display-name=\"Stacyxo\" data-post=\"274\" data-topic=\"2438971\">\n<div class=\"title\"><img alt=\"\" width=\"20\" height=\"20\" src=\"https://render.worldofwarcraft.com/classic1x-us/character/whitemane/203/54520011-avatar.jpg?alt=/wow/static/images/2d/avatar/1-1.jpg\" class=\"avatar\"> Stacyxo:<div class=\"quote-controls\"></div></div>\n<blockquote>\n<p>we is cookin</p>\n</blockquote>\n</aside>\n<p>Fixed the typo there. One of those changes is to Garrote.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><aside class=\"quote no-group\" data-username=\"Stacyxo-whitemane\" data-display-name=\"Stacyxo\" data-post=\"274\" data-topic=\"2438971\">\n<div class=\"title\"><img alt=\"\" width=\"20\" height=\"20\" src=\"https://render.worldofwarcraft.com/classic1x-us/character/whitemane/203/54520011-avatar.jpg?alt=/wow/static/images/2d/avatar/1-1.jpg\" class=\"avatar\"> Stacyxo:<div class=\"quote-controls\"></div></div>\n<blockquote>\n<p>we is cookin</p>\n</blockquote>\n</aside>\n<p>Fixed the typo there. One of those changes is to Garrote.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/537"
+    },
+    {
+      "id": "blizz-1239357",
+      "postId": 1239357,
+      "topicId": 81192,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-07T18:02:09.959Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever",
+        "es": "No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever"
+      },
+      "summary": {
+        "en": "[No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever] Acompaña al Rey Salvaje Endrino en la narración especial de nuestro último relato corto. Descubre el ...",
+        "es": "[No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever] Acompaña al Rey Salvaje Endrino en la narración especial de nuestro último relato corto. Descubre el ..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/03/032D2RDST9F81796170517134.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/03/032D2RDST9F81796170517134.png\" alt=\"No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever\" width=\"833\" height=\"468\"></a></p><p>Acompaña al Rey Salvaje Endrino en la narración especial de nuestro último relato corto. Descubre el verdadero precio del poder y lo que hace falta para convertirse en el Rey Salvaje. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315648\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/03/032D2RDST9F81796170517134.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/03/032D2RDST9F81796170517134.png\" alt=\"No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever\" width=\"833\" height=\"468\"></a></p><p>Acompaña al Rey Salvaje Endrino en la narración especial de nuestro último relato corto. Descubre el verdadero precio del poder y lo que hace falta para convertirse en el Rey Salvaje. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315648\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/no-te-pierdas-el-relato-corto-%C2%ABel-camino-hacia-la-eternidad%C2%BB-de-wow-forever/81192/1"
     },
     {
       "id": "blizz-6559243",
@@ -868,34 +952,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-the-oracle-heroic/2438904/1"
-    },
-    {
-      "id": "blizz-1238339",
-      "postId": 1238339,
-      "topicId": 81065,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:41:39.399Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…",
-        "es": "Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…"
-      },
-      "summary": {
-        "en": "[Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…] Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio e...",
-        "es": "[Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…] Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio e..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…\" width=\"833\" height=\"468\"></a></p><p>Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio especial. Esta semana también llega el cómic «La ascensión de los Al'Aketh», el puesto comercial de diciembre, el Drop de Twitch mrgluche adorable de espuma marina y el equipo de mito 2/6 en el laberinto de Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315647\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/v8/V8J2WKKZGA641795564249601.png\" alt=\"Esta semana en WoW: Pase de celebración de WoW, cómic de WoW Forever «La ascensión de los…\" width=\"833\" height=\"468\"></a></p><p>Celebra World of Warcraft: Forever con 365 días de tiempo de juego de WoW a un precio especial. Esta semana también llega el cómic «La ascensión de los Al'Aketh», el puesto comercial de diciembre, el Drop de Twitch mrgluche adorable de espuma marina y el equipo de mito 2/6 en el laberinto de Kindo'jan. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315647\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/esta-semana-en-wow-pase-de-celebraci%C3%B3n-de-wow-c%C3%B3mic-de-wow-forever-%C2%ABla-ascensi%C3%B3n-de-los%E2%80%A6/81065/1"
     },
     {
       "id": "blizz-1238338",
@@ -1344,62 +1400,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-non-class-set-item-rewards/2437787/1"
-    },
-    {
-      "id": "blizz-1238337",
-      "postId": 1238337,
-      "topicId": 81063,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-11-25T18:00:08.868Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma…",
-        "es": "¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma…"
-      },
-      "summary": {
-        "en": "[¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina] Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, ...",
-        "es": "[¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina] Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, ..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina\" width=\"833\" height=\"468\"></a></p><p>Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, sigue 4 horas de cualquier retransmisión de World of Warcraft que cumpla los requisitos en Twitch.tv para hacerte con el adorno para los hogares mrgluche adorable de espuma marina. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316570\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/f2/F2Z6ZAJUDEHH1795044165838.png\" alt=\"¡Está disponible un Drop de Twitch! Consigue el adorno para los hogares mrgluche adorable de espuma marina\" width=\"833\" height=\"468\"></a></p><p>Del 1 de diciembre a las 19:00 CET al 29 de diciembre a las 19:00 CET, sigue 4 horas de cualquier retransmisión de World of Warcraft que cumpla los requisitos en Twitch.tv para hacerte con el adorno para los hogares mrgluche adorable de espuma marina. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316570\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/%C2%A1est%C3%A1-disponible-un-drop-de-twitch-consigue-el-adorno-para-los-hogares-mrgluche-adorable-de-espuma%E2%80%A6/81063/1"
-    },
-    {
-      "id": "blizz-6555412",
-      "postId": 6555412,
-      "topicId": 639885,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-04T00:07:49.538Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "WoW: Forever Hotfixes - December 3, 2026",
-        "es": "WoW: Forever Correcciones en Vivo - December 3, 2026"
-      },
-      "summary": {
-        "en": "December 3, 2026 \nClasses \n\nFixed an issue where Dire Maul Tribute buffs were persisting through death.\nPaladin\n\nRetribution\n\nFixed an issue where Eye for an Eye was dealing damage...",
-        "es": "December 3, 2026 \nClasses \n\nFixed an issue where Dire Maul Tribute buffs were persisting through death.\nPaladin\n\nRetribution\n\nFixed an issue where Eye for an Eye was dealing damage..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 3, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li>Fixed an issue where Dire Maul Tribute buffs were persisting through death.</li>\n<li><strong>Paladin</strong>\n<ul>\n<li><strong>Retribution</strong>\n<ul>\n<li>Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them.</li>\n<li>Fixed an issue where Eye for an Eye was dealing damage when the Paladin was critically healed by a Heal over Time effect.</li>\n<li>Fixed an issue where the Sanctified Judgements talent was restoring more Mana than intended when talented into Benediction.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Rogue</strong>\n<ul>\n<li><strong>Assassination</strong>\n<ul>\n<li>Fixed an issue where Relentless Strikes was being treated as if it were always 5/5.</li>\n</ul>\n</li>\n<li><strong>Subtlety</strong>\n<ul>\n<li>Fixed an issue where Shank’s cooldowns was not properly reset by Preparation.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Warlock</strong>\n<ul>\n<li><strong>Demonology</strong>\n<ul>\n<li>Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Stratholme</strong>\n<ul>\n<li>Baron Rivendare now opens the outer portcullis upon his death or reset.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Stormwind - A Stormwind Crier now informs players that great heroes of the Alliance have slain Rend Blackhand, cruel warchief of Blackrock’s Dark Horde, as Major Mattingly prepares to deliver news about a certain black dragon’s demise.</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue where the Discombobulator Ray was not dismounting targets.</li>\n</ul>\n<p><strong>Stranglethorn Fishing Extravaganza</strong></p>\n<ul>\n<li>Tastyfish schools now continue to spawn for the remainder of the event duration after all winners have been declared.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>“A Crumpled-Up Note” will no longer incorrectly drop for Horde players in Blackrock Depths.</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 3, 2026</strong></p>\n<p><strong>Classes</strong></p>\n<ul>\n<li>Fixed an issue where Dire Maul Tribute buffs were persisting through death.</li>\n<li><strong>PALADÍN</strong>\n<ul>\n<li><strong>Reprensión</strong>\n<ul>\n<li>Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them.</li>\n<li>Fixed an issue where Eye for an Eye was dealing damage when the Paladin was critically healed by a Heal over Time effect.</li>\n<li>Fixed an issue where the Sanctified Judgements talent was restoring more Mana than intended when talented into Benediction.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>PÍCARO</strong>\n<ul>\n<li><strong>Asesinato</strong>\n<ul>\n<li>Fixed an issue where Relentless Strikes was being treated as if it were always 5/5.</li>\n</ul>\n</li>\n<li><strong>Sutileza</strong>\n<ul>\n<li>Fixed an issue where Shank’s cooldowns was not properly reset by Preparation.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>BRUJO</strong>\n<ul>\n<li><strong>Demonología</strong>\n<ul>\n<li>Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons</strong></p>\n<ul>\n<li><strong>Stratholme</strong>\n<ul>\n<li>Baron Rivendare now opens the outer portcullis upon his death or reset.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Enemies and NPCs</strong></p>\n<ul>\n<li>Stormwind - A Stormwind Crier now informs players that great heroes of the Alliance have slain Rend Blackhand, cruel warchief of Blackrock’s Dark Horde, as Major Mattingly prepares to deliver news about a certain black dragon’s demise.</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue where the Discombobulator Ray was not dismounting targets.</li>\n</ul>\n<p><strong>Stranglethorn Fishing Extravaganza</strong></p>\n<ul>\n<li>Tastyfish schools now continue to spawn for the remainder of the event duration after all winners have been declared.</li>\n</ul>\n<p><strong>Quests</strong></p>\n<ul>\n<li>“A Crumpled-Up Note” will no longer incorrectly drop for Horde players in Blackrock Depths.</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/639885/17"
     }
   ],
   "blizzardNews": [
