@@ -10499,5 +10499,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Midnight Season 3 dungeon testing returns Dec 8 with four dungeons, Mythic Keystone customization, and Maisara Caverns updates."
     }
+  },
+  "blizz-24316737": {
+    "es": {
+      "tldr": [
+        "Astalor ofrece desafíos opcionales en profundidades de nivel 11 tras alcanzar rango 5 en el viaje de explorador.",
+        "Cuatro pruebas: Eco de depredación, Angustia encarnada, Una vida y Prueba de explorador (nivel de objeto 324).",
+        "Completarlas otorga recompensas adicionales para los aventureros más valientes."
+      ],
+      "seo_description": "Descubre los desafíos de Astalor en la temporada 3 de Midnight: cómo desbloquearlos, sus cuatro pruebas y recompensas."
+    },
+    "en": {
+      "tldr": [
+        "Astalor's Challenge unlocks at Delve Journey Rank 5 in Tier 11 Bountiful Delves.",
+        "Four distinct trials: Echo of Predation, Anguish Incarnate, One Life, and Delver's Trial (item level capped at 324).",
+        "Completing these optional challenges grants increased rewards for bold adventurers."
+      ],
+      "seo_description": "Learn about Astalor's Challenge in Midnight Season 3 Delves: unlock requirements, four trials, and extra rewards."
+    }
+  },
+  "blizz-24319209": {
+    "es": {
+      "tldr": [
+        "Lote de celebración por el 30.º aniversario de Battle.net disponible hasta el 5 de enero de 2027.",
+        "Incluye tabardo, mochila, atuendo, monturas (corredunas y saltajunglas) y mascotas (Rikki y tigre de jade).",
+        "El precio se ajusta automáticamente si ya posees algunos objetos del lote."
+      ],
+      "seo_description": "Consigue el lote de celebración de WoW por el 30.º aniversario de Battle.net: objetos de explorador, monturas y mascotas."
+    },
+    "en": {
+      "tldr": [
+        "World of Warcraft Celebration Bundle marks Battle.net's 30th anniversary, available through Jan 5, 2027.",
+        "Includes Renowned Explorer's Tabard, Rucksack, Attire, Dunetrekker and Jungle Hopper mounts, Rikki and Jade Tiger pets.",
+        "Bundle price automatically adjusts if you already own any included items."
+      ],
+      "seo_description": "Get the WoW Celebration Bundle for Battle.net's 30th anniversary: explorer transmog, mounts, pets, and dynamic pricing."
+    }
+  },
+  "wh-384152": {
+    "es": {
+      "tldr": [
+        "Cambios de clases datamineados en la build PTR 12.2: ajustes a talentos de Mago (Arcano, Fuego, Escarcha) y Paladín Sagrado.",
+        "Paladín Sagrado: 'Llamado de los justos' reduce enfriamiento de Ira vengativa y Cruzado vengador pero acorta duración.",
+        "Algunos cambios son correcciones rápidas de la semana anterior; no todos aparecen en notas de desarrollo."
+      ],
+      "seo_description": "Resumen de cambios de clases datamineados en PTR 12.2: talentos de Mago, Paladín Sagrado y correcciones recientes."
+    },
+    "en": {
+      "tldr": [
+        "Datamined class changes in Patch 12.2 PTR: Mage talent tweaks (Arcane, Fire, Frost) and Holy Paladin adjustments.",
+        "Holy Paladin: 'Call of the Righteous' reduces Avenging Wrath and Avenging Crusader cooldowns but shortens durations.",
+        "Some changes are hotfixes from last week; not all listed in development notes."
+      ],
+      "seo_description": "Summary of datamined class changes in Patch 12.2 PTR: Mage talents, Holy Paladin updates, and recent hotfixes."
+    }
+  },
+  "wh-384148": {
+    "es": {
+      "tldr": [
+        "El juguete Bolsa de polvo violeta y las hogueras moradas se eliminaron tras el reinicio semanal.",
+        "Se obtenía en la transmisión de fabricación legendaria y como recompensa de Twitch tras el lanzamiento de WoW: Forever.",
+        "Doblaba la duración de los beneficios de hoguera, útil para subir de nivel; ya no funciona."
+      ],
+      "seo_description": "Bolsa de polvo violeta eliminada: el juguete que mejoraba hogueras ya no está disponible tras el reinicio semanal."
+    },
+    "en": {
+      "tldr": [
+        "Pouch of Violet Dust toy and purple campfires removed after weekly reset.",
+        "Toy was granted during Legendary Crafting stream and as Twitch Drop after WoW: Forever launch.",
+        "Doubled campfire buff duration, powerful for leveling; no longer functional."
+      ],
+      "seo_description": "Pouch of Violet Dust toy removed: purple campfire buff doubler no longer available after weekly reset."
+    }
+  },
+  "wh-384150": {
+    "es": {
+      "tldr": [
+        "Notas de desarrollo de parche 12.2: más cambios de clases y aumento de recompensas de Conquista.",
+        "Pruebas de banda normal/mítica y mazmorras míticas+ (Muelles de Hierro, Núcleo de Piedra, Inframina, Cavernas de Maisara).",
+        "Cambios destacados: DK Profano 4 piezas, Cazador BM 2 piezas, Sacerdote Sombra, Pícaro Forajido, Chamán Elemental/Mejora."
+      ],
+      "seo_description": "Parche 12.2: cambios de clases, recompensas de Conquista aumentadas y calendario de pruebas de banda y míticas+."
+    },
+    "en": {
+      "tldr": [
+        "Patch 12.2 development notes: additional class changes and increased Conquest rewards.",
+        "Normal/Mythic raid and lair testing this week; Mythic+ dungeon testing: Iron Docks, Stonecore, Underrot, Maisara Caverns.",
+        "Notable changes: DK Unholy 4-set, Hunter BM 2-set, Priest Shadow Voidwraiths, Rogue Outlaw Blade Flurry, Shaman fixes."
+      ],
+      "seo_description": "Patch 12.2 dev notes: class tuning, Conquest reward increase, raid and Mythic+ testing schedule."
+    }
+  },
+  "wh-384147": {
+    "es": {
+      "tldr": [
+        "Temporada 3 de Midnight: desafíos opcionales en profundidades para recompensas aumentadas.",
+        "Cuatro retos: Eco de depredación, Angustia encarnada, Una vida, Prueba de explorador (nivel de objeto 324).",
+        "Se desbloquean al alcanzar rango 5 en el viaje de explorador y entrar en una profundidad pródiga nivel 11."
+      ],
+      "seo_description": "Profundidades temporada 3: cuatro desafíos opcionales de Astalor para mejores recompensas; cómo acceder y detalles."
+    },
+    "en": {
+      "tldr": [
+        "Midnight Season 3 Delves feature optional challenges for increased rewards.",
+        "Four challenges: Echo of Predation, Anguish Incarnate, One Life, Delver's Trial (item level capped at 324).",
+        "Unlock by reaching Delve Journey Rank 5 and entering a Tier 11 Bountiful Delve."
+      ],
+      "seo_description": "Midnight Season 3 Delves: Astalor's four optional challenges, unlock requirements, and reward bonuses."
+    }
   }
 };
