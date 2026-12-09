@@ -10607,5 +10607,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Midnight Season 3 Delves: Astalor's four optional challenges, unlock requirements, and reward bonuses."
     }
+  },
+  "blizz-1239494": {
+    "es": {
+      "tldr": [
+        "Restauración de atajos, macros, CVar y ajustes de modo edición el 10 de diciembre.",
+        "Error introducido en Historias de leyenda sobrescribió configuraciones de jugadores.",
+        "Se usará copia de seguridad previa a la actualización Midnight: Ecos del Núcleo del Mundo."
+      ],
+      "seo_description": "Blizzard restaurará atajos, macros y ajustes el 10 de diciembre tras un error en Historias de leyenda. Mantenimiento breve usará backup previo a Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Keybinds, macros, CVars, and edit mode settings restoration on December 10.",
+        "Bug from Lore Stories launch overwrote player settings.",
+        "Backup from before Midnight: Echoes of the World Core update will be used."
+      ],
+      "seo_description": "Blizzard to restore keybinds, macros, settings Dec 10 after Lore Stories bug. Brief maintenance uses pre-Midnight backup."
+    }
+  },
+  "blizz-1239480": {
+    "es": {
+      "tldr": [
+        "Lote de celebración por el 30.º aniversario de Battle.net.",
+        "Incluye siete objetos del juego para aventuras en Azeroth.",
+        "Paseo en el tiempo otorga un adorno adorable."
+      ],
+      "seo_description": "Consigue el lote de celebración del 30.º aniversario de Battle.net: 7 objetos en juego y adorno de Paseo en el tiempo."
+    },
+    "en": {
+      "tldr": [
+        "Celebration bundle for Battle.net's 30th anniversary.",
+        "Includes seven in-game items for Azeroth adventures.",
+        "Timewalking rewards a cute cosmetic ornament."
+      ],
+      "seo_description": "Get Battle.net 30th anniversary bundle: 7 in-game items and Timewalking cosmetic ornament."
+    }
+  },
+  "blizz-1239479": {
+    "es": {
+      "tldr": [
+        "Lote de celebración por el 30.º aniversario de Battle.net.",
+        "Incluye siete objetos del juego para aventuras en Azeroth.",
+        "Paseo en el tiempo otorga un adorno adorable."
+      ],
+      "seo_description": "Consigue el lote de celebración del 30.º aniversario de Battle.net: 7 objetos en juego y adorno de Paseo en el tiempo."
+    },
+    "en": {
+      "tldr": [
+        "Celebration bundle for Battle.net's 30th anniversary.",
+        "Includes seven in-game items for Azeroth adventures.",
+        "Timewalking rewards a cute cosmetic ornament."
+      ],
+      "seo_description": "Get Battle.net 30th anniversary bundle: 7 in-game items and Timewalking cosmetic ornament."
+    }
+  },
+  "blizz-1239468": {
+    "es": {
+      "tldr": [
+        "Astalor ofrece nuevo desafío en profundidades de temporada 3 de Midnight.",
+        "Disponible en el Reino Público de Pruebas (RPP).",
+        "Prueba tu valía contra desafíos superiores a las profundidades actuales."
+      ],
+      "seo_description": "Nuevo desafío de Astalor en profundidades de Midnight T3 ya en RPP. Enfréntate a pruebas más difíciles que las actuales."
+    },
+    "en": {
+      "tldr": [
+        "Astalor presents new challenge in Midnight season 3 delves.",
+        "Available on Public Test Realm (PTR).",
+        "Test your mettle against challenges beyond current delves."
+      ],
+      "seo_description": "Astalor's new challenge in Midnight S3 delves now on PTR. Face tougher trials than current delves."
+    }
+  },
+  "blizz-1239467": {
+    "es": {
+      "tldr": [
+        "Astalor ofrece nuevo desafío en profundidades de temporada 3 de Midnight.",
+        "Disponible en el Reino Público de Pruebas (RPP).",
+        "Prueba tu valía contra desafíos superiores a las profundidades actuales."
+      ],
+      "seo_description": "Nuevo desafío de Astalor en profundidades de Midnight T3 ya en RPP. Enfréntate a pruebas más difíciles que las actuales."
+    },
+    "en": {
+      "tldr": [
+        "Astalor presents new challenge in Midnight season 3 delves.",
+        "Available on Public Test Realm (PTR).",
+        "Test your mettle against challenges beyond current delves."
+      ],
+      "seo_description": "Astalor's new challenge in Midnight S3 delves now on PTR. Face tougher trials than current delves."
+    }
+  },
+  "blizz-1239358": {
+    "es": {
+      "tldr": [
+        "Relato corto \"El camino hacia la eternidad\" de WoW: Forever.",
+        "Protagonizado por el Rey Salvaje Endrino.",
+        "Explora el precio del poder y el camino al trono."
+      ],
+      "seo_description": "Lee el relato corto 'El camino hacia la eternidad' de WoW: Forever con el Rey Salvaje Endrino. Descubre el precio del poder."
+    },
+    "en": {
+      "tldr": [
+        "Short story \"The Path to Eternity\" from WoW: Forever.",
+        "Features Wild King Endrin.",
+        "Explores the true cost of power and becoming Wild King."
+      ],
+      "seo_description": "Read WoW: Forever short story 'The Path to Eternity' starring Wild King Endrin. Discover the cost of power."
+    }
   }
 };
