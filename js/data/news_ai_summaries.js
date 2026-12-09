@@ -10895,5 +10895,95 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "New WoW: Forever short story 'The Road to Eternity' narrated by Blackthorne. Power's cost and Wild King."
     }
+  },
+  "blizz-31244767": {
+    "es": {
+      "tldr": [
+        "Corregido el golpe de mascotas de cazador: ahora usan la probabilidad de golpe a distancia del cazador",
+        "Salud base y escalado de mascotas aumentados un 25%; daño de autoataque reducido un 20%",
+        "Paladines y brujos: solucionado error al aprender Equitación de aprendiz al obtener montura de nivel 40"
+      ],
+      "seo_description": "Hotfixes de WoW: Forever del 8 dic 2026: correcciones a cazador, paladín y brujo; ajustes de mascotas y equitación."
+    },
+    "en": {
+      "tldr": [
+        "Hunter pet hit chance fixed: now uses hunter's ranged hit chance",
+        "Pet base health and scaling increased 25%; auto-attack damage reduced 20%",
+        "Paladin and Warlock Apprentice Riding bug fixed when obtaining level 40 mount"
+      ],
+      "seo_description": "WoW: Forever hotfixes Dec 8 2026: hunter pet fixes, pet health/damage adjustments, riding bug fixes."
+    }
+  },
+  "blizz-31240261": {
+    "es": {
+      "tldr": [
+        "Paquete Celebración por el 30 aniversario de Battle.net con 7 objetos en el juego",
+        "Incluye recorrido Timewalking por la historia de Battle.net para obtener decoración de vivienda",
+        "Disponible para equipar aventuras en Azeroth"
+      ],
+      "seo_description": "Consigue el Paquete Celebración de WoW por el 30º aniversario: 7 objetos y decoración de vivienda vía Timewalking."
+    },
+    "en": {
+      "tldr": [
+        "Celebration Bundle for Battle.net's 30th Anniversary with 7 in-game items",
+        "Timewalking trek through Battle.net history rewards cute housing décor item",
+        "Outfit your adventures across Azeroth with the bundle"
+      ],
+      "seo_description": "Get WoW Celebration Bundle for 30th Anniversary: 7 items and housing décor via Timewalking."
+    }
+  },
+  "blizz-31239217": {
+    "es": {
+      "tldr": [
+        "Astalor lanza un desafío en las Profundidades de la Temporada 3 de Midnight",
+        "Disponible en el Reino de Pruebas Público (PTR) para poner a prueba a los aventureros",
+        "Ofrece desafíos más allá de lo que las Profundidades actuales ofrecen"
+      ],
+      "seo_description": "Nuevo desafío de Astalor en Profundidades Temporada 3 de Midnight en PTR: prueba tu temple."
+    },
+    "en": {
+      "tldr": [
+        "Astalor issues a challenge in Midnight Season 3 Delves",
+        "Available on Public Test Realm (PTR) to test adventurers' mettle",
+        "Provides challenges beyond current Delves offerings"
+      ],
+      "seo_description": "Astalor's Challenge arrives in Midnight Season 3 Delves on PTR: new test for adventurers."
+    }
+  },
+  "wh-384135": {
+    "es": {
+      "tldr": [
+        "Midnight: 68,9 millones de objetivos Presa derrotados, 3 mil millones de acciones de decoración, $1,3M para Habitat for Humanity",
+        "WoW: Forever: Flecha afilada es el objeto más comprado (5,2 mil millones); ruta de vuelo más usada: Centinela a Ventormenta (9 millones)",
+        "MoP Classic: 472 millones de cultivos/semillas obtenidos en 2026; 117 millones de Calabazas Mogu vendidas en AH"
+      ],
+      "seo_description": "Estadísticas de WoW: Midnight, Forever y MoP Classic: objetivos, decoración, caridad, objetos y rutas de vuelo."
+    },
+    "en": {
+      "tldr": [
+        "Midnight: 68.9M Prey targets defeated, 3B housing decor actions, $1.3M raised for Habitat for Humanity",
+        "WoW: Forever: Sharp Arrow most purchased (5.2B); top flight path Sentinel Hill to Stormwind (9M flights)",
+        "MoP Classic: 472M crop/seed items gained in 2026; 117M Mogu Pumpkins sold on AH"
+      ],
+      "seo_description": "Blizzard reveals WoW stats for Midnight, Forever, MoP Classic: prey, decor, charity, top items and flight paths."
+    }
+  },
+  "wh-384134": {
+    "es": {
+      "tldr": [
+        "Corregido error de talentos fuera de pantalla: puntos de talento reembolsados",
+        "Ajustes de clase en vivo para equilibrar rendimiento; cambios de druida: Reacción Natural, Piel Gruesa, Lacerar",
+        "Más águilas ratoneras en Tierras Inhóspitas"
+      ],
+      "seo_description": "Hotfixes WoW: Forever 7 dic 2026: talentos fuera de pantalla corregidos, afinado de clases y cambios de druida."
+    },
+    "en": {
+      "tldr": [
+        "Off-screen talents bug fixed; talent points refunded",
+        "Class tuning live to balance performance; Druid changes: Natural Reaction, Thick Hide, Lacerate",
+        "More buzzards spawned in Badlands"
+      ],
+      "seo_description": "WoW: Forever Dec 7 hotfixes: off-screen talents fixed, class tuning live, Druid adjustments, more buzzards."
+    }
   }
 };
