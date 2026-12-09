@@ -10427,5 +10427,77 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Forever Dec 7 hotfixes: remove unintended talents, tune Druid: more dodge, armor, Lacerate damage, less threat."
     }
+  },
+  "blizz-6568593": {
+    "es": {
+      "tldr": [
+        "Paquete de Celebración del 30 aniversario de Battle.net ya disponible.",
+        "Incluye siete objetos en el juego para aventuras en Azeroth.",
+        "Completa una caminata de Timewalking para obtener un objeto de decoración de vivienda."
+      ],
+      "seo_description": "Consigue el Paquete de Celebración de WoW por el 30 aniversario de Battle.net: 7 objetos y recompensa de Timewalking."
+    },
+    "en": {
+      "tldr": [
+        "Battle.net 30th Anniversary Celebration Bundle now available.",
+        "Includes seven in-game items for Azeroth adventures.",
+        "Complete a Timewalking trek to earn a housing décor item."
+      ],
+      "seo_description": "Get the WoW Celebration Bundle for Battle.net's 30th Anniversary: 7 in-game items and a Timewalking reward."
+    }
+  },
+  "blizz-6568592": {
+    "es": {
+      "tldr": [
+        "Paquete de Celebración del 30 aniversario de Battle.net ya disponible.",
+        "Incluye siete objetos en el juego para aventuras en Azeroth.",
+        "Completa una caminata de Timewalking para obtener un objeto de decoración de vivienda."
+      ],
+      "seo_description": "Consigue el Paquete de Celebración de WoW por el 30 aniversario de Battle.net: 7 objetos y recompensa de Timewalking."
+    },
+    "en": {
+      "tldr": [
+        "Battle.net 30th Anniversary Celebration Bundle now available.",
+        "Includes seven in-game items for Azeroth adventures.",
+        "Complete a Timewalking trek to earn a housing décor item."
+      ],
+      "seo_description": "Get the WoW Celebration Bundle for Battle.net's 30th Anniversary: 7 in-game items and a Timewalking reward."
+    }
+  },
+  "blizz-6568434": {
+    "es": {
+      "tldr": [
+        "Astalor presenta un nuevo desafío para las Profundidades de la Temporada 3 de Midnight.",
+        "Disponible en el Reino de Pruebas Público (PTR).",
+        "Diseñado para poner a prueba a los jugadores más allá de la dificultad actual."
+      ],
+      "seo_description": "El desafío de Astalor llega a las Profundidades de Midnight Temporada 3 en el PTR, con pruebas más duras."
+    },
+    "en": {
+      "tldr": [
+        "Astalor introduces a new challenge for Midnight Season 3 Delves.",
+        "Challenge available on the Public Test Realm (PTR).",
+        "Designed to test players beyond current Delve difficulty."
+      ],
+      "seo_description": "Astalor's Challenge arrives in Midnight Season 3 Delves on PTR, offering tougher tests for adventurers."
+    }
+  },
+  "blizz-6568330": {
+    "es": {
+      "tldr": [
+        "Pruebas de mazmorras de Midnight Temporada 3 se reanudan el 8 de diciembre con cuatro mazmorras.",
+        "Los jugadores pueden obtener y personalizar Piedras Angulares Míticas con el Vendedor de Piedras Angulares.",
+        "Ajustes en Maisara Caverns y otras mazmorras para nuevas rutas."
+      ],
+      "seo_description": "Pruebas de mazmorras de Midnight Temporada 3 vuelven el 8 dic con cuatro mazmorras, personalización de Piedras Angulares y cambios en Maisara Caverns."
+    },
+    "en": {
+      "tldr": [
+        "Midnight Season 3 dungeon testing resumes December 8 with four dungeons.",
+        "Players can acquire and customize Mythic Keystones via Keystone Vendor.",
+        "Adjustments made to Maisara Caverns and other dungeons for new paths."
+      ],
+      "seo_description": "Midnight Season 3 dungeon testing returns Dec 8 with four dungeons, Mythic Keystone customization, and Maisara Caverns updates."
+    }
   }
 };
