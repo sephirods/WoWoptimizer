@@ -282,34 +282,6 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/hazte-con-el-lote-de-celebraci%C3%B3n-de-world-of-warcraft%C2%AE/81209/1"
     },
     {
-      "id": "blizz-1239479",
-      "postId": 1239479,
-      "topicId": 81208,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-08T19:42:15.389Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Hazte con el lote de celebración de World of Warcraft®",
-        "es": "Hazte con el lote de celebración de World of Warcraft®"
-      },
-      "summary": {
-        "en": "[Hazte con el lote de celebración de World of Warcraft®] ¡Haz las maletas y prepárate para el 30.º aniversario de Battle.net! Equípate con siete objetos del juego para tus aventura...",
-        "es": "[Hazte con el lote de celebración de World of Warcraft®] ¡Haz las maletas y prepárate para el 30.º aniversario de Battle.net! Equípate con siete objetos del juego para tus aventura..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png\" alt=\"Hazte con el lote de celebración de World of Warcraft®\" width=\"833\" height=\"468\"></a></p><p>¡Haz las maletas y prepárate para el 30.º aniversario de Battle.net! Equípate con siete objetos del juego para tus aventuras en Azeroth y revive tu historia de Battle.net con Paseo en el tiempo para conseguir un adorno achuchable y adorable. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24319209\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png\" alt=\"Hazte con el lote de celebración de World of Warcraft®\" width=\"833\" height=\"468\"></a></p><p>¡Haz las maletas y prepárate para el 30.º aniversario de Battle.net! Equípate con siete objetos del juego para tus aventuras en Azeroth y revive tu historia de Battle.net con Paseo en el tiempo para conseguir un adorno achuchable y adorable. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24319209\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/hazte-con-el-lote-de-celebraci%C3%B3n-de-world-of-warcraft%C2%AE/81208/1"
-    },
-    {
       "id": "blizz-1239468",
       "postId": 1239468,
       "topicId": 81205,
@@ -336,34 +308,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/acepta-el-desaf%C3%ADo-de-astalor-en-las-profundidades-de-la-temporada-3-de-midnight/81205/1"
-    },
-    {
-      "id": "blizz-1239467",
-      "postId": 1239467,
-      "topicId": 81204,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-08T18:00:23.674Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight",
-        "es": "Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight"
-      },
-      "summary": {
-        "en": "[Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight] Astalor ha visto que los aventureros buscan desafíos que superen a las actuales profundidades, así...",
-        "es": "[Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight] Astalor ha visto que los aventureros buscan desafíos que superen a las actuales profundidades, así..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png\" alt=\"Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight\" width=\"833\" height=\"468\"></a></p><p>Astalor ha visto que los aventureros buscan desafíos que superen a las actuales profundidades, así que ahora tiene exactamente lo que quieren para poner a prueba su valía. Adéntrate en las profundidades de la temporada 3 de Midnight en el Reino Público de Pruebas (RPP) y acepta su desafío.\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316737\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png\" alt=\"Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight\" width=\"833\" height=\"468\"></a></p><p>Astalor ha visto que los aventureros buscan desafíos que superen a las actuales profundidades, así que ahora tiene exactamente lo que quieren para poner a prueba su valía. Adéntrate en las profundidades de la temporada 3 de Midnight en el Reino Público de Pruebas (RPP) y acepta su desafío.\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316737\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/acepta-el-desaf%C3%ADo-de-astalor-en-las-profundidades-de-la-temporada-3-de-midnight/81204/1"
     },
     {
       "id": "blizz-1239358",
@@ -448,6 +392,62 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/las-bandas-de-world-of-warcraft-forever-estar%C3%A1n-disponibles-el-10-de-diciembre/81138/1"
+    },
+    {
+      "id": "blizz-1239019",
+      "postId": 1239019,
+      "topicId": 81136,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-03T18:00:06.803Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero",
+        "es": "Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero"
+      },
+      "summary": {
+        "en": "[Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero] Kael&#39;thas planea invocar al señor demoníaco Kil&#39;jaeden en Azeroth, y el destino de Quel&#39;Danas d...",
+        "es": "[Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero] Kael&#39;thas planea invocar al señor demoníaco Kil&#39;jaeden en Azeroth, y el destino de Quel&#39;Danas d..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\" alt=\"Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero\" width=\"833\" height=\"468\"></a></p><p>Kael'thas planea invocar al señor demoníaco Kil'jaeden en Azeroth, y el destino de Quel'Danas descansa en una fuente sagrada de poder infinito. Prepárate para unirte a la Ofensiva Sol Devastado y hacerle frente en la Meseta de La Fuente del Sol. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316572\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\" alt=\"Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero\" width=\"833\" height=\"468\"></a></p><p>Kael'thas planea invocar al señor demoníaco Kil'jaeden en Azeroth, y el destino de Quel'Danas descansa en una fuente sagrada de poder infinito. Prepárate para unirte a la Ofensiva Sol Devastado y hacerle frente en la Meseta de La Fuente del Sol. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316572\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/aniversario-de-bcc-la-furia-de-la-fuente-del-sol-llega-el-15-de-enero/81136/1"
+    },
+    {
+      "id": "blizz-1238981",
+      "postId": 1238981,
+      "topicId": 81129,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-03T02:05:14.093Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Resumen de World of Warcraft: Midnight «Eclipse»",
+        "es": "Resumen de World of Warcraft: Midnight «Eclipse»"
+      },
+      "summary": {
+        "en": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M...",
+        "es": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81129/1"
     },
     {
       "id": "blizz-6569128",
@@ -674,6 +674,62 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-8-december/647742/12"
     },
     {
+      "id": "blizz-1239479",
+      "postId": 1239479,
+      "topicId": 81208,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-08T19:42:15.389Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Hazte con el lote de celebración de World of Warcraft®",
+        "es": "Hazte con el lote de celebración de World of Warcraft®"
+      },
+      "summary": {
+        "en": "[Hazte con el lote de celebración de World of Warcraft®] ¡Haz las maletas y prepárate para el 30.º aniversario de Battle.net! Equípate con siete objetos del juego para tus aventura...",
+        "es": "[Hazte con el lote de celebración de World of Warcraft®] ¡Haz las maletas y prepárate para el 30.º aniversario de Battle.net! Equípate con siete objetos del juego para tus aventura..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png\" alt=\"Hazte con el lote de celebración de World of Warcraft®\" width=\"833\" height=\"468\"></a></p><p>¡Haz las maletas y prepárate para el 30.º aniversario de Battle.net! Equípate con siete objetos del juego para tus aventuras en Azeroth y revive tu historia de Battle.net con Paseo en el tiempo para conseguir un adorno achuchable y adorable. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24319209\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/5o/5O5BVYR9NOWS1796414306913.png\" alt=\"Hazte con el lote de celebración de World of Warcraft®\" width=\"833\" height=\"468\"></a></p><p>¡Haz las maletas y prepárate para el 30.º aniversario de Battle.net! Equípate con siete objetos del juego para tus aventuras en Azeroth y revive tu historia de Battle.net con Paseo en el tiempo para conseguir un adorno achuchable y adorable. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24319209\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/hazte-con-el-lote-de-celebraci%C3%B3n-de-world-of-warcraft%C2%AE/81208/1"
+    },
+    {
+      "id": "blizz-1239467",
+      "postId": 1239467,
+      "topicId": 81204,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "es",
+      "source": "blizzard",
+      "author": "Blizzard Entertainment (Blizzard News)",
+      "dateRaw": "2026-12-08T18:00:23.674Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight",
+        "es": "Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight"
+      },
+      "summary": {
+        "en": "[Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight] Astalor ha visto que los aventureros buscan desafíos que superen a las actuales profundidades, así...",
+        "es": "[Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight] Astalor ha visto que los aventureros buscan desafíos que superen a las actuales profundidades, así..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png\" alt=\"Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight\" width=\"833\" height=\"468\"></a></p><p>Astalor ha visto que los aventureros buscan desafíos que superen a las actuales profundidades, así que ahora tiene exactamente lo que quieren para poner a prueba su valía. Adéntrate en las profundidades de la temporada 3 de Midnight en el Reino Público de Pruebas (RPP) y acepta su desafío.\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316737\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/d4/D4PPB61BQ4RA1796430842648.png\" alt=\"Acepta el desafío de Astalor en las profundidades de la temporada 3 de Midnight\" width=\"833\" height=\"468\"></a></p><p>Astalor ha visto que los aventureros buscan desafíos que superen a las actuales profundidades, así que ahora tiene exactamente lo que quieren para poner a prueba su valía. Adéntrate en las profundidades de la temporada 3 de Midnight en el Reino Público de Pruebas (RPP) y acepta su desafío.\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316737\">Ver artículo completo</a></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/acepta-el-desaf%C3%ADo-de-astalor-en-las-profundidades-de-la-temporada-3-de-midnight/81204/1"
+    },
+    {
       "id": "blizz-31224232",
       "postId": 31224232,
       "topicId": 2442441,
@@ -840,62 +896,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1"
-    },
-    {
-      "id": "blizz-1239019",
-      "postId": 1239019,
-      "topicId": 81136,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-03T18:00:06.803Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero",
-        "es": "Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero"
-      },
-      "summary": {
-        "en": "[Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero] Kael&#39;thas planea invocar al señor demoníaco Kil&#39;jaeden en Azeroth, y el destino de Quel&#39;Danas d...",
-        "es": "[Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero] Kael&#39;thas planea invocar al señor demoníaco Kil&#39;jaeden en Azeroth, y el destino de Quel&#39;Danas d..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\" alt=\"Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero\" width=\"833\" height=\"468\"></a></p><p>Kael'thas planea invocar al señor demoníaco Kil'jaeden en Azeroth, y el destino de Quel'Danas descansa en una fuente sagrada de poder infinito. Prepárate para unirte a la Ofensiva Sol Devastado y hacerle frente en la Meseta de La Fuente del Sol. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316572\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/dq/DQ6S8YSEWJXP1651769276922.jpg\" alt=\"Aniversario de BCC: La Furia de La Fuente del Sol Llega el 15 de enero\" width=\"833\" height=\"468\"></a></p><p>Kael'thas planea invocar al señor demoníaco Kil'jaeden en Azeroth, y el destino de Quel'Danas descansa en una fuente sagrada de poder infinito. Prepárate para unirte a la Ofensiva Sol Devastado y hacerle frente en la Meseta de La Fuente del Sol. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24316572\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/aniversario-de-bcc-la-furia-de-la-fuente-del-sol-llega-el-15-de-enero/81136/1"
-    },
-    {
-      "id": "blizz-1238981",
-      "postId": 1238981,
-      "topicId": 81129,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "es",
-      "source": "blizzard",
-      "author": "Blizzard Entertainment (Blizzard News)",
-      "dateRaw": "2026-12-03T02:05:14.093Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Resumen de World of Warcraft: Midnight «Eclipse»",
-        "es": "Resumen de World of Warcraft: Midnight «Eclipse»"
-      },
-      "summary": {
-        "en": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M...",
-        "es": "[Resumen de World of Warcraft: Midnight «Eclipse»] La batalla definitiva contra Xal&#39;atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del M..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/m2/M2UVW244LLC51796072522781.png\" alt=\"Resumen de World of Warcraft: Midnight «Eclipse»\" width=\"833\" height=\"468\"></a></p><p>La batalla definitiva contra Xal'atath se acerca, mientras la Luz y el Vacío se enfrentan en lo más profundo del Núcleo del Mundo en un eclipse sin precedentes. Embárcate en el último capítulo de Midnight, aventúrate en una nueva zona, afronta una nueva banda, hazte con una nueva arma legendaria ¡y mucho más!\n</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24315285\">Ver artículo completo</a></p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81129/1"
     },
     {
       "id": "blizz-1238932",
