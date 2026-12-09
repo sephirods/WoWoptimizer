@@ -10823,5 +10823,77 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Dec 7 hotfixes address Omnium Folio (Rune of Unleashed Fire), enable Talebound gamepad support, fix 'lol' emote bug, Hunter pet slot, Venomous Abyss, Vantus Runes, more."
     }
+  },
+  "blizz-31238682": {
+    "es": {
+      "tldr": [
+        "Pruebas de mazmorras Temporada 3 inician 8 de diciembre.",
+        "Cuatro mazmorras disponibles: Maisara Caverns, Iron Docks, The Stonecore, The Underrot.",
+        "Ajustes en Maisara Caverns: nuevas rutas y ubicaciones de cautivos y buffs."
+      ],
+      "seo_description": "Pruebas de mazmorras Midnight Temporada 3 el 8 dic: Maisara Caverns, Iron Docks, Stonecore, Underrot. Ajustes y vendedor de llaves míticas."
+    },
+    "en": {
+      "tldr": [
+        "Season 3 dungeon testing begins December 8.",
+        "Four dungeons available: Maisara Caverns, Iron Docks, The Stonecore, The Underrot.",
+        "Maisara Caverns adjustments: new paths, captive and buff locations changed."
+      ],
+      "seo_description": "Midnight Season 3 dungeon testing Dec 8: Maisara Caverns, Iron Docks, Stonecore, Underrot. Adjustments and Mythic Keystone vendor."
+    }
+  },
+  "blizz-6569128": {
+    "es": {
+      "tldr": [
+        "Corrección a Gul'dan en La Fortaleza Nocturna: fallo de Will of the Demon Within.",
+        "Nuevas subcategorías en vivienda: Runed Night Fae Font y Valdrakken Walkway Arch.",
+        "Fixes en Omnium Folio, Talebound y Darkhaven (Konrad von Sonnesheim)."
+      ],
+      "seo_description": "Hotfixes 8 dic: Gul'dan arreglado, subcategorías vivienda, correcciones Omnium Folio, Talebound y Darkhaven."
+    },
+    "en": {
+      "tldr": [
+        "Gul'dan fix in The Nighthold: Will of the Demon Within casting issue.",
+        "Housing subcategories added for Runed Night Fae Font and Valdrakken Walkway Arch.",
+        "Omnium Folio, Talebound, and Darkhaven fixes (Konrad von Sonnesheim)."
+      ],
+      "seo_description": "Dec 8 hotfixes: Gul'dan fixed, housing subcategories, Omnium Folio, Talebound, Darkhaven fixes."
+    }
+  },
+  "blizz-6569121": {
+    "es": {
+      "tldr": [
+        "Cazador: mascotas ganan golpe correctamente, salud +25%, autoataque -20%, Mend Pet +25%.",
+        "Paladín: fix aprendizaje de Equitación Aprendiz al obtener montura nivel 40.",
+        "Brujo: mismo fix de Equitación Aprendiz para montura de clase."
+      ],
+      "seo_description": "Hotfixes 8 dic: ajustes mascotas Cazador, fix Equitación Aprendiz Paladín y Brujo, salud y daño mascotas."
+    },
+    "en": {
+      "tldr": [
+        "Hunter: pets gain hit correctly, health +25%, auto-attack -20%, Mend Pet +25%.",
+        "Paladin: Apprentice Riding fix when obtaining level 40 mount.",
+        "Warlock: same Apprentice Riding fix for class mount."
+      ],
+      "seo_description": "Dec 8 hotfixes: Hunter pet adjustments, Paladin/Warlock Apprentice Riding fix, pet health/damage changes."
+    }
+  },
+  "blizz-31224232": {
+    "es": {
+      "tldr": [
+        "Lectura del relato \"The Road to Eternity\" por Rey Salvaje Blackthorne.",
+        "Explora el costo del poder y el camino a Rey Salvaje.",
+        "Disponible en video: \"View Full Article\"."
+      ],
+      "seo_description": "Nuevo relato corto WoW: Forever 'The Road to Eternity' narrado por Blackthorne. Costo del poder y Rey Salvaje."
+    },
+    "en": {
+      "tldr": [
+        "Short story \"The Road to Eternity\" read by Wild King Blackthorne.",
+        "Uncover true cost of power and becoming Wild King.",
+        "Watch full video via \"View Full Article\"."
+      ],
+      "seo_description": "New WoW: Forever short story 'The Road to Eternity' narrated by Blackthorne. Power's cost and Wild King."
+    }
   }
 };
