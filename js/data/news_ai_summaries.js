@@ -10715,5 +10715,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Read WoW: Forever short story 'The Path to Eternity' starring Wild King Endrin. Discover the cost of power."
     }
+  },
+  "wh-384143": {
+    "es": {
+      "tldr": [
+        "Pruebas de mazmorras de la Temporada 3 de Midnight reanudan el 8 de diciembre en el PTR 12.2",
+        "Cuatro mazmorras disponibles: Cuevas de Maisara, Muelles de Hierro, El Núcleo Pétreo y La Podredumbre",
+        "Vendedor de Claves Míticas en capitales permite obtener y personalizar claves; equipo ilvl 226+ escala automáticamente"
+      ],
+      "seo_description": "Blizzard anuncia pruebas de 4 mazmorras para Midnight Temporada 3 el 8 dic. Incluye Cuevas de Maisara, Muelles de Hierro y más. Detalles de ajustes y vendedor de claves."
+    },
+    "en": {
+      "tldr": [
+        "Midnight Season 3 dungeon testing resumes Dec 8 on Patch 12.2 PTR",
+        "Four dungeons available: Maisara Caverns, Iron Docks, The Stonecore, The Underrot",
+        "Keystone Vendor in capitals for Mythic Keystones; ilvl 226+ gear auto-scales for testing"
+      ],
+      "seo_description": "Blizzard announces 4 dungeons for Midnight Season 3 testing on Dec 8. Includes Maisara Caverns, Iron Docks, Stonecore, Underrot. Keystone Vendor details and scaling info."
+    }
+  },
+  "wh-384145": {
+    "es": {
+      "tldr": [
+        "Blizzard publica video sobre dinámicas de mazmorras definiendo el 'Sistema de Honor' de botín",
+        "Need (Necesidad): solo para mejoras directas de equipo o profesión que vayas a usar/equipar",
+        "Greed (Codicia): para todo lo demás; sistema basado en respeto y ayuda al grupo"
+      ],
+      "seo_description": "Video de Blizzard aclara cuándo usar Need vs Greed en WoW: Forever. Define 'Sistema de Honor' para botín, especialmente Objetos Vinculados al Equipar (BoE)."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard releases dungeon dynamics video defining loot 'Honor System' for Need vs Greed",
+        "Need: only for direct gear/profession upgrades you'll use or equip",
+        "Greed: for everything else; system based on respect and helping your group"
+      ],
+      "seo_description": "Blizzard video clarifies Need vs Greed loot rules in WoW: Forever. Defines 'Honor System' for loot, especially BoEs. Need for upgrades, Greed otherwise."
+    }
+  },
+  "wh-384144": {
+    "es": {
+      "tldr": [
+        "Sitio Timewalking de Battle.net actualizado por 30 aniversario muestra estadísticas de cuenta",
+        "Incluye horas jugadas, mazmorra Mítica+ más completada, monturas favoritas, jabalíes muertos",
+        "Recompensa gratuita en WoW: Cuddly Sapphire Grrgle (peluche de múrloc)"
+      ],
+      "seo_description": "Celebra 30 años de Battle.net en sitio Timewalking. Ve estadísticas de tu cuenta y reclama peluche múrloc Cuddly Sapphire Grrgle gratis en WoW."
+    },
+    "en": {
+      "tldr": [
+        "Updated Battle.net Timewalking site for 30th anniversary shows account stats",
+        "Includes hours played, most-run Mythic+ dungeon, favorite mounts, boars killed",
+        "Free WoW reward: Cuddly Sapphire Grrgle (Murloc plushie)"
+      ],
+      "seo_description": "Celebrate Battle.net's 30th anniversary on Timewalking site. View account stats across games and claim free Cuddly Sapphire Grrgle Murloc plushie in WoW."
+    }
+  },
+  "wh-384142": {
+    "es": {
+      "tldr": [
+        "Paquete Celebración WoW por $50 USD disponible hasta el 5 de enero",
+        "Incluye 7 recompensas antiguas de Recluta a un Amigo (BfA y MoP) ya no disponibles",
+        "Tabardo, monturas, mochila, conjunto, casco y mascota; precio se ajusta si ya tienes objetos"
+      ],
+      "seo_description": "Nuevo Paquete Celebración WoW $50 trae 7 recompensas clásicas de Recluta a un Amigo (BfA/MoP). Tabardo, monturas, mascota y más. Hasta 5 ene. Precio ajustable."
+    },
+    "en": {
+      "tldr": [
+        "WoW Celebration Bundle $50 USD available until Jan 5",
+        "Contains 7 legacy Recruit-a-Friend rewards (BfA & MoP) no longer obtainable",
+        "Tabard, mounts, backpack, ensemble, helmet, pet; price adjusts for owned items"
+      ],
+      "seo_description": "New WoW Celebration Bundle $50 includes 7 classic Recruit-a-Friend rewards (BfA/MoP). Tabard, mounts, pet, more. Until Jan 5. Price adjusts for owned items."
+    }
+  },
+  "wh-384137": {
+    "es": {
+      "tldr": [
+        "Blizzard revertirá interfaz y atajos de TODOS los jugadores el 9 dic (NA) / 10 dic (EU)",
+        "Restauración a copia de seguridad previa al parche 12.1.7 por bug de Talebound",
+        "Jugadores con cambios en UI desde el parche deben guardar su configuración ahora"
+      ],
+      "seo_description": "Blizzard hará rollback total de UI y atajos el 9/10 dic para corregir bug de Talebound. Afecta a todos los jugadores. Guarda tu interfaz si la modificaste tras parche 12.1.7."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard rolling back UI/keybindings for ALL players Dec 9 (NA) / Dec 10 (EU)",
+        "Restores pre-Patch 12.1.7 backup due to Talebound launch bug overwriting settings",
+        "Players with UI changes since patch must save their configuration now"
+      ],
+      "seo_description": "Blizzard rolling back all players' UI and keybindings Dec 9/10 to fix Talebound bug. Restores pre-12.1.7 backup. Save your UI if changed since patch."
+    }
+  },
+  "wh-384136": {
+    "es": {
+      "tldr": [
+        "Hotfixes del 7 dic: Omnium Folio corregido y soporte para mando Talebound activado por defecto",
+        "Correcciones: bug 'lol' que hacía golpear aire, ranura extra de mascota Cazador, Abismo Venenoso",
+        "Runas Vantus reaplicables, textura montura Celestial Primordial, escenario Jaina Theramore"
+      ],
+      "seo_description": "Hotfixes 7 dic: Arreglado Omnium Folio (Runa Fuego Desatado), soporte mando Talebound, bug 'lol', mascota Cazador, Abismo Venenoso, Runas Vantus y más."
+    },
+    "en": {
+      "tldr": [
+        "Dec 7 hotfixes: Omnium Folio fixed, Talebound gamepad support enabled by default",
+        "Fixes: 'lol' punch bug, Hunter bonus pet slot, Venomous Abyss Blightscale Spawn",
+        "Vantus Runes reapply, Primeval Skyfriend mount texture, Jaina Theramore scenario"
+      ],
+      "seo_description": "Dec 7 hotfixes address Omnium Folio (Rune of Unleashed Fire), enable Talebound gamepad support, fix 'lol' emote bug, Hunter pet slot, Venomous Abyss, Vantus Runes, more."
+    }
   }
 };
