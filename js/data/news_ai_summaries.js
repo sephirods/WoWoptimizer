@@ -10985,5 +10985,59 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW: Forever Dec 7 hotfixes: off-screen talents fixed, class tuning live, Druid adjustments, more buzzards."
     }
+  },
+  "blizz-31256593": {
+    "es": {
+      "tldr": [
+        "Correcciones en Stratholme: Ezra Grimm aparece consistentemente y Dathrohan se transforma al 40% de vida.",
+        "Beneficios mundiales (Bendición del Jefe de Guerra, Poder de Ventormenta, Grito de Guerra del Matadragones) ahora afectan en todas las capitales.",
+        "Esos dos beneficios ya no funcionan en zonas de bajo nivel (Durotar, Los Baldíos, Bosque de Elwynn, Páramos de Poniente, Crestagrana) para no trivializar el nivelado."
+      ],
+      "seo_description": "Hotfixes WoW Forever: arreglos en Stratholme, buffs mundiales en todas las capitales y eliminados de zonas bajas para mejorar experiencia social y nivelado."
+    },
+    "en": {
+      "tldr": [
+        "Stratholme fixes: Ezra Grimm now spawns consistently and Grand Crusader Dathrohan always transforms at 40% health.",
+        "World buffs (Warchief's Blessing, Might of Stormwind, Rallying Cry of the Dragonslayer) now apply in all six capital cities.",
+        "Warchief's Blessing and Might of Stormwind removed from low-level zones (Durotar, Barrens, Elwynn, Westfall, Redridge) to prevent trivializing early leveling."
+      ],
+      "seo_description": "WoW Forever hotfixes: Stratholme fixes, world buffs expanded to all capitals, removed from low-level zones to improve social experience and leveling."
+    }
+  },
+  "blizz-31244857": {
+    "es": {
+      "tldr": [
+        "El Encuentro de Gul'dan en La Fortaleza Nocturna: El Demonio Interior ahora lanza Voluntad del Demonio Interior correctamente, permitiendo progresar.",
+        "Vivienda: Fuente Nocturna Rúnica y Arco de Paseo de Valdrakken tienen subcategorías (en blanco y vallas) para ubicarlos fácilmente.",
+        "Omnium Fólio: corregido que Runa de Masa Crítica metiera en combate a objetivo erróneo y equilibrado procs para DPS; Talebound: portales, visuales de biblioteca y tutorial de Arcanista arreglados; Darkhaven: Konrad atrae al jugador si queda atascado tras la Falange."
+      ],
+      "seo_description": "Hotfixes Midnight: solución a progreso de Gul'dan, categorización de vivienda, balance de Omnium Fólio, correcciones en Talebound y mecánica de arrastre en Darkhaven."
+    },
+    "en": {
+      "tldr": [
+        "Gul'dan encounter in The Nighthold: The Demon Within now reliably casts Will of the Demon Within, fixing progression block.",
+        "Housing: Runed Night Fae Font and Valdrakken Walkway Arch gain subcategories (blank and fences) for easier location.",
+        "Omnium Folio: fixed Rune of Critical Mass pulling wrong enemy into combat and balanced procs for DPS; Talebound: portal, library visuals, and Arcanist tutorial fixes; Darkhaven: Konrad now pulls player back if stuck behind Phalanx."
+      ],
+      "seo_description": "Midnight hotfixes: Gul'dan progression fix, housing categorization, Omnium Folio balance, Talebound portal and tutorial fixes, Darkhaven pull mechanic."
+    }
+  },
+  "blizz-6571651": {
+    "es": {
+      "tldr": [
+        "Correcciones en Stratholme: Ezra Grimm aparece consistentemente y Dathrohan se transforma al 40% de vida.",
+        "Beneficios mundiales (Bendición del Jefe de Guerra, Poder de Ventormenta, Grito de Guerra del Matadragones) ahora afectan en todas las capitales.",
+        "Esos dos beneficios ya no funcionan en zonas de bajo nivel (Durotar, Los Baldíos, Bosque de Elwynn, Páramos de Poniente, Crestagrana) para no trivializar el nivelado."
+      ],
+      "seo_description": "Hotfixes WoW Forever: arreglos en Stratholme, buffs mundiales en todas las capitales y eliminados de zonas bajas para mejorar experiencia social y nivelado."
+    },
+    "en": {
+      "tldr": [
+        "Stratholme fixes: Ezra Grimm now spawns consistently and Grand Crusader Dathrohan always transforms at 40% health.",
+        "World buffs (Warchief's Blessing, Might of Stormwind, Rallying Cry of the Dragonslayer) now apply in all six capital cities.",
+        "Warchief's Blessing and Might of Stormwind removed from low-level zones (Durotar, Barrens, Elwynn, Westfall, Redridge) to prevent trivializing early leveling."
+      ],
+      "seo_description": "WoW Forever hotfixes: Stratholme fixes, world buffs expanded to all capitals, removed from low-level zones to improve social experience and leveling."
+    }
   }
 };
