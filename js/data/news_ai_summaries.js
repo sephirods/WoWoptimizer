@@ -11039,5 +11039,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever hotfixes: Stratholme fixes, world buffs expanded to all capitals, removed from low-level zones to improve social experience and leveling."
     }
+  },
+  "wh-384153": {
+    "es": {
+      "tldr": [
+        "Salud base de mascotas +25%, escalado +25%, Curar mascota +25%; daño automático -20% (corrección de bug)",
+        "Órdenes de artesano otorgan más reputación de profesión (misiones únicas)",
+        "Corregido golpe de mascotas de cazador para usar probabilidad de golpe a distancia del cazador; daño de Invocar halcón ajustado"
+      ],
+      "seo_description": "Hotfixes 8 dic: mascotas +25% salud y curación, -20% daño auto; Órdenes artesano dan más reputación; fixes cazador y paladín."
+    },
+    "en": {
+      "tldr": [
+        "Pet base health +25%, scaling +25%, Mend Pet +25%; auto-attack damage -20% (bug fix)",
+        "Craftsman's Writs grant increased Crafting Reputation (one-time quests)",
+        "Hunter pet hit chance fixed to use Hunter's Ranged Hit; Summon Hawk damage adjusted"
+      ],
+      "seo_description": "Dec 8 hotfixes: pets +25% health/healing, -20% auto-damage; Craftsman's Writs reputation boost; Hunter pet hit and Paladin fixes."
+    }
+  },
+  "wh-384149": {
+    "es": {
+      "tldr": [
+        "Parche 12.2 introduce sistema Fabulado con 8 nuevas estadísticas para equipo",
+        "Estadísticas: Chronosurge (celeridad), Critical Overpower (eco fuego), Readiness (recuperación CD), Reaping (ejecutar), Grit (reducción daño), Spirit (regeneración), Vigilance (CD defensivo), Warding (absorción en crítico)",
+        "Escalan con nivel de objeto; algunas tienen probabilidad de activación oculta"
+      ],
+      "seo_description": "Parche 12.2: 8 stats Fabulados (Chronosurge, Critical Overpower, Reaping, Grit, etc.) con efectos únicos y escalado con nivel de objeto."
+    },
+    "en": {
+      "tldr": [
+        "Patch 12.2 introduces Fabled system with 8 new gear stats",
+        "Stats: Chronosurge (haste proc), Critical Overpower (fire echo), Readiness (CD recovery), Reaping (execute), Grit (damage reduction), Spirit (regen), Vigilance (defensive CD), Warding (absorb on crit)",
+        "Scale with item level; some have hidden proc chances"
+      ],
+      "seo_description": "Patch 12.2 adds 8 Fabled stats: Chronosurge haste, Critical Overpower fire echo, Reaping execute, Grit damage reduction, more."
+    }
   }
 };
