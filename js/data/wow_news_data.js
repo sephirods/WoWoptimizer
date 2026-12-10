@@ -2,6 +2,34 @@
 window.WOW_NEWS_DATABASE = {
   "blueTracker": [
     {
+      "id": "blizz-31260000",
+      "postId": 31260000,
+      "topicId": 2437078,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-10T02:28:47.169Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "World of Warcraft: Midnight Hotfixes - December 9",
+        "es": "World of Warcraft: Midnight Correcciones en Vivo - December 9"
+      },
+      "summary": {
+        "en": "December 9, 2026 \nOmnium Folio \n\nFixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent...",
+        "es": "December 9, 2026 \nOmnium Folio \n\nFixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 9, 2026</strong></p>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent players from completing the quest.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li><em>Developers’ notes: Now that Talebound has been out for a week, we’re making some tuning adjustments, with the first changes arriving today. These include reducing enemy health and damage in the tutorial and on Normal difficulty, improving underperforming class skills, increasing the rate of Tales of Valor acquisition to encourage build experimentation, and extending stagger duration against normal enemies.<br>\nOver the coming days, we will be making targeted tuning adjustments and clarifying mechanics on several bosses, as well as buffing underperforming powers.</em></li>\n<li>The following tuning adjustments in the Red Hollow tutorial and for all Tales on Normal difficulty:\n<ul>\n<li>Enemy health reduced by 20%.</li>\n<li>Enemy spell damage reduced by 33%.</li>\n<li>Enemy auto-attack damage reduced by 33%.</li>\n</ul>\n</li>\n<li><strong>Classes</strong>\n<ul>\n<li>Stagger duration against normal enemies increased to 1 second (was 0.75 seconds).</li>\n<li><strong>Witch</strong>\n<ul>\n<li>Winter Spiders’ large spider damage increased by 20%.</li>\n<li>Feline Communions’ Stars damage increased by 15%.</li>\n</ul>\n</li>\n<li><strong>Slayer</strong>\n<ul>\n<li>Shrapnel Round damage increased by 10%.</li>\n<li>Minefield damage increased by 12.5%.</li>\n<li>Explosive Shot damage increased by 10%, 7.5%, and 5% at empower levels 1, 2, and 3.</li>\n</ul>\n</li>\n<li><strong>Inquisitor</strong>\n<ul>\n<li>Condemn periodic damage increased by 30%.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li>Tales of Valor are earned 50% more quickly.\n<ul>\n<li>Note: As Scribe talents are unlocked, players are more likely to see 3 choices from Powers within the Tales of the Storyteller. Whenever there are 3 choices, at least one of the choices is guaranteed to be a Scribe power if any unlocked Scribe talents remain. When players have their class fully unlocked, they will always receive 3 choices.</li>\n</ul>\n</li>\n<li>Fixed an issue where players who wandered out of bounds could end up stuck in a loop.</li>\n<li><strong>Darkhaven</strong>\n<ul>\n<li>Fixed an issue where Konrad von Sonnesheim could be pulled from outside the cathedral.</li>\n</ul>\n</li>\n</ul></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 9, 2026</strong></p>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent players from completing the quest.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li><em>Developers’ notes: Now that Talebound has been out for a week, we’re making some tuning adjustments, with the first changes arriving today. These include reducing enemy health and damage in the tutorial and on Normal difficulty, improving underperforming class skills, increasing the rate of Tales of Valor acquisition to encourage build experimentation, and extending stagger duration against normal enemies.<br>\nOver the coming days, we will be making targeted tuning adjustments and clarifying mechanics on several bosses, as well as buffing underperforming powers.</em></li>\n<li>The following tuning adjustments in the Red Hollow tutorial and for all Tales on Normal difficulty:\n<ul>\n<li>Enemy health reduced by 20%.</li>\n<li>Enemy spell daño reducido un 33%.</li>\n<li>Enemy auto-attack daño reducido un 33%.</li>\n</ul>\n</li>\n<li><strong>Classes</strong>\n<ul>\n<li>Stagger duration against normal enemies increased to 1 second (was 0.75 seconds).</li>\n<li><strong>Witch</strong>\n<ul>\n<li>Winter Spiders’ large spider daño aumentado un 20%.</li>\n<li>Feline Communions’ Stars daño aumentado un 15%.</li>\n</ul>\n</li>\n<li><strong>Slayer</strong>\n<ul>\n<li>Shrapnel Round daño aumentado un 10%.</li>\n<li>Minefield damage increased by 12.5%.</li>\n<li>Explosive Shot daño aumentado un 10%, 7.5%, and 5% at empower levels 1, 2, and 3.</li>\n</ul>\n</li>\n<li><strong>Inquisitor</strong>\n<ul>\n<li>Condemn periodic daño aumentado un 30%.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li>Tales of Valor are earned 50% more quickly.\n<ul>\n<li>Note: As Scribe talents are unlocked, players are more likely to see 3 choices from Powers within the Tales of the Storyteller. Whenever there are 3 choices, at least one of the choices is guaranteed to be a Scribe power if any unlocked Scribe talents remain. When players have their class fully unlocked, they will always receive 3 choices.</li>\n</ul>\n</li>\n<li>Fixed an issue where players who wandered out of bounds could end up stuck in a loop.</li>\n<li><strong>Darkhaven</strong>\n<ul>\n<li>Fixed an issue where Konrad von Sonnesheim could be pulled from outside the cathedral.</li>\n</ul>\n</li>\n</ul></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-9/2437078/27"
+    },
+    {
       "id": "blizz-31256593",
       "postId": 31256593,
       "topicId": 2403040,
@@ -43,8 +71,8 @@ window.WOW_NEWS_DATABASE = {
       "category": "Blizzard Tracker",
       "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
       "title": {
-        "en": "World of Warcraft: Midnight Hotfixes - December 8",
-        "es": "World of Warcraft: Midnight Correcciones en Vivo - December 8"
+        "en": "World of Warcraft: Midnight Hotfixes - December 9",
+        "es": "World of Warcraft: Midnight Correcciones en Vivo - December 9"
       },
       "summary": {
         "en": "December 8, 2026 \nDungeons and Raids \n\nThe Nighthold\n\nGul’dan\n\nFixed an issue where The Demon Within could fail to cast Will of the Demon Within, blocking progression of the encoun...",
@@ -55,7 +83,7 @@ window.WOW_NEWS_DATABASE = {
         "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 8, 2026</strong></p>\n<p><strong>Dungeons and Raids</strong></p>\n<ul>\n<li><strong>The Nighthold</strong>\n<ul>\n<li><strong>Gul’dan</strong>\n<ul>\n<li>Fixed an issue where The Demon Within could fail to cast Will of the Demon Within, blocking progression of the encounter.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Housing</strong></p>\n<ul>\n<li>The Runed Night Fae Font and the Valdrakken Walkway Arch now have subcategories (blank and fences) to help in locating them by type.</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue where Rune of Critical Mass could cause a targeted enemy to enter combat when Rune of Unleashed Fuego triggered on another enemy.</li>\n<li>Fixed an issue that caused damage dealers to have fewer Omnium Folio procs than tanks and healers.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li>Fixed an issue where the portals at the end of a tale would sometimes repeat the current tale or not appear properly.</li>\n<li>The books in the Quillgrave library that allow players to re-experience the Storyteller’s stories will now correctly display their visuals based on how many stories have been collected in each tale.</li>\n<li>The Arcanist tutorial in Quillgrave no longer requires clicking the “Alkahest” unlock in order to pick up the Arcanist’s Potion on the worktable.</li>\n<li><strong>Darkhaven</strong>\n<ul>\n<li>Konrad von Sonnesheim will now pull the player back into the battle if they end up stuck behind the Phalanx.</li>\n</ul>\n</li>\n<li><strong>Greywake’s Expedition</strong>\n<ul>\n<li>Fixed an issue where Zzyg’th would remain unattackable after completing the Naga Shrines.</li>\n</ul>\n</li>\n<li><strong>Grove of the Night Court</strong>\n<ul>\n<li>Fixed an issue where Fear of Heights would not light up the feathers for all players in the party.</li>\n</ul>\n</li>\n</ul></div>"
       },
       "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-8/2437078/23"
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-9/2437078/23"
     },
     {
       "id": "blizz-31244767",
@@ -196,34 +224,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/keybindings-macros-cvars-and-edit-mode-settings-restoration-incoming-%E2%80%93-december-9/2442908/1"
-    },
-    {
-      "id": "blizz-31230877",
-      "postId": 31230877,
-      "topicId": 2437078,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Linxy (Community Manager)",
-      "dateRaw": "2026-12-08T02:49:18.311Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "World of Warcraft: Midnight Hotfixes - December 8",
-        "es": "World of Warcraft: Midnight Correcciones en Vivo - December 8"
-      },
-      "summary": {
-        "en": "December 7, 2026 \nCharacters \n\nFixed an issue where typing “lol” caused your character to punch the air. Apparently, the joke hit harder than intended.\n\nClasses \n\nHunter\n\nHunters w...",
-        "es": "December 7, 2026 \nCharacters \n\nFixed an issue where typing “lol” caused your character to punch the air. Apparently, the joke hit harder than intended.\n\nClasses \n\nHunter\n\nHunters w..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 7, 2026</strong></p>\n<p><strong>Characters</strong></p>\n<ul>\n<li>Fixed an issue where typing “lol” caused your character to punch the air. Apparently, the joke hit harder than intended.</li>\n</ul>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>Hunter</strong>\n<ul>\n<li>Hunters with the Animal Companion talent acquired should now have access to their bonus pet slot in the Stable UI.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons and Raids</strong></p>\n<ul>\n<li><strong>The Venomous Abyss</strong>\n<ul>\n<li><strong>Ula’tek</strong>\n<ul>\n<li>[<em>With weekly realm maintenance</em>] Fixed an issue where Blightscale Spawn in Stage 02 could not be picked up after removing Hardened on Mythic difficulty.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue that prevented players from reapplying Vantus Runes after losing their buff.</li>\n<li>Fixed a texture issue on the Primeval Skyfriend mount.</li>\n</ul>\n<p><strong>Lorewalking</strong></p>\n<ul>\n<li><strong>Jaina: Tides of War</strong>\n<ul>\n<li>Fixed an issue that prevented players from speaking with Vereesa during a step in the “Bombing of Theramore” scenario.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue that prevented Rune of Unleashed Fire from triggering on targets already affected by Rune of Lingering.</li>\n<li>Fixed an issue where procs that failed due to invalid targets could interfere with Rune of Unleashed Fire’s intended Real Procs Per Minute (RPPM), resulting in fewer procs than expected.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li>GamePadEnabled is now enabled by default.</li>\n<li>Fixed an issue where some of the Talebound XP potions required another potion to be used.</li>\n</ul>\n<p><strong>User Interface and Accessibility</strong></p>\n<ul>\n<li>Fixed a visual issue that occurred when Multisampling Anti-Aliasing and DirectX 11 graphics options were selected.</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 7, 2026</strong></p>\n<p><strong>Characters</strong></p>\n<ul>\n<li>Fixed an issue where typing “lol” caused your character to punch the air. Apparently, the joke hit harder than intended.</li>\n</ul>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>CAZADOR</strong>\n<ul>\n<li>Hunters with the Animal Companion talent acquired should now have access to their bonus pet slot in the Stable UI.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons and Raids</strong></p>\n<ul>\n<li><strong>The Venomous Abyss</strong>\n<ul>\n<li><strong>Ula’tek</strong>\n<ul>\n<li>[<em>With weekly realm maintenance</em>] Fixed an issue where Blightscale Spawn in Stage 02 could not be picked up after removing Hardened on Mythic difficulty.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue that prevented players from reapplying Vantus Runes after losing their buff.</li>\n<li>Fixed a texture issue on the Primeval Skyfriend mount.</li>\n</ul>\n<p><strong>Lorewalking</strong></p>\n<ul>\n<li><strong>Jaina: Tides of War</strong>\n<ul>\n<li>Fixed an issue that prevented players from speaking with Vereesa during a step in the “Bombing of Theramore” scenario.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue that prevented Rune of Unleashed Fuego from triggering on targets already affected by Rune of Lingering.</li>\n<li>Fixed an issue where procs that failed due to invalid targets could interfere with Rune of Unleashed Fuego’s intended Real Procs Per Minute (RPPM), resulting in fewer procs than expected.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li>GamePadEnabled ahora es enabled by default.</li>\n<li>Fixed an issue where some of the Talebound XP potions required another potion to be used.</li>\n</ul>\n<p><strong>User Interface and Accessibility</strong></p>\n<ul>\n<li>Fixed a visual issue that occurred when Multisampling Anti-Aliasing and DirectX 11 graphics options were selected.</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-8/2437078/19"
     },
     {
       "id": "blizz-1239494",
@@ -379,19 +379,19 @@ window.WOW_NEWS_DATABASE = {
       "category": "Blizzard Tracker",
       "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
       "title": {
-        "en": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre",
-        "es": "Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre"
+        "en": "¡Las bandas de World of Warcraft: Forever ya están disponibles!",
+        "es": "¡Las bandas de World of Warcraft: Forever ya están disponibles!"
       },
       "summary": {
-        "en": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf...",
-        "es": "[Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraf..."
+        "en": "[¡Las bandas de World of Warcraft: Forever ya están disponibles!] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia ya están disponibles. Descubre dónde se encuentran e...",
+        "es": "[¡Las bandas de World of Warcraft: Forever ya están disponibles!] Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia ya están disponibles. Descubre dónde se encuentran e..."
       },
       "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"Las bandas de World of Warcraft: Forever estarán disponibles el 10 de diciembre\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia se desbloquearán en World of Warcraft: Forever el 10 de diciembre a las 00:01 CET. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia. </p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>"
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"¡Las bandas de World of Warcraft: Forever ya están disponibles!\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia ya están disponibles. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia.</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><a href=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\"><img src=\"https://bnetcmsus-a.akamaihd.net/cms/blog_header/27/27F9X3F2C3E11792099077345.png\" alt=\"¡Las bandas de World of Warcraft: Forever ya están disponibles!\" width=\"833\" height=\"468\"></a></p><p>Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia ya están disponibles. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia.</p><p><a href=\"https://worldofwarcraft.com/es-es/news/24320506\">Ver artículo completo</a></p></div>"
       },
       "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/las-bandas-de-world-of-warcraft-forever-estar%C3%A1n-disponibles-el-10-de-diciembre/81138/1"
+      "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/%C2%A1las-bandas-de-world-of-warcraft-forever-ya-est%C3%A1n-disponibles/81138/1"
     },
     {
       "id": "blizz-1239019",
@@ -450,6 +450,34 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81129/1"
     },
     {
+      "id": "blizz-6572092",
+      "postId": 6572092,
+      "topicId": 647742,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-10T02:29:03.990Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "World of Warcraft: Midnight Hotfixes - 9 December",
+        "es": "World of Warcraft: Midnight Correcciones en Vivo - 9 December"
+      },
+      "summary": {
+        "en": "December 9, 2026 \nOmnium Folio \n\nFixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent...",
+        "es": "December 9, 2026 \nOmnium Folio \n\nFixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 9, 2026</strong></p>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent players from completing the quest.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li><em>Developers’ notes: Now that Talebound has been out for a week, we’re making some tuning adjustments, with the first changes arriving today. These include reducing enemy health and damage in the tutorial and on Normal difficulty, improving underperforming class skills, increasing the rate of Tales of Valor acquisition to encourage build experimentation, and extending stagger duration against normal enemies.<br>\nOver the coming days, we will be making targeted tuning adjustments and clarifying mechanics on several bosses, as well as buffing underperforming powers.</em></li>\n<li>The following tuning adjustments in the Red Hollow tutorial and for all Tales on Normal difficulty:\n<ul>\n<li>Enemy health reduced by 20%.</li>\n<li>Enemy spell damage reduced by 33%.</li>\n<li>Enemy auto-attack damage reduced by 33%.</li>\n</ul>\n</li>\n<li><strong>Classes</strong>\n<ul>\n<li>Stagger duration against normal enemies increased to 1 second (was 0.75 seconds).</li>\n<li><strong>Witch</strong>\n<ul>\n<li>Winter Spiders’ large spider damage increased by 20%.</li>\n<li>Feline Communions’ Stars damage increased by 15%.</li>\n</ul>\n</li>\n<li><strong>Slayer</strong>\n<ul>\n<li>Shrapnel Round damage increased by 10%.</li>\n<li>Minefield damage increased by 12.5%.</li>\n<li>Explosive Shot damage increased by 10%, 7.5%, and 5% at empower levels 1, 2, and 3.</li>\n</ul>\n</li>\n<li><strong>Inquisitor</strong>\n<ul>\n<li>Condemn periodic damage increased by 30%.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li>Tales of Valor are earned 50% more quickly.\n<ul>\n<li>Note: As Scribe talents are unlocked, players are more likely to see 3 choices from Powers within the Tales of the Storyteller. Whenever there are 3 choices, at least one of the choices is guaranteed to be a Scribe power if any unlocked Scribe talents remain. When players have their class fully unlocked, they will always receive 3 choices.</li>\n</ul>\n</li>\n<li>Fixed an issue where players who wandered out of bounds could end up stuck in a loop.</li>\n<li><strong>Darkhaven</strong>\n<ul>\n<li>Fixed an issue where Konrad von Sonnesheim could be pulled from outside the cathedral.</li>\n</ul>\n</li>\n</ul></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 9, 2026</strong></p>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue that caused the Omnium Folio quest “Seeking Knowledge: Memories and Tales” to require exactly 40 Imprinted Tales which could prevent players from completing the quest.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li><em>Developers’ notes: Now that Talebound has been out for a week, we’re making some tuning adjustments, with the first changes arriving today. These include reducing enemy health and damage in the tutorial and on Normal difficulty, improving underperforming class skills, increasing the rate of Tales of Valor acquisition to encourage build experimentation, and extending stagger duration against normal enemies.<br>\nOver the coming days, we will be making targeted tuning adjustments and clarifying mechanics on several bosses, as well as buffing underperforming powers.</em></li>\n<li>The following tuning adjustments in the Red Hollow tutorial and for all Tales on Normal difficulty:\n<ul>\n<li>Enemy health reduced by 20%.</li>\n<li>Enemy spell daño reducido un 33%.</li>\n<li>Enemy auto-attack daño reducido un 33%.</li>\n</ul>\n</li>\n<li><strong>Classes</strong>\n<ul>\n<li>Stagger duration against normal enemies increased to 1 second (was 0.75 seconds).</li>\n<li><strong>Witch</strong>\n<ul>\n<li>Winter Spiders’ large spider daño aumentado un 20%.</li>\n<li>Feline Communions’ Stars daño aumentado un 15%.</li>\n</ul>\n</li>\n<li><strong>Slayer</strong>\n<ul>\n<li>Shrapnel Round daño aumentado un 10%.</li>\n<li>Minefield damage increased by 12.5%.</li>\n<li>Explosive Shot daño aumentado un 10%, 7.5%, and 5% at empower levels 1, 2, and 3.</li>\n</ul>\n</li>\n<li><strong>Inquisitor</strong>\n<ul>\n<li>Condemn periodic daño aumentado un 30%.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li>Tales of Valor are earned 50% more quickly.\n<ul>\n<li>Note: As Scribe talents are unlocked, players are more likely to see 3 choices from Powers within the Tales of the Storyteller. Whenever there are 3 choices, at least one of the choices is guaranteed to be a Scribe power if any unlocked Scribe talents remain. When players have their class fully unlocked, they will always receive 3 choices.</li>\n</ul>\n</li>\n<li>Fixed an issue where players who wandered out of bounds could end up stuck in a loop.</li>\n<li><strong>Darkhaven</strong>\n<ul>\n<li>Fixed an issue where Konrad von Sonnesheim could be pulled from outside the cathedral.</li>\n</ul>\n</li>\n</ul></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-9-december/647742/18"
+    },
+    {
       "id": "blizz-6571651",
       "postId": 6571651,
       "topicId": 639885,
@@ -491,8 +519,8 @@ window.WOW_NEWS_DATABASE = {
       "category": "Blizzard Tracker",
       "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
       "title": {
-        "en": "World of Warcraft: Midnight Hotfixes - 8 December",
-        "es": "World of Warcraft: Midnight Correcciones en Vivo - 8 December"
+        "en": "World of Warcraft: Midnight Hotfixes - 9 December",
+        "es": "World of Warcraft: Midnight Correcciones en Vivo - 9 December"
       },
       "summary": {
         "en": "December 8, 2026 \nDungeons and Raids \n\nThe Nighthold\n\nGul’dan\n\nFixed an issue where The Demon Within could fail to cast Will of the Demon Within, blocking progression of the encoun...",
@@ -503,7 +531,7 @@ window.WOW_NEWS_DATABASE = {
         "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 8, 2026</strong></p>\n<p><strong>Dungeons and Raids</strong></p>\n<ul>\n<li><strong>The Nighthold</strong>\n<ul>\n<li><strong>Gul’dan</strong>\n<ul>\n<li>Fixed an issue where The Demon Within could fail to cast Will of the Demon Within, blocking progression of the encounter.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Housing</strong></p>\n<ul>\n<li>The Runed Night Fae Font and the Valdrakken Walkway Arch now have subcategories (blank and fences) to help in locating them by type.</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue where Rune of Critical Mass could cause a targeted enemy to enter combat when Rune of Unleashed Fuego triggered on another enemy.</li>\n<li>Fixed an issue that caused damage dealers to have fewer Omnium Folio procs than tanks and healers.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li>Fixed an issue where the portals at the end of a tale would sometimes repeat the current tale or not appear properly.</li>\n<li>The books in the Quillgrave library that allow players to re-experience the Storyteller’s stories will now correctly display their visuals based on how many stories have been collected in each tale.</li>\n<li>The Arcanist tutorial in Quillgrave no longer requires clicking the “Alkahest” unlock in order to pick up the Arcanist’s Potion on the worktable.</li>\n<li><strong>Darkhaven</strong>\n<ul>\n<li>Konrad von Sonnesheim will now pull the player back into the battle if they end up stuck behind the Phalanx.</li>\n</ul>\n</li>\n<li><strong>Greywake’s Expedition</strong>\n<ul>\n<li>Fixed an issue where Zzyg’th would remain unattackable after completing the Naga Shrines.</li>\n</ul>\n</li>\n<li><strong>Grove of the Night Court</strong>\n<ul>\n<li>Fixed an issue where Fear of Heights would not light up the feathers for all players in the party.</li>\n</ul>\n</li>\n</ul></div>"
       },
       "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-8-december/647742/13"
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-9-december/647742/13"
     },
     {
       "id": "blizz-6569121",
@@ -644,6 +672,34 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-midnight-season-3-dungeon-testing-december-8th/649264/1"
+    },
+    {
+      "id": "blizz-31230877",
+      "postId": 31230877,
+      "topicId": 2437078,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Linxy (Community Manager)",
+      "dateRaw": "2026-12-08T02:49:18.311Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "World of Warcraft: Midnight Hotfixes - December 8",
+        "es": "World of Warcraft: Midnight Correcciones en Vivo - December 8"
+      },
+      "summary": {
+        "en": "December 7, 2026 \nCharacters \n\nFixed an issue where typing “lol” caused your character to punch the air. Apparently, the joke hit harder than intended.\n\nClasses \n\nHunter\n\nHunters w...",
+        "es": "December 7, 2026 \nCharacters \n\nFixed an issue where typing “lol” caused your character to punch the air. Apparently, the joke hit harder than intended.\n\nClasses \n\nHunter\n\nHunters w..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 7, 2026</strong></p>\n<p><strong>Characters</strong></p>\n<ul>\n<li>Fixed an issue where typing “lol” caused your character to punch the air. Apparently, the joke hit harder than intended.</li>\n</ul>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>Hunter</strong>\n<ul>\n<li>Hunters with the Animal Companion talent acquired should now have access to their bonus pet slot in the Stable UI.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons and Raids</strong></p>\n<ul>\n<li><strong>The Venomous Abyss</strong>\n<ul>\n<li><strong>Ula’tek</strong>\n<ul>\n<li>[<em>With weekly realm maintenance</em>] Fixed an issue where Blightscale Spawn in Stage 02 could not be picked up after removing Hardened on Mythic difficulty.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue that prevented players from reapplying Vantus Runes after losing their buff.</li>\n<li>Fixed a texture issue on the Primeval Skyfriend mount.</li>\n</ul>\n<p><strong>Lorewalking</strong></p>\n<ul>\n<li><strong>Jaina: Tides of War</strong>\n<ul>\n<li>Fixed an issue that prevented players from speaking with Vereesa during a step in the “Bombing of Theramore” scenario.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue that prevented Rune of Unleashed Fire from triggering on targets already affected by Rune of Lingering.</li>\n<li>Fixed an issue where procs that failed due to invalid targets could interfere with Rune of Unleashed Fire’s intended Real Procs Per Minute (RPPM), resulting in fewer procs than expected.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li>GamePadEnabled is now enabled by default.</li>\n<li>Fixed an issue where some of the Talebound XP potions required another potion to be used.</li>\n</ul>\n<p><strong>User Interface and Accessibility</strong></p>\n<ul>\n<li>Fixed a visual issue that occurred when Multisampling Anti-Aliasing and DirectX 11 graphics options were selected.</li>\n</ul></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 7, 2026</strong></p>\n<p><strong>Characters</strong></p>\n<ul>\n<li>Fixed an issue where typing “lol” caused your character to punch the air. Apparently, the joke hit harder than intended.</li>\n</ul>\n<p><strong>Classes</strong></p>\n<ul>\n<li><strong>CAZADOR</strong>\n<ul>\n<li>Hunters with the Animal Companion talent acquired should now have access to their bonus pet slot in the Stable UI.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Dungeons and Raids</strong></p>\n<ul>\n<li><strong>The Venomous Abyss</strong>\n<ul>\n<li><strong>Ula’tek</strong>\n<ul>\n<li>[<em>With weekly realm maintenance</em>] Fixed an issue where Blightscale Spawn in Stage 02 could not be picked up after removing Hardened on Mythic difficulty.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n<p><strong>Items</strong></p>\n<ul>\n<li>Fixed an issue that prevented players from reapplying Vantus Runes after losing their buff.</li>\n<li>Fixed a texture issue on the Primeval Skyfriend mount.</li>\n</ul>\n<p><strong>Lorewalking</strong></p>\n<ul>\n<li><strong>Jaina: Tides of War</strong>\n<ul>\n<li>Fixed an issue that prevented players from speaking with Vereesa during a step in the “Bombing of Theramore” scenario.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Omnium Folio</strong></p>\n<ul>\n<li>Fixed an issue that prevented Rune of Unleashed Fuego from triggering on targets already affected by Rune of Lingering.</li>\n<li>Fixed an issue where procs that failed due to invalid targets could interfere with Rune of Unleashed Fuego’s intended Real Procs Per Minute (RPPM), resulting in fewer procs than expected.</li>\n</ul>\n<p><strong>Talebound</strong></p>\n<ul>\n<li>GamePadEnabled ahora es enabled by default.</li>\n<li>Fixed an issue where some of the Talebound XP potions required another potion to be used.</li>\n</ul>\n<p><strong>User Interface and Accessibility</strong></p>\n<ul>\n<li>Fixed a visual issue that occurred when Multisampling Anti-Aliasing and DirectX 11 graphics options were selected.</li>\n</ul></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-8/2437078/19"
     },
     {
       "id": "blizz-6566825",
@@ -1344,62 +1400,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/648194/1"
-    },
-    {
-      "id": "blizz-6557489",
-      "postId": 6557489,
-      "topicId": 648183,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Whimsickle (WoW Developer)",
-      "dateRaw": "2026-12-04T18:42:26.859Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Feedback: The Gearhold (Heroic)",
-        "es": "Feedback: The Gearhold (Heroic)"
-      },
-      "summary": {
-        "en": "Hello, \nPlease share any feedback you have about your experience with the The Gearhold (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of y...",
-        "es": "Hello, \nPlease share any feedback you have about your experience with the The Gearhold (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of y..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with the The Gearhold (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Please note that the teleport NPC will send you to the lair entrance. To access the content, approach the portal and select “Heroic” difficulty from the UI.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with the The Gearhold (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Please note that the teleport NPC will send you to the lair entrance. To access the content, approach the portal and select “Heroic” difficulty from the UI.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-the-gearhold-heroic/648183/1"
-    },
-    {
-      "id": "blizz-31180728",
-      "postId": 31180728,
-      "topicId": 2438904,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Whimsickle (WoW Developer)",
-      "dateRaw": "2026-12-04T18:37:46.146Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Feedback: The Oracle (Heroic)",
-        "es": "Feedback: The Oracle (Heroic)"
-      },
-      "summary": {
-        "en": "Hello, \nPlease share any feedback you have about your experience with The Oracle (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your ra...",
-        "es": "Hello, \nPlease share any feedback you have about your experience with The Oracle (Heroic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your Ba..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with The Oracle (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with The Oracle (Heroic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-the-oracle-heroic/2438904/1"
     }
   ],
   "blizzardNews": [
