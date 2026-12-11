@@ -11111,5 +11111,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Dec 9 hotfixes: Omnium Folio quest fixed, Talebound difficulty reduced (health/damage -20-33%), class skill buffs."
     }
+  },
+  "blizz-6574988": {
+    "es": {
+      "tldr": [
+        "Hotfixes en vivo reducen daño y salud de jefes iniciales en Barrow Deeps, Hyjal Summit y Onyxia's Lair.",
+        "Barrow Deeps: daño cuerpo a cuerpo -25%, Veneno Spray -12%, Carga de Veneno pica menos seguido.",
+        "Objetivo: curva de dificultad estable y accesible para grupos que superan mazmorras finales."
+      ],
+      "seo_description": "Hotfixes de WoW Forever reducen daño y salud de jefes tempranos para una curva de dificultad más accesible."
+    },
+    "en": {
+      "tldr": [
+        "Live hotfixes reduce early boss damage and health in Barrow Deeps, Hyjal Summit, and Onyxia's Lair.",
+        "Barrow Deeps: melee damage -25%, Poison Spray -12%, Poison Charge ticks less frequently.",
+        "Goal: steady difficulty curve approachable for groups succeeding in endgame dungeons."
+      ],
+      "seo_description": "WoW Forever hotfixes lower early boss damage and health for a more accessible raid difficulty curve."
+    }
+  },
+  "blizz-6574411": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre el encuentro mítico Vixilath en el PTR.",
+        "Incluir tipo de grupo, tamaño de banda, clase/especialización para contexto.",
+        "Destacar penalizaciones mecánicas que se sientan demasiado estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre Vixilath mítico: grupo, tamaño, clase y mecánicas muy castigadoras."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on Mythic Vixilath encounter on PTR.",
+        "Provide group type, raid size, class/spec for context.",
+        "Note specific mechanical penalties that feel too strict."
+      ],
+      "seo_description": "Blizzard seeks feedback on Mythic Vixilath: group composition, size, class, and overly strict mechanics."
+    }
+  },
+  "blizz-6574409": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre el encuentro mítico Forgewatcher Eccutus en el PTR.",
+        "Incluir tipo de grupo, tamaño de banda, clase/especialización para contexto.",
+        "Destacar penalizaciones mecánicas que se sientan demasiado estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre Forgewatcher Eccutus mítico: grupo, tamaño, clase y mecánicas muy castigadoras."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on Mythic Forgewatcher Eccutus encounter on PTR.",
+        "Provide group type, raid size, class/spec for context.",
+        "Note specific mechanical penalties that feel too strict."
+      ],
+      "seo_description": "Blizzard seeks feedback on Mythic Forgewatcher Eccutus: group composition, size, class, and overly strict mechanics."
+    }
+  },
+  "blizz-6574404": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre el encuentro mítico Keth’rezar, Garra del Olvido en el PTR.",
+        "Incluir tipo de grupo, tamaño de banda, clase/especialización para contexto.",
+        "Destacar penalizaciones mecánicas que se sientan demasiado estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre Keth’rezar mítico: grupo, tamaño, clase y mecánicas muy castigadoras."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on Mythic Keth’rezar, Oblivion’s Grasp encounter on PTR.",
+        "Provide group type, raid size, class/spec for context.",
+        "Note specific mechanical penalties that feel too strict."
+      ],
+      "seo_description": "Blizzard seeks feedback on Mythic Keth’rezar: group composition, size, class, and overly strict mechanics."
+    }
+  },
+  "blizz-6574399": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre el encuentro mítico Azhemoth en el PTR.",
+        "Incluir tipo de grupo, tamaño de banda, clase/especialización para contexto.",
+        "Destacar penalizaciones mecánicas que se sientan demasiado estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre Azhemoth mítico: grupo, tamaño, clase y mecánicas muy castigadoras."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on Mythic Azhemoth encounter on PTR.",
+        "Provide group type, raid size, class/spec for context.",
+        "Note specific mechanical penalties that feel too strict."
+      ],
+      "seo_description": "Blizzard seeks feedback on Mythic Azhemoth: group composition, size, class, and overly strict mechanics."
+    }
+  },
+  "blizz-6574386": {
+    "es": {
+      "tldr": [
+        "Episodio 10 del podcast WoW Forever: filosofía de diseño y desarrollo del juego.",
+        "Discuten la filosofía detrás de WoW Forever y decisiones de diseño.",
+        "Disponible para escuchar en plataformas de podcast."
+      ],
+      "seo_description": "Podcast WoW Forever Ep.10 explora la filosofía de diseño y desarrollo del juego."
+    },
+    "en": {
+      "tldr": [
+        "WoW Forever Podcast Episode 10 covers game design and development philosophy.",
+        "Discusses the design philosophy behind WoW Forever and decision-making.",
+        "Available to listen on podcast platforms."
+      ],
+      "seo_description": "WoW Forever Podcast Ep.10 explores game design and development philosophy."
+    }
   }
 };
