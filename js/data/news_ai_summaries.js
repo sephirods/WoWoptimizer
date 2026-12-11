@@ -11075,5 +11075,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Patch 12.2 adds 8 Fabled stats: Chronosurge haste, Critical Overpower fire echo, Reaping execute, Grit damage reduction, more."
     }
+  },
+  "wh-384154": {
+    "es": {
+      "tldr": [
+        "Corrección en el encuentro de Gul'dan (La Fortaleza Nocturna): The Demon Within lanza Voluntad del Demonio Interior correctamente.",
+        "Omnium Folio: Runa de Masa Crítica ya no atrae enemigos no objetivo; procs igualados para DPS, tanques y sanadores.",
+        "Talebound: portales finales funcionan, libros de Quillgrave muestran visuales según cuentos, tutorial de Arcanista sin requisito de Alkahest."
+      ],
+      "seo_description": "Hotfixes del 8 dic: corrección a Gul'dan, ajustes a Omnium Folio y mejoras en Talebound (portales, biblioteca, tutorial)."
+    },
+    "en": {
+      "tldr": [
+        "Fixed Gul'dan encounter in The Nighthold: The Demon Within now casts Will of the Demon Within properly.",
+        "Omnium Folio: Rune of Critical Mass no longer pulls unintended enemies; damage dealers get equal procs as tanks/healers.",
+        "Talebound: end-of-tale portals work, Quillgrave library visuals update with collected stories, Arcanist tutorial no longer requires Alkahest unlock."
+      ],
+      "seo_description": "Dec 8 hotfixes: Gul'dan fix, Omnium Folio adjustments, Talebound portal/library/tutorial improvements."
+    }
+  },
+  "blizz-6572092": {
+    "es": {
+      "tldr": [
+        "Misión Omnium Folio 'Buscando conocimiento: Recuerdos y cuentos' ya no exige exactamente 40 Cuentos Impresos, permitiendo completarla.",
+        "Talebound (tutorial y Normal): salud enemigos -20%, daño de hechizos y autoataque -33%, duración de tambaleo aumentada a 1 segundo.",
+        "Buffs a habilidades: araña grande de Bruja Invierno +20% daño, Estrellas de Comuniones Felinas +15% daño; más ajustes próximamente."
+      ],
+      "seo_description": "Hotfixes 9 dic: misión Omnium Folio arreglada, Talebound más fácil (salud/daño -20-33%), mejoras a habilidades de clase."
+    },
+    "en": {
+      "tldr": [
+        "Omnium Folio quest 'Seeking Knowledge: Memories and Tales' no longer requires exactly 40 Imprinted Tales, fixing completion block.",
+        "Talebound tuning: enemy health -20%, spell/auto-attack damage -33% in tutorial and Normal; stagger duration increased to 1 second.",
+        "Class skill buffs: Witch Winter Spiders large spider +20% damage, Feline Communions Stars +15% damage; more adjustments coming."
+      ],
+      "seo_description": "Dec 9 hotfixes: Omnium Folio quest fixed, Talebound difficulty reduced (health/damage -20-33%), class skill buffs."
+    }
   }
 };
