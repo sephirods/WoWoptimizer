@@ -11219,5 +11219,293 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever Podcast Ep.10 explores game design and development philosophy."
     }
+  },
+  "wh-384195": {
+    "es": {
+      "tldr": [
+        "El Texto a Voz (TTS) ahora se reproduce a través del canal de sonido Diálogo en el parche 12.1.7.",
+        "Si el canal Diálogo está desactivado, no se escuchará ningún TTS de addons, gestor de enfriamientos o curanderos.",
+        "Cambio no documentado y posiblemente un error; el TTS compite con las líneas de voz de los jefes."
+      ],
+      "seo_description": "Parche 12.1.7 mueve Texto a Voz al canal Diálogo; desactivarlo silencia TTS. Cambio no documentado, posible error."
+    },
+    "en": {
+      "tldr": [
+        "Text-to-Speech now plays through the Dialogue sound channel in Patch 12.1.7.",
+        "If Dialogue channel is turned off, TTS from addons, cooldown manager, or healer alerts will be muted.",
+        "Undocumented change, possibly a bug; TTS now competes with boss voice lines on same channel."
+      ],
+      "seo_description": "Patch 12.1.7 moves Text-to-Speech to Dialogue channel; disabling it mutes TTS. Undocumented change, may be a bug."
+    }
+  },
+  "wh-384185": {
+    "es": {
+      "tldr": [
+        "Blizzard anuncia una nueva zona exclusiva para nivel 60 en WoW: Forever durante el podcast WoW: Forever.",
+        "La zona está diseñada para exploración al aire libre con áreas de élite, similar a Montañas Filospada y el exterior del Templo Oscuro.",
+        "Llegará en el mismo parche que los cambios de Druida y Chamán, ofreciendo contenido fuera de mazmorras y bandas."
+      ],
+      "seo_description": "Nueva zona nivel 60 en WoW: Forever con áreas de élite y exploración al aire libre, llega con cambios de Druida y Chamán."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard teases a new level 60-only zone in WoW: Forever during the WoW: Forever podcast.",
+        "Zone designed for outdoor exploration with elite areas, reminiscent of Blade's Edge Mountains and Black Temple exterior.",
+        "Coming in same patch as Druid and Shaman changes, providing non-dungeon/raid content for max-level players."
+      ],
+      "seo_description": "New level 60 zone in WoW: Forever features elite outdoor exploration, arriving alongside Druid and Shaman updates."
+    }
+  },
+  "wh-384193": {
+    "es": {
+      "tldr": [
+        "World of Warcraft aparecerá en la temporada 2 de Secret Level en Prime Video, anunciado en The Game Awards.",
+        "Secret Level es una serie antológica animada para adultos con historias originales en universos de videojuegos conocidos.",
+        "Azeroth tendrá sus propias historias en la nueva temporada, junto a franquicias como D&D, Warhammer 40k y The Outer Worlds."
+      ],
+      "seo_description": "WoW se une a Secret Level temporada 2 en Prime Video: historias de Azeroth en antología animada para adultos."
+    },
+    "en": {
+      "tldr": [
+        "World of Warcraft coming to Secret Level Season 2 on Prime Video, announced at The Game Awards.",
+        "Secret Level is an adult animated anthology series featuring original stories in beloved video game universes.",
+        "Azeroth will have its own stories in the new season alongside franchises like D&D, Warhammer 40k, and The Outer Worlds."
+      ],
+      "seo_description": "WoW joins Secret Level Season 2 on Prime Video: Azeroth stories in adult animated anthology series."
+    }
+  },
+  "wh-384192": {
+    "es": {
+      "tldr": [
+        "Correcciones del 10 de diciembre eliminan el 'cheese' de reinicio de Drakkisath en la Cumbre de Roca Negra Superior.",
+        "Guardias de élite cromáticos reaparecen con el General Drakkisath; se ajustan trampas de Cazador (Explosiva, Escarcha, Entrapment).",
+        "Reducción de daño de la Plaga de Necrófago en Ruinas de Lordaeron y ajustes de dificultad en bandas para curva más suave."
+      ],
+      "seo_description": "Hotfixes 10 dic: fix cheese Drakkisath UBRS, ajustes trampas Cazador, nerfs bandas WoW: Forever para dificultad equilibrada."
+    },
+    "en": {
+      "tldr": [
+        "December 10 hotfixes remove Drakkisath reset cheese in Upper Blackrock Spire.",
+        "Chromatic Elite Guards now respawn with General Drakkisath; Hunter trap fixes (Explosive, Frost, Entrapment).",
+        "Ghoul Plague effect reduced in Ruins of Lordaeron; raid difficulty tuned for smoother progression curve."
+      ],
+      "seo_description": "Dec 10 hotfixes fix Drakkisath reset cheese, adjust Hunter traps, and nerf raid difficulty in WoW: Forever."
+    }
+  },
+  "wh-384004": {
+    "es": {
+      "tldr": [
+        "La antología de cómics de fans Interlude regresa en su quinta edición con el tema 'Historias de Azeroth de Noche'.",
+        "55 cómics de 66 colaboradores exploran la vida nocturna de los personajes de WoW, aceptando todos los niveles artísticos.",
+        "Disponible gratis en formato digital; incluye obras como 'Eventide', 'The Dark Before the Dawn' y 'Bedtime Story'."
+      ],
+      "seo_description": "Interlude antología fan cómic 5ª edición: 55 historias nocturnas de Azeroth por 66 artistas, gratis online."
+    },
+    "en": {
+      "tldr": [
+        "Interlude fan comic anthology returns for fifth edition with theme 'Stories of Azeroth By Night'.",
+        "55 comics from 66 contributors explore nighttime lives of WoW characters, accepting all skill levels and art styles.",
+        "Free digital viewing available; includes comics like 'Eventide', 'The Dark Before the Dawn', and 'Bedtime Story'."
+      ],
+      "seo_description": "Interlude fan comic anthology 5th edition: 55 night-themed Azeroth stories by 66 artists, free to read online."
+    }
+  },
+  "wh-384190": {
+    "es": {
+      "tldr": [
+        "Grandes debilitaciones a las bandas Profundidades del Túmulo y Cumbre de Hyjal en WoW: Forever: 25% menos daño cuerpo a cuerpo de todos los enemigos.",
+        "Blizzard reduce salud y daño de muchos jefes para suavizar la curva de dificultad y hacer las bandas más accesibles.",
+        "Objetivo: que grupos con éxito en mazmorras finales puedan progresar notablemente en su primera incursión."
+      ],
+      "seo_description": "Barrow Deeps y Hyjal Summit reciben 25% reducción daño cuerpo a cuerpo en WoW: Forever; ajustes para curva dificultad suave."
+    },
+    "en": {
+      "tldr": [
+        "Massive nerfs to Barrow Deeps and Hyjal Summit in WoW: Forever: 25% melee damage reduction across all enemies.",
+        "Blizzard reduces health and damage of many bosses to smooth difficulty curve and make raids more approachable.",
+        "Goal: groups succeeding in endgame dungeons should make appreciable progress on first raid attempt."
+      ],
+      "seo_description": "Barrow Deeps and Hyjal Summit get 25% melee damage reduction in WoW: Forever; tuning for smoother difficulty curve."
+    }
+  },
+  "blizz-31287771": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre el jefe The Oracle en dificultad Mítica.",
+        "Se pide detallar composición del grupo (premade vs hermandad), tamaño de banda y clase/especialización.",
+        "Se invita a reportar mecánicas con penalizaciones demasiado estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre The Oracle (Mítico) en PTR: composición de grupo, mecánicas y penalizaciones."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on The Oracle boss in Mythic difficulty.",
+        "Players should note group composition (premade vs guild), raid size, and class/spec.",
+        "Specific mechanical penalties that feel too strict should be highlighted."
+      ],
+      "seo_description": "Blizzard seeks feedback on The Oracle (Mythic) PTR: group composition, mechanics, and penalties."
+    }
+  },
+  "blizz-31287756": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre el jefe Gemellus Prime en dificultad Mítica.",
+        "Se pide detallar composición del grupo (premade vs hermandad), tamaño de banda y clase/especialización.",
+        "Se invita a reportar mecánicas con penalizaciones demasiado estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre Gemellus Prime (Mítico) en PTR: composición de grupo, mecánicas y penalizaciones."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on Gemellus Prime boss in Mythic difficulty.",
+        "Players should note group composition (premade vs guild), raid size, and class/spec.",
+        "Specific mechanical penalties that feel too strict should be highlighted."
+      ],
+      "seo_description": "Blizzard seeks feedback on Gemellus Prime (Mythic) PTR: group composition, mechanics, and penalties."
+    }
+  },
+  "blizz-31279005": {
+    "es": {
+      "tldr": [
+        "Correcciones a trampas del Cazador: Trampa Explosiva y Trampa de Escarcha ahora funcionan con múltiples cazadores y activan Entrapment.",
+        "Cambios en Blackrock Spire: jefes reclasificados como Élite y guardias élite reaparecen con Drakkisath.",
+        "Reducción del efecto de Peste de Necrófago en Ruinas de Lordaeron; notas de desarrolladores sobre curva de dificultad de bandas."
+      ],
+      "seo_description": "Hotfixes WoW Forever 10 dic: correcciones a trampas de Cazador, cambios en Blackrock Spire y ajuste de dificultad de bandas."
+    },
+    "en": {
+      "tldr": [
+        "Hunter trap fixes: Explosive Trap and Frost Trap now work with multiple hunters and trigger Entrapment.",
+        "Blackrock Spire changes: bosses reclassified as Elite and Chromatic Elite Guards respawn with Drakkisath.",
+        "Ghoul Plague effect reduced in Ruins of Lordaeron; dev notes on raid difficulty curve."
+      ],
+      "seo_description": "WoW Forever hotfixes Dec 10: Hunter trap fixes, Blackrock Spire updates, raid difficulty adjustments."
+    }
+  },
+  "blizz-31276332": {
+    "es": {
+      "tldr": [
+        "Ajustes de banda en vivo: reducción de daño cuerpo a cuerpo 25% en Barrow Deeps.",
+        "Deepfrost Webspinner: daño de Veneno Spray reducido 12%; Deepfrost Matriarch: Poison Charge pica menos frecuente.",
+        "Objetivo: curva de dificultad más accesible para bandas que progresan en mazmorras finales."
+      ],
+      "seo_description": "Ajustes de banda WoW Forever 10 dic: -25% daño melee en Barrow Deeps, nerfs a venenos y curva de dificultad más suave."
+    },
+    "en": {
+      "tldr": [
+        "Live raid adjustments: 25% melee damage reduction in Barrow Deeps.",
+        "Deepfrost Webspinner Poison Spray damage reduced 12%; Deepfrost Matriarch Poison Charge ticks less frequently.",
+        "Goal: smoother difficulty curve for raids progressing from endgame dungeons."
+      ],
+      "seo_description": "WoW Forever raid adjustments Dec 10: -25% melee damage in Barrow Deeps, poison nerfs, easier difficulty curve."
+    }
+  },
+  "blizz-31272255": {
+    "es": {
+      "tldr": [
+        "Episodio 10 del podcast WoW Forever: filosofía de diseño y desarrollo.",
+        "Discuten principios de diseño de juego y desarrollo.",
+        "Disponible para escuchar en plataformas de podcast."
+      ],
+      "seo_description": "Episodio 10 del podcast WoW Forever: filosofía de diseño y desarrollo del juego."
+    },
+    "en": {
+      "tldr": [
+        "WoW Forever Podcast Episode 10: Game Design and Development Philosophy.",
+        "Discussion of game design and development principles.",
+        "Available on podcast platforms."
+      ],
+      "seo_description": "WoW Forever Podcast Episode 10: Game design and development philosophy discussed."
+    }
+  },
+  "blizz-31271505": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre el jefe Vixilath en dificultad Mítica.",
+        "Se pide detallar composición del grupo (premade vs hermandad), tamaño de banda y clase/especialización.",
+        "Se invita a reportar mecánicas con penalizaciones demasiado estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre Vixilath (Mítico) en PTR: composición de grupo, mecánicas y penalizaciones."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on Vixilath boss in Mythic difficulty.",
+        "Players should note group composition (premade vs guild), raid size, and class/spec.",
+        "Specific mechanical penalties that feel too strict should be highlighted."
+      ],
+      "seo_description": "Blizzard seeks feedback on Vixilath (Mythic) PTR: group composition, mechanics, and penalties."
+    }
+  },
+  "blizz-6575250": {
+    "es": {
+      "tldr": [
+        "Corregidos múltiples problemas con trampas del Cazador: Trampa Explosiva ahora impacta consistentemente, permite apilamiento de varios Cazadores y activa Entrapment; Trampa de Escarcha también permite apilamiento.",
+        "Jefes de Blackrock Spire (Rend Blackhand, Pyroguard Emberseer, Lord Valthalak) reclasificados como Élite; Guardias Élite Cromáticos reaparecen con General Drakkisath.",
+        "Efecto de Peste de Necrófago en Ruinas de Lordaeron reducido; desarrolladores ajustan curva de dificultad de bandas para mayor accesibilidad."
+      ],
+      "seo_description": "Hotfixes WoW Forever: correcciones de trampas de Cazador, cambios en jefes de Blackrock Spire, reducción de Peste de Necrófago y ajustes de dificultad de banda."
+    },
+    "en": {
+      "tldr": [
+        "Fixed multiple Hunter trap issues: Explosive Trap now hits consistently, allows stacking from multiple Hunters, and activates Entrapment; Frost Trap also allows stacking.",
+        "Blackrock Spire bosses (Rend Blackhand, Pyroguard Emberseer, Lord Valthalak) reclassified as Elite; Chromatic Elite Guards now respawn with General Drakkisath.",
+        "Ghoul Plague effect reduced in Ruins of Lordaeron; developers adjusting raid difficulty curve for better accessibility."
+      ],
+      "seo_description": "WoW Forever hotfixes: Hunter trap fixes, Blackrock Spire boss changes, Ghoul Plague reduced, raid difficulty adjustments."
+    }
+  },
+  "blizz-31271461": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita comentarios sobre el encuentro mítico Keth’rezar, Garra del Olvido, probado en el PTR.",
+        "Los probadores deben indicar tipo de grupo (predefinido vs hermandad), tamaño de banda y clase/especialización jugada.",
+        "Se pide retroalimentación específica sobre penalizaciones mecánicas que se sientan demasiado estrictas."
+      ],
+      "seo_description": "Blizzard busca feedback sobre Keth’rezar Mítico en PTR; incluye detalles de grupo y preocupaciones sobre penalizaciones mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on the Mythic Keth’rezar, Oblivion’s Grasp encounter from PTR testing.",
+        "Testers should note group type (pre-made vs guild), raid size, and class/spec played.",
+        "Specific feedback on mechanical penalties that feel too strict is encouraged."
+      ],
+      "seo_description": "Blizzard seeks feedback on Keth’rezar Mythic raid encounter from PTR; include group details and mechanical penalty concerns."
+    }
+  },
+  "blizz-31271444": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita comentarios sobre el encuentro mítico Azhemoth, probado en el PTR.",
+        "Los probadores deben proporcionar composición de grupo, tamaño de banda y clase/especialización.",
+        "Se destaca la importancia de señalar penalizaciones mecánicas que resulten excesivamente estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre Azhemoth Mítico en PTR; incluye detalles de grupo y problemas con penalizaciones mecánicas específicas."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on the Mythic Azhemoth encounter from PTR testing.",
+        "Testers should provide group composition, raid size, and class/spec.",
+        "Highlight any mechanical penalties that feel overly strict."
+      ],
+      "seo_description": "Blizzard asks for Azhemoth Mythic PTR feedback; include group details and specific mechanical penalty issues."
+    }
+  },
+  "blizz-31260000": {
+    "es": {
+      "tldr": [
+        "Corregida misión del Folio Omnium \"Buscando conocimiento: Recuerdos y relatos\" que requería exactamente 40 Relatos Impresos, impidiendo su finalización.",
+        "Ajustes de sintonía en Talebound: salud de enemigos -20%, daño de hechizos y autoataque -33% en tutorial y dificultad Normal; duración de tambaleo aumentada a 1 segundo.",
+        "Mejoras a habilidades de clase infrautilizadas: araña grande de Bruja Invernal +20% daño, Estrellas de Comuniones Felinas +15% daño; más ajustes en jefes y poderes en próximos días."
+      ],
+      "seo_description": "Hotfixes Midnight: misión Folio Omnium corregida, reducción de salud/daño en Talebound, tambaleo extendido y mejoras a habilidades de clase."
+    },
+    "en": {
+      "tldr": [
+        "Fixed Omnium Folio quest \"Seeking Knowledge: Memories and Tales\" requiring exactly 40 Imprinted Tales, which prevented completion.",
+        "Talebound tuning: enemy health reduced 20%, spell and auto-attack damage reduced 33% in tutorial and Normal difficulty; stagger duration increased to 1 second.",
+        "Underperforming class skills buffed: Witch Winter Spiders' large spider +20% damage, Feline Communions' Stars +15% damage; further boss tuning and power buffs coming."
+      ],
+      "seo_description": "Midnight hotfixes: Omnium Folio quest fixed, Talebound enemy health/damage reduced, stagger duration increased, class skills buffed."
+    }
   }
 };
