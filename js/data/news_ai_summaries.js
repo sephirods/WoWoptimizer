@@ -11507,5 +11507,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Midnight hotfixes: Omnium Folio quest fixed, Talebound enemy health/damage reduced, stagger duration increased, class skills buffed."
     }
+  },
+  "wh-384188": {
+    "es": {
+      "tldr": [
+        "El legendario de sanadores Taldramir, el Bosque Susurrante, ha aparecido en servidores vivos tras un hotfix.",
+        "Es posible que un jugador haya obtenido la misión o el objeto inicial que desencadena su revelación.",
+        "La comunidad lo está vinculando en chats generales y debatiendo en múltiples foros."
+      ],
+      "seo_description": "Taldramir, el legendario de sanadores, revelado en vivo; comienza la búsqueda del objeto inicial."
+    },
+    "en": {
+      "tldr": [
+        "Healer legendary Taldramir, the Whispering Wood, revealed on live servers via hotfix.",
+        "A player may have obtained the starting quest or item that triggers the reveal.",
+        "Community discussions are widespread across general chats and forums."
+      ],
+      "seo_description": "Healer legendary Taldramir revealed live; starting quest item may have been found."
+    }
+  },
+  "wh-384180": {
+    "es": {
+      "tldr": [
+        "Más de 300 objetos nuevos descubiertos en el primer nivel de bandas de WoW: Forever.",
+        "Algunos objetos cambian sus efectos según la hora real del día o del año.",
+        "Ejemplos: Leotardos Sable de la Noche (bono de sigilo doble de noche) y Leotardos Tejeluna."
+      ],
+      "seo_description": "Más de 300 objetos nuevos en bandas de WoW: Forever, con efectos dinámicos según hora real."
+    },
+    "en": {
+      "tldr": [
+        "Over 300 new items discovered in WoW: Forever's first raid tier.",
+        "Several items have dynamic effects based on real-world time of day or year.",
+        "Examples: Nightsaber Leggings (stealth bonus doubled at night) and Moonwoven Leggings."
+      ],
+      "seo_description": "Over 300 new items in WoW: Forever raids, featuring real-time dynamic effects."
+    }
+  },
+  "wh-384178": {
+    "es": {
+      "tldr": [
+        "El Discord de Buscadores de Secretos resolvió el secreto del Despertador del Alba en WoW: Forever.",
+        "Recompensas: espada Eluvi'tor y mascota Espíritu Shen'dorei, además de Eluvi'ana.",
+        "La cadena de misiones recorre toda Azeroth y requiere ayuda de otros jugadores."
+      ],
+      "seo_description": "Secreto del Despertador del Alba resuelto en WoW: Forever; recompensa espada Eluvi'tor y mascota."
+    },
+    "en": {
+      "tldr": [
+        "Secret Finding Discord solved the Dawn Waker secret in WoW: Forever.",
+        "Rewards include Eluvi'tor sword and Shen'dorei Wisp pet, plus Eluvi'ana.",
+        "The quest chain spans across Azeroth and requires assistance from other players."
+      ],
+      "seo_description": "Dawn Waker secret solved in WoW: Forever; rewards Eluvi'tor sword and Shen'dorei Wisp pet."
+    }
+  },
+  "wh-384183": {
+    "es": {
+      "tldr": [
+        "Paladines Sagrado y Chamanes Restauración rinden muy por debajo en las nuevas bandas de WoW: Forever.",
+        "Druidas Restauración y Sacerdotes Sagrados dominan los medidores de curación, casi duplicando su salida.",
+        "Los encuentros con mucho daño en área amplifican la disparidad; el desarrollador dice que el Paladín Sagrado es el mejor sanador de objetivo único."
+      ],
+      "seo_description": "Paladines Sagrado y Chamanes Restauración débiles en bandas de WoW: Forever; Druidas y Sacerdotes dominan."
+    },
+    "en": {
+      "tldr": [
+        "Holy Paladins and Restoration Shamans underperform in WoW: Forever's new raids.",
+        "Restoration Druids and Holy Priests dominate healing meters, nearly doubling their output.",
+        "Heavy AoE damage encounters worsen the gap; dev states Holy Paladin is best single-target healer."
+      ],
+      "seo_description": "Holy Paladins and Resto Shamans struggle in WoW: Forever raids; Druids and Priests dominate healing."
+    }
+  },
+  "wh-384186": {
+    "es": {
+      "tldr": [
+        "Parche 12.2 PTR: mejoras a Druidas Equilibrio (+4% daño de hechizos) y Sacerdotes Sombra.",
+        "Ajustes en bonificaciones de conjunto para Caballero de la Muerte, Cazador de Demonios y Druida.",
+        "Cambios basados en comentarios de jugadores y datos antes de las pruebas de banda."
+      ],
+      "seo_description": "Parche 12.2 PTR: mejoras a Druidas Equilibrio y Sacerdotes Sombra; ajustes de conjuntos y clases."
+    },
+    "en": {
+      "tldr": [
+        "Patch 12.2 PTR includes buffs to Balance Druids (+4% spell damage) and Shadow Priests.",
+        "Set bonus adjustments for Death Knight, Demon Hunter, and Druid tiers.",
+        "Changes driven by player feedback and data ahead of raid testing."
+      ],
+      "seo_description": "Patch 12.2 PTR: buffs to Balance Druids and Shadow Priests; set bonus and class adjustments."
+    }
+  },
+  "blizz-31287774": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre el encuentro Eco de Archaedas (Mítico) en el RPP.",
+        "Los probadores deben indicar tipo de grupo, tamaño de banda y clase/especialización.",
+        "Se anima a reportar penalizaciones mecánicas que parezcan demasiado estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre Eco de Archaedas (Mítico); incluye composición de banda y mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on Echo of Archaedas Mythic encounter on PTR.",
+        "Testers should note group type, raid size, and class/spec for context.",
+        "Feedback on overly strict mechanical penalties is encouraged."
+      ],
+      "seo_description": "Blizzard requests feedback on Echo of Archaedas Mythic; include group composition and mechanics."
+    }
   }
 };
