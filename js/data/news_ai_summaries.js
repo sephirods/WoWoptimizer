@@ -11615,5 +11615,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Blizzard requests feedback on Echo of Archaedas Mythic; include group composition and mechanics."
     }
+  },
+  "blizz-31271465": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre el encuentro Forgewatcher Eccutus en dificultad Mítica desde el PTR.",
+        "Se pide detallar tipo de grupo (premade vs hermandad), tamaño de banda y clase/especialización.",
+        "Se enfatiza reportar mecánicas con penalizaciones que se sientan demasiado estrictas."
+      ],
+      "seo_description": "Blizzard pide feedback sobre Forgewatcher Eccutus Mítico en PTR: composición de grupo y mecánicas problemáticas."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on Forgewatcher Eccutus Mythic encounter from PTR testing.",
+        "Players should note group type (premade vs guild), raid size, and class/spec.",
+        "Specific mechanical penalties that feel too strict should be highlighted."
+      ],
+      "seo_description": "Blizzard seeks feedback on Forgewatcher Eccutus Mythic from PTR: group composition and problematic mechanics."
+    }
+  },
+  "wh-384182": {
+    "es": {
+      "tldr": [
+        "Publicado el episodio 10 del podcast WoW: Forever, último de 2026.",
+        "El episodio abarca la filosofía de diseño de Blizzard para WoW: Forever.",
+        "Disponible para escuchar en las plataformas habituales."
+      ],
+      "seo_description": "Episodio 10 de WoW: Forever podcast cubre la filosofía de diseño de Blizzard para WoW: Forever, último de 2026."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever podcast episode 10 released, final episode of 2026.",
+        "Episode covers Blizzard's design philosophy for WoW: Forever.",
+        "Available on usual podcast platforms."
+      ],
+      "seo_description": "WoW: Forever podcast episode 10 covers Blizzard's design philosophy for WoW: Forever, final 2026 episode."
+    }
+  },
+  "wh-384181": {
+    "es": {
+      "tldr": [
+        "Las bandas de WoW: Forever resultaron más difíciles de lo previsto tras su apertura.",
+        "Aggrend reconoce el exceso de dificultad y el equipo revisará datos en vivo.",
+        "Los desarrolladores tienden a sobreajustar (overtune) al lanzamiento antes que dejarlo fácil."
+      ],
+      "seo_description": "Aggrend admite que las bandas de WoW: Forever son más duras de lo esperado; el equipo ajustará el equilibrio."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever raids launched harder than expected, prompting player concern.",
+        "Aggrend acknowledges overtuning and says team is reviewing live data.",
+        "Developers tend to overtune at launch rather than undertune."
+      ],
+      "seo_description": "Aggrend admits WoW: Forever raids are harder than expected; team reviewing data and will adjust balance."
+    }
+  },
+  "wh-384146": {
+    "es": {
+      "tldr": [
+        "El parche 12.2 añade nuevos artículos al Puesto Comercial, incluyendo la Bandera de Propiedad del JCC.",
+        "Regresan conjuntos como la Colección Grotesca de los Renegados y la Atuendo de Mascarada del Capitán Celestial.",
+        "Nuevos conjuntos de transfiguración, monturas, mascotas y objetos cosméticos con costos en Ofrecimiento del Comerciante."
+      ],
+      "seo_description": "Parche 12.2 trae Bandera de Propiedad del JCC, conjuntos de transfiguración, monturas y mascotas al Puesto Comercial."
+    },
+    "en": {
+      "tldr": [
+        "Patch 12.2 adds new Trading Post items including Flag of Ownership from WoW TCG.",
+        "Returning sets: Forsaken's Grotesque Collection and Sky-Captain's Masquerade Attire.",
+        "New transmog sets, mounts, pets, and cosmetic items with Trader's Tender costs."
+      ],
+      "seo_description": "Patch 12.2 adds Flag of Ownership TCG, transmog sets, mounts, and pets to Trading Post with Trader's Tender costs."
+    }
+  },
+  "wh-384160": {
+    "es": {
+      "tldr": [
+        "Wowhead lanza la herramienta 'Buscar Artesano' para localizar jugadores que fabriquen objetos específicos.",
+        "La herramienta usa datos del Cliente de Wowhead, permite filtrar por región, facción y actividad reciente.",
+        "Incluye plantillas de susurro para contactar fácilmente al artesano."
+      ],
+      "seo_description": "Wowhead presenta 'Buscar Artesano': encuentra quién puede fabricar tu objeto con filtros y plantillas de susurro."
+    },
+    "en": {
+      "tldr": [
+        "Wowhead launches Find a Crafter tool to locate players who can craft specific items.",
+        "Tool uses Wowhead Client data, filters by region, faction, and recent activity.",
+        "Provides templated whispers for easy contact."
+      ],
+      "seo_description": "Wowhead launches Find a Crafter tool to locate crafters for items, with filters and whisper templates."
+    }
+  },
+  "wh-384176": {
+    "es": {
+      "tldr": [
+        "Mantenimiento de emergencia programado para esta noche en reinos de WoW: Forever.",
+        "Reinicios a las 2am ET / 11pm PT para solucionar un problema crítico.",
+        "El lanzador de Battle.net estima 1 hora de inactividad, aunque el mensaje en juego dice que será breve."
+      ],
+      "seo_description": "Mantenimiento de emergencia esta noche para WoW: Forever por problema crítico; reinicios a las 2am ET, 1 hora estimada."
+    },
+    "en": {
+      "tldr": [
+        "Emergency realm maintenance scheduled tonight for WoW: Forever.",
+        "Restarts at 2am ET / 11pm PT to resolve a critical issue.",
+        "Battle.net launcher estimates 1 hour downtime, though in-game message says brief."
+      ],
+      "seo_description": "Emergency maintenance tonight for WoW: Forever due to critical issue; restarts at 2am ET, estimated 1 hour downtime."
+    }
   }
 };
