@@ -12119,5 +12119,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Consumables adjustments live: Elixirs to 1 hour, cheaper Flasks, Firewater 30 min, more dungeon raid materials."
     }
+  },
+  "wh-384170": {
+    "es": {
+      "tldr": [
+        "Los jefes finales de Barrow Deeps requieren reputación con Los Vigías.",
+        "La basura otorga reputación hasta Amistoso (5-40 por mob).",
+        "Farmea basura hasta Amistoso antes de matar jefes para optimizar."
+      ],
+      "seo_description": "Guía para farmear reputación con basura en Barrow Deeps y desbloquear jefes finales en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Final bosses in Barrow Deeps are locked behind The Watchers reputation.",
+        "Trash mobs grant reputation up to Friendly (5-40 per kill).",
+        "Farm trash to Friendly before killing bosses to optimize reputation gains."
+      ],
+      "seo_description": "Guide to farming trash reputation in Barrow Deeps to unlock final raid bosses faster in WoW: Forever."
+    }
+  },
+  "wh-384171": {
+    "es": {
+      "tldr": [
+        "Tres grupos de fichas de nivel: Heraldo (Guerrero, Chamán, Brujo), Centinela (Paladín, Pícaro, Sacerdote), Guardián (Cazador, Mago, Druida).",
+        "Cada clase compite con otras dos por las fichas.",
+        "Jefes sueltan fichas específicas: Onyxia (Casco), Stillwind (Botas), Kathris (Hombreras)."
+      ],
+      "seo_description": "Agrupaciones de fichas de nivel en WoW: Forever: qué clases compiten y qué jefes las sueltan."
+    },
+    "en": {
+      "tldr": [
+        "Three tier token groups: Harbinger (Warrior, Shaman, Warlock), Sentinel (Paladin, Rogue, Priest), Warden (Hunter, Mage, Druid).",
+        "Each class competes with two other classes for tokens.",
+        "Specific bosses drop specific tokens: Onyxia (Helm), Stillwind (Boots), Kathris (Shoulders)."
+      ],
+      "seo_description": "Tier token groupings in WoW: Forever: which classes compete and which bosses drop each token."
+    }
+  },
+  "wh-384169": {
+    "es": {
+      "tldr": [
+        "Nuevas piernas de tela: Leyes Lunares (Moonwoven Leggings) nivel 65.",
+        "El poder de hechizo se duplica por la noche (21:00-5:30 hora del servidor).",
+        "Estadísticas base: +22 curación, +7 daño, +12 maná/5 seg."
+      ],
+      "seo_description": "Leyes Lunares: pantalones de tela que duplican poder de hechizo nocturno en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "New cloth healing pants: Moonwoven Leggings item level 65.",
+        "Spell power doubles at night (9 PM to 5:30 AM server time).",
+        "Base stats: +22 healing, +7 damage, +12 mana per 5 sec."
+      ],
+      "seo_description": "Moonwoven Leggings: cloth pants that double spell power at night in WoW: Forever raids."
+    }
+  },
+  "wh-384166": {
+    "es": {
+      "tldr": [
+        "Los buffs de mundo (Grito de Dragón, Bendición del Jefe de Guerra, Poder de Ventormenta) ahora aplican en todas las capitales.",
+        "Ya no funcionan en zonas de bajo nivel como Los Baldíos.",
+        "Correcciones en Stratholme: spawn consistente de Ezra Grimm y transformación de Dathrohan al 40%."
+      ],
+      "seo_description": "Parche del 9 dic 2026: buffs de mundo en capitales, correcciones de Stratholme y notas de desarrolladores."
+    },
+    "en": {
+      "tldr": [
+        "World buffs (Dragonslayer, Warchief's Blessing, Might of Stormwind) now apply in all capital cities.",
+        "No longer work in low-level zones like The Barrens.",
+        "Stratholme fixes: consistent Ezra Grimm spawn and Grand Crusader Dathrohan transformation at 40% health."
+      ],
+      "seo_description": "Dec 9 2026 hotfixes: world buffs in capitals, Stratholme fixes, and developer notes on social experience."
+    }
+  },
+  "wh-384164": {
+    "es": {
+      "tldr": [
+        "Jugadores de EU no pueden despojar si la mochila principal está llena.",
+        "Los objetos no aparecen en las bolsas; solución: liberar espacio en la mochila principal y reconectar.",
+        "Blizzard confirma que los objetos no se pierden y trabaja en una solución."
+      ],
+      "seo_description": "Error en EU: no se puede despojar con mochila principal llena; solución temporal y respuesta de Blizzard."
+    },
+    "en": {
+      "tldr": [
+        "EU players unable to loot items if main backpack is full.",
+        "Items don't appear in bags; workaround: free space in main backpack and relog.",
+        "Blizzard acknowledges issue, items not permanently lost, fix coming tonight."
+      ],
+      "seo_description": "EU loot bug: main backpack full prevents looting; temporary workaround and Blizzard response."
+    }
+  },
+  "wh-384159": {
+    "es": {
+      "tldr": [
+        "Guías disponibles para las tres bandas iniciales: Profundidades del Túmulo (10), Guarida de Onyxia (40), Cumbre de Hyjal (20).",
+        "Onyxia requiere cadena de sintonía específica de facción.",
+        "Profundidades del Túmulo y Cumbre de Hyjal son contenido nuevo sin pruebas en PTR."
+      ],
+      "seo_description": "Compendio de bandas de WoW: Forever: guías para Barrow Deeps, Onyxia's Lair y Hyjal Summit."
+    },
+    "en": {
+      "tldr": [
+        "Guides available for three launch raids: Barrow Deeps (10), Onyxia's Lair (40), Hyjal Summit (20).",
+        "Onyxia requires faction-specific attunement quest chain.",
+        "Barrow Deeps and Hyjal Summit are brand new with no PTR testing."
+      ],
+      "seo_description": "WoW: Forever raid compendium: guides for Barrow Deeps, Onyxia's Lair, and Hyjal Summit."
+    }
   }
 };
