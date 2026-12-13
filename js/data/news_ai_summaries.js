@@ -12227,5 +12227,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW: Forever raid compendium: guides for Barrow Deeps, Onyxia's Lair, and Hyjal Summit."
     }
+  },
+  "blizz-24315649": {
+    "es": {
+      "tldr": [
+        "Nuevo episodio del pódcast WoW: Forever con desarrolladores senior",
+        "Debate sobre filosofía de diseño del juego con Josh Greenfield, Nora Mills y Kris Zierhut",
+        "Próximo episodio programado para enero"
+      ],
+      "seo_description": "WoW: Forever Podcast analiza la filosofía de diseño con desarrolladores clave. Disponible ahora, próximo en enero."
+    },
+    "en": {
+      "tldr": [
+        "New WoW: Forever Podcast episode features senior developers",
+        "Design philosophy discussion with Josh Greenfield, Nora Mills, Kris Zierhut",
+        "Next episode scheduled for January"
+      ],
+      "seo_description": "WoW: Forever Podcast explores design philosophy with lead devs. Watch now, next episode in January."
+    }
+  },
+  "blizz-24319212": {
+    "es": {
+      "tldr": [
+        "Bandas de WoW: Forever ya disponibles (nivel 60, requieren Amuleto Pirodraco)",
+        "Nuevo relato corto \"El camino hacia la eternidad\" y desafío de Astalor en profundidades temporada 3",
+        "Resumen semanal incluye pódcast de diseño y más novedades"
+      ],
+      "seo_description": "Bandas WoW: Forever ya activas, relato corto, desafío Astalor y pódcast de diseño en WoW Semanal."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever raids now live (level 60, require Drakefire Amulet)",
+        "New short story \"The Road to Eternity\" and Astalor's Challenge in Midnight Season 3 delves",
+        "Weekly roundup includes design podcast and more updates"
+      ],
+      "seo_description": "WoW: Forever raids live, short story, Astalor challenge, and design podcast in WoW Weekly."
+    }
+  },
+  "wh-384206": {
+    "es": {
+      "tldr": [
+        "Revisión del set de nivel 12.2 para Caballero de la Muerte Profano: \"Garra del Apestado Eterno\"",
+        "2 piezas: Golpe de la Plaga extiende Segador de Almas 1,5 s (máx 9 s); 4 piezas: pulso de Vacío escala con duración",
+        "Enfoque en mantener Segador de Almas activo el mayor tiempo posible para maximizar daño"
+      ],
+      "seo_description": "Análisis del set 12.2 Profano: extendido Segador de Almas y pulso de Vacío que escala con duración."
+    },
+    "en": {
+      "tldr": [
+        "Unholy Death Knight 12.2 tier set review: Undying Plaguefiend's Grasp",
+        "2pc: Scourge Strike extends Soul Reaper 1.5s (max 9s); 4pc: Void pulse scales with duration",
+        "Focus on maximizing Soul Reaper uptime for damage scaling"
+      ],
+      "seo_description": "Unholy DK 12.2 tier set analysis: extended Soul Reaper and Void pulse scaling with duration."
+    }
+  },
+  "wh-384205": {
+    "es": {
+      "tldr": [
+        "Revisión del set 12.2 para Cazador Supervivencia: \"Atavíos del Rastreador Sin Luz\"",
+        "2 piezas: Cañonazo y Derribo infligen Podredumbre Crepuscular; 4 piezas: Orden de Matar +30% daño y daño en área",
+        "Crítica: no cumple objetivos de diseño de Blizzard y carece de implicaciones de jugabilidad significativas"
+      ],
+      "seo_description": "Set 12.2 Supervivencia decepciona: bonificaciones pasivas sin cambios de jugabilidad, según análisis experto."
+    },
+    "en": {
+      "tldr": [
+        "Survival Hunter 12.2 tier set review: Trappings of the Lightless Tracker",
+        "2pc: Boomstick/Takedown apply Twilight Rot; 4pc: Kill Command +30% damage and AoE",
+        "Critique: fails Blizzard's design goals, lacks meaningful gameplay implications"
+      ],
+      "seo_description": "Survival 12.2 tier set disappoints: passive bonuses without gameplay changes per expert analysis."
+    }
+  },
+  "wh-384207": {
+    "es": {
+      "tldr": [
+        "Buffs masivos a Paladín Sagrado, Chamán Restauración y Guerrero la próxima semana",
+        "Paladín: Choque Sagrado +100% curación base, Juramento de Luz +74%, costo de maná eliminado",
+        "Chamán y Guerrero también reciben mejoras significativas de curación y utilidad"
+      ],
+      "seo_description": "Grandes buffs a Paladín Sagrado, Chamán Restauración y Guerrero en próximo mantenimiento semanal."
+    },
+    "en": {
+      "tldr": [
+        "Major buffs to Holy Paladin, Restoration Shaman, Warrior coming next week",
+        "Paladin: Holy Shock +100% base healing, Oath of Light +74%, mana cost removed",
+        "Shaman and Warrior also receive significant healing and utility improvements"
+      ],
+      "seo_description": "Huge buffs for Holy Paladin, Resto Shaman, Warrior in next weekly maintenance."
+    }
+  },
+  "wh-384204": {
+    "es": {
+      "tldr": [
+        "Más nerfs a Narrativa (Talebound) en dificultad Normal mediante parches urgentes",
+        "Cañón de Cristal reduce barrera máxima 50% (antes 30 fijo); correcciones en encuentro Alexandre Dozsenc",
+        "Ajustes de control de multitudes, daño y spawns de enemigos en varias zonas"
+      ],
+      "seo_description": "Nuevos nerfs a Talebound Normal: Cañón de Cristal 50% barrera, fixes de encuentro y ajustes de CC y spawns."
+    },
+    "en": {
+      "tldr": [
+        "More Talebound Normal nerfs via hotfixes",
+        "Glass Cannon reduces max Barrier by 50% (was flat 30); Alexandre Dozsenc encounter fix",
+        "Crowd control, damage, and enemy spawn adjustments across zones"
+      ],
+      "seo_description": "New Talebound Normal nerfs: Glass Cannon 50% barrier, encounter fixes, CC and spawn tweaks."
+    }
   }
 };
