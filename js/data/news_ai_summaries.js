@@ -11723,5 +11723,185 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Emergency maintenance tonight for WoW: Forever due to critical issue; restarts at 2am ET, estimated 1 hour downtime."
     }
+  },
+  "wh-384203": {
+    "es": {
+      "tldr": [
+        "Hotfixes del 11 de diciembre: mejoras a escudos de daño y Drenar vida en rangos bajos.",
+        "Anara Vientohelado en Hyjal: Singularidad y Lluvia de estrellas reducen daño 35% y ahora se pueden resistir.",
+        "Objetivo: mejorar experiencia de nivelación sin aumentar poder en nivel 60."
+      ],
+      "seo_description": "Hotfixes de WoW: Forever del 11 dic: buffs a escudos de mago, sacerdote y brujo, y nerfs a Anara Vientohelado en Hyjal."
+    },
+    "en": {
+      "tldr": [
+        "Dec 11 hotfixes: lower-rank damage absorbs and Drain Life increased for leveling.",
+        "Anara Chillwind in Hyjal: Singularity and Starfall damage reduced 35%, now resistible.",
+        "Goal: improve leveling gameplay without boosting level 60 power."
+      ],
+      "seo_description": "WoW: Forever Dec 11 hotfixes buff low-rank absorbs and Drain Life, nerf Anara Chillwind in Hyjal Summit."
+    }
+  },
+  "wh-384202": {
+    "es": {
+      "tldr": [
+        "Blizzard subirá nivel de objeto de botines en la segunda mitad de Barrow Deeps y Hyjal.",
+        "Mejorará utilidad de objetos en la primera mitad de ambas bandas.",
+        "Cambios previstos para el 14 de diciembre; mayoría de drops afectados."
+      ],
+      "seo_description": "Blizzard aumentará ilvl de botines en Barrow Deeps y Hyjal Summit y mejorará utilidad en la primera mitad, activo el 14 dic."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard raising item level of drops in latter half of Barrow Deeps and Hyjal Summit.",
+        "Improving usefulness of items in first half of both raids.",
+        "Changes expected Dec 14; majority of raid drops affected."
+      ],
+      "seo_description": "Blizzard increasing item level for later bosses in Barrow Deeps and Hyjal, improving early boss loot utility, live Dec 14."
+    }
+  },
+  "wh-384201": {
+    "es": {
+      "tldr": [
+        "Cajas de Suministro de Entrañas ahora dan más materiales valiosos: Runas Oscuras y Loto de la Muerte.",
+        "Eliminados materiales baratos; mayor probabilidad de materiales raros por caja.",
+        "Se compran con 5 Reales de Entrañas (obtenidos al matar jefe de mazmorra diario)."
+      ],
+      "seo_description": "Cajas de Entrañas mejoradas: drop Runas Oscuras y Loto de la Muerte, más materiales raros, sin basura. Compradas con Reales."
+    },
+    "en": {
+      "tldr": [
+        "Undermine Supply Crates now drop Dark Runes and Death Lotus, removed cheap materials.",
+        "Substantially increased chance for rare bonus materials per crate.",
+        "Purchased with 5 Tarnished Undermine Real from daily dungeon boss kills."
+      ],
+      "seo_description": "Undermine Supply Crates upgraded: now drop Dark Runes and Death Lotus, higher rare material rates, bought with Reals."
+    }
+  },
+  "wh-384200": {
+    "es": {
+      "tldr": [
+        "Elixires de 30 min ahora duran 1 hora; Frío de Invernalia y Agua de Fuego Destilada a 30 min.",
+        "Frasco de los Titanes reduce costo: 20 Gromsangre (antes 30) y 6 Aceite de Escama Pétrea (antes 10).",
+        "Objetivo: reducir coste de consumibles de banda y frecuencia de reaplicación."
+      ],
+      "seo_description": "Ajustes a consumibles WoW: Forever: elixires duran 1h, frascos más baratos, menos gasto en hierbas para bandas."
+    },
+    "en": {
+      "tldr": [
+        "30-min stat elixirs now last 1 hour; Winterfall Firewater and Distilled Firewater 30 min (was 20).",
+        "Flask of the Titans costs reduced: 20 Gromsblood (was 30) and 6 Stonescale Oil (was 10).",
+        "Aim: lower raid consumable costs and reduce mid-raid rebuff frequency."
+      ],
+      "seo_description": "WoW: Forever consumable updates: elixirs duration doubled, flask herb costs cut, reducing raid prep expenses."
+    }
+  },
+  "wh-384199": {
+    "es": {
+      "tldr": [
+        "Josh Greenfield anuncia reducción significativa en costes de recursos de pociones, elixires y frascos.",
+        "Cajas de Reales de Entrañas aumentan valor y volumen de materiales.",
+        "Consejo: hacer 'dry runs' con solo comida/frascos para aprender encuentros antes de usar consumibles completos."
+      ],
+      "seo_description": "Josh Greenfield confirma rebaja de costes de consumibles en WoW: Forever; cajas de Reales mejoradas y estrategia de 'dry runs'."
+    },
+    "en": {
+      "tldr": [
+        "Josh Greenfield announces significant resource cost reduction for potions, elixirs, and flasks.",
+        "Undermine Real crates value and volume increased.",
+        "Advice: do dry runs with only food/flasks to learn fights before full consumable usage."
+      ],
+      "seo_description": "Josh Greenfield confirms upcoming consumable cost cuts in WoW: Forever; Undermine Real crates buffed, dry-run strategy advised."
+    }
+  },
+  "wh-384197": {
+    "es": {
+      "tldr": [
+        "Bandas de WoW: Forever ya disponibles; guía para encontrar cada banda nivel 60 y amuleto Dracofire.",
+        "Nuevo podcast WoW: Forever con desarrolladores discutiendo filosofía de diseño.",
+        "Temporada 3 de Midnight: Pozos de Astalor y relato corto 'El camino a la eternidad'."
+      ],
+      "seo_description": "WoW Weekly: bandas Forever activas, podcast con devs, temporada 3 Midnight con Pozos de Astalor y relato corto."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever raids now live; guide to locate each level 60 raid and Drakefire Amulet for Onyxia.",
+        "New WoW: Forever podcast with devs discussing design philosophy.",
+        "Midnight Season 3: Astalor's Challenge delves and short story 'The Road to Eternity'."
+      ],
+      "seo_description": "WoW Weekly recap: Forever raids live, dev podcast, Midnight Season 3 delves and short story released."
+    }
+  },
+  "blizz-6577904": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre la experiencia en The Worldcore (Normal) en el PTR.",
+        "Detallar tipo de grupo (premade/hermandad), tamaño de banda y clase/especialización.",
+        "Reportar mecánicas con penalizaciones demasiado estrictas según diseño de encuentros Temporada 3."
+      ],
+      "seo_description": "Feedback para The Worldcore (Normal) en PTR: comparte tu experiencia, composición de banda y mecánicas muy estrictas."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested for The Worldcore (Normal) PTR experience.",
+        "Include group type (premade/guild), raid size, and class/spec.",
+        "Report mechanics with overly strict penalties per Season 3 encounter design."
+      ],
+      "seo_description": "Feedback for The Worldcore (Normal) on PTR: share experience, raid composition, and overly strict mechanics."
+    }
+  },
+  "blizz-6577503": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre la experiencia en el Eco de Archaedas (Mítica) en el PTR.",
+        "Detallar tipo de grupo (premade/hermandad), tamaño de banda y clase/especialización.",
+        "Reportar mecánicas con penalizaciones demasiado estrictas según diseño de encuentros Temporada 3."
+      ],
+      "seo_description": "Feedback para Eco de Archaedas (Mítica) en PTR: comparte tu experiencia, composición de banda y mecánicas muy estrictas."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested for Echo of Archaedas (Mythic) PTR experience.",
+        "Include group type (premade/guild), raid size, and class/spec.",
+        "Report mechanics with overly strict penalties per Season 3 encounter design."
+      ],
+      "seo_description": "Feedback for Echo of Archaedas (Mythic) on PTR: share experience, raid composition, and overly strict mechanics."
+    }
+  },
+  "blizz-6577502": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre la experiencia en El Oráculo (Mítica) en el PTR.",
+        "Detallar tipo de grupo (premade/hermandad), tamaño de banda y clase/especialización.",
+        "Reportar mecánicas con penalizaciones demasiado estrictas según diseño de encuentros Temporada 3."
+      ],
+      "seo_description": "Feedback para El Oráculo (Mítica) en PTR: comparte tu experiencia, composición de banda y mecánicas muy estrictas."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested for The Oracle (Mythic) PTR experience.",
+        "Include group type (premade/guild), raid size, and class/spec.",
+        "Report mechanics with overly strict penalties per Season 3 encounter design."
+      ],
+      "seo_description": "Feedback for The Oracle (Mythic) on PTR: share experience, raid composition, and overly strict mechanics."
+    }
+  },
+  "blizz-6577501": {
+    "es": {
+      "tldr": [
+        "Se solicita feedback sobre la experiencia en Gemellus Prime (Mítica) en el PTR.",
+        "Detallar tipo de grupo (premade/hermandad), tamaño de banda y clase/especialización.",
+        "Reportar mecánicas con penalizaciones demasiado estrictas según diseño de encuentros Temporada 3."
+      ],
+      "seo_description": "Feedback para Gemellus Prime (Mítica) en PTR: comparte tu experiencia, composición de banda y mecánicas muy estrictas."
+    },
+    "en": {
+      "tldr": [
+        "Feedback requested for Gemellus Prime (Mythic) PTR experience.",
+        "Include group type (premade/guild), raid size, and class/spec.",
+        "Report mechanics with overly strict penalties per Season 3 encounter design."
+      ],
+      "seo_description": "Feedback for Gemellus Prime (Mythic) on PTR: share experience, raid composition, and overly strict mechanics."
+    }
   }
 };
