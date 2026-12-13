@@ -11903,5 +11903,221 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Feedback for Gemellus Prime (Mythic) on PTR: share experience, raid composition, and overly strict mechanics."
     }
+  },
+  "wh-384157": {
+    "es": {
+      "tldr": [
+        "Los jugadores pueden desollar criaturas de nivel 61-62 en WoW: Forever, incluida La Bestia en UBRS.",
+        "La habilidad de desuello requiere 5 veces el nivel de la criatura; para nivel 61/62 se necesitan 305/310, pero el tope es 300.",
+        "Es necesario equipar objetos que otorguen bonificación de desuello, como el Desollador de Pip (caída de La Bestia) o el encantamiento de guantes."
+      ],
+      "seo_description": "Los jugadores pueden desollar criaturas nivel 61-62 en WoW: Forever usando objetos como Pip's Skinner para superar el tope de habilidad 300."
+    },
+    "en": {
+      "tldr": [
+        "Players can now skin level 61-62 mobs in WoW: Forever, including The Beast in UBRS.",
+        "Skinning skill requirement is 5x creature level; level 61/62 need 305/310 skill but cap is 300.",
+        "Bonus skinning skill from items like Pip's Skinner (dropped by The Beast) or glove enchant is required."
+      ],
+      "seo_description": "Players can now skin level 61-62 mobs in WoW: Forever using items like Pip's Skinner to bypass the 300 skill cap."
+    }
+  },
+  "wh-384151": {
+    "es": {
+      "tldr": [
+        "El parche 12.2 permite buscar en la Casa de Subastas por estadísticas específicas (ej. \"Maestría\").",
+        "Funciona con nombres parciales y combinaciones de stats (ej. \"crit maestría\").",
+        "Las estadísticas secundarias y terciarias funcionan bien; las primarias tienen efectividad limitada."
+      ],
+      "seo_description": "Parche 12.2 añade búsqueda por stats en la Casa de Subastas: encuentra gemas y consumibles por estadísticas como Maestría o Crítico."
+    },
+    "en": {
+      "tldr": [
+        "Patch 12.2 adds stat-based search to the Auction House (e.g., \"Mastery\").",
+        "Supports partial names and multiple stats in one query (e.g., \"crit mastery\").",
+        "Secondary and tertiary stats work well; primary stats are less effective."
+      ],
+      "seo_description": "Patch 12.2 adds stat-based Auction House search: find gems and consumables by stats like Mastery or Crit."
+    }
+  },
+  "wh-384158": {
+    "es": {
+      "tldr": [
+        "Las barajas de la Feria de la Luna Negra estarán activas unas 2 horas antes de la apertura de bandas.",
+        "La feria está en Mulgore (cerca de Cima del Trueno); los jugadores de la Alianza tienen un viaje más largo.",
+        "Cuatro accesorios disponibles: Dragón Azul, Maelstrom, Tormenta Abisal y Heroísmo."
+      ],
+      "seo_description": "Las barajas de la Feria de la Luna Negra estarán disponibles 2 horas antes de las bandas; incluye accesorios como Dragón Azul y Heroísmo."
+    },
+    "en": {
+      "tldr": [
+        "Darkmoon Decks become available about 2 hours before raids open.",
+        "The Faire is located in Mulgore near Thunder Bluff; Alliance players face a longer trip.",
+        "Four trinkets available: Blue Dragon, Maelstrom, Twisting Nether, and Heroism."
+      ],
+      "seo_description": "Darkmoon Decks become available 2 hours before raids open; includes trinkets like Blue Dragon and Heroism."
+    }
+  },
+  "wh-383183": {
+    "es": {
+      "tldr": [
+        "La historia de WoW: Forever se separa de la versión retail, abriendo una nueva línea temporal.",
+        "Blizzard ha insinuado zonas futuras como Gilneas, Quel'Thalas, Tierras Crepusculares, Uldum y más.",
+        "El mapa de la BlizzCon y paneles recientes anticipan contenido como Molten Core renovado y nuevas ideas (ej. Skyborne)."
+      ],
+      "seo_description": "WoW: Forever diverge de la historia retail; Blizzard anticipa zonas como Gilneas, Quel'Thalas y Tierras Crepusculares en futuras actualizaciones."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever's story diverges from retail, offering a new timeline.",
+        "Blizzard has teased future zones like Gilneas, Quel'Thalas, Twilight Highlands, Uldum, and more.",
+        "BlizzCon map and recent panels hint at revamped Molten Core and brand-new concepts like Skyborne."
+      ],
+      "seo_description": "WoW: Forever diverges from retail story; Blizzard teases zones like Gilneas, Quel'Thalas, and Twilight Highlands for future updates."
+    }
+  },
+  "wh-384155": {
+    "es": {
+      "tldr": [
+        "El patrón de Pantalones de Manto de Tormenta ha aparecido en los vendedores clásicos tras estar ausente desde el lanzamiento.",
+        "Son los mejores pantalones pre-banda para pícaros y druidas feroces, con bono de conjunto potente para clases de energía.",
+        "Los otros tres patrones del conjunto se obtienen de rare drops; este era el único que faltaba."
+      ],
+      "seo_description": "El patrón de Pantalones de Manto de Tormenta aparece en vendedores clásicos; son los mejores pantalones pre-banda para pícaros y druidas feroces."
+    },
+    "en": {
+      "tldr": [
+        "Stormshroud Pants pattern now appears on Classic vendors after missing since launch.",
+        "Best pre-raid pants for Rogues and Feral Druids with powerful 4-set bonus for energy classes.",
+        "Other three set patterns drop from rares; this was the only missing piece."
+      ],
+      "seo_description": "Stormshroud Pants pattern now on Classic vendors; best pre-raid pants for Rogues and Feral Druids with powerful set bonus."
+    }
+  },
+  "wh-384156": {
+    "es": {
+      "tldr": [
+        "Más de 150 recetas de profesiones han reducido sus costes de materiales en el último parche rápido.",
+        "Herrería: 32 recetas ajustadas (ej. Placas de torio enriquecido requieren menos barras de torio pesado).",
+        "También afecta a otras profesiones; los cambios buscan aliviar la economía de fabricación."
+      ],
+      "seo_description": "Más de 150 recetas de fabricación reducen costes de materiales en el último parche; ejemplo: placas de torio enriquecido requieren menos barras."
+    },
+    "en": {
+      "tldr": [
+        "Over 150 crafting recipes have reduced material costs in the latest hotfix.",
+        "Blacksmithing: 32 recipes adjusted (e.g., Enriched Thorium pieces need fewer Heavy Thorium Bars).",
+        "Changes span multiple professions aiming to ease crafting economy."
+      ],
+      "seo_description": "Over 150 crafting recipes have reduced material costs in latest hotfix; e.g., Enriched Thorium pieces need fewer bars."
+    }
+  },
+  "blizz-6578437": {
+    "es": {
+      "tldr": [
+        "Golpe de lanza (Spearing Strike) ahora genera 15 de ira y hace daño extra contra escudos físicos.",
+        "Golpe mortal (Mortal Strike) aumenta su daño al 150% del arma.",
+        "Enfurecer (Enrage) se rediseña: probabilidad de bonus de daño físico al recibir golpes, garantizado en críticos."
+      ],
+      "seo_description": "Cambios de balance para Guerrero en WoW Forever: Spearing Strike genera ira, Mortal Strike 150% daño y Enrage rediseñado."
+    },
+    "en": {
+      "tldr": [
+        "Spearing Strike now generates 15 Rage (was a cost) and deals increased damage vs physical absorbs.",
+        "Mortal Strike damage increased to 150% weapon damage.",
+        "Enrage reworked: chance to gain physical damage bonus when hit, guaranteed on critical strikes."
+      ],
+      "seo_description": "Warrior class tuning in WoW Forever: Spearing Strike generates Rage, Mortal Strike 150% damage, Enrage redesigned."
+    }
+  },
+  "blizz-6578436": {
+    "es": {
+      "tldr": [
+        "Paladín Sagrado: Shock Sagrado base curación +100%, Oath of Light bonos aumentados y sin coste de maná.",
+        "Sacerdote: Soul Warding descuento a 60%, Penance curación +100%, Power Infusion afecta al sacerdote y objetivo.",
+        "Chamán: Riptide enfriamiento 8s (era 12), coeficiente de poder de hechizo 20% por tic, curación inicial añadida."
+      ],
+      "seo_description": "Ajustes de curación para Paladín, Sacerdote y Chamán en WoW Forever: buffs a hechizos clave y costes reducidos."
+    },
+    "en": {
+      "tldr": [
+        "Holy Paladin: Holy Shock base healing +100%, Oath of Light bonuses increased, no mana cost.",
+        "Priest: Soul Warding discount to 60%, Penance healing +100%, Power Infusion now applies to priest and target.",
+        "Shaman: Riptide cooldown 8s (was 12), spell power coefficient 20% per tick, initial heal added."
+      ],
+      "seo_description": "Healer tuning for Paladin, Priest, Shaman in WoW Forever: major buffs to core spells and mana costs reduced."
+    }
+  },
+  "blizz-6578229": {
+    "es": {
+      "tldr": [
+        "Poder Vinculante Cañón de Cristal reduce barrera máxima al 50% (era 30 plano).",
+        "Correcciones en Darkhaven: Coven de Brujas ya no reinicia encuentro, interacciones de Guardia ajustadas.",
+        "Dificultad Normal: varios CC de enemigos eliminados, límites de daño y reducción de apariciones."
+      ],
+      "seo_description": "Hotfixes 11 dic: Cañón de Cristal al 50% barrera, fixes en Darkhaven y ajustes de dificultad Normal en WoW Midnight."
+    },
+    "en": {
+      "tldr": [
+        "Talebound Glass Cannon now reduces max Barrier by 50% (was flat 30).",
+        "Darkhaven fixes: Witch's Coven no longer resets encounter, Guard interactions corrected.",
+        "Normal difficulty: several enemy CC removed, damage caps and spawn reductions applied."
+      ],
+      "seo_description": "Dec 11 hotfixes: Glass Cannon 50% Barrier reduction, Darkhaven encounter fixes, Normal difficulty tweaks in WoW Midnight."
+    }
+  },
+  "blizz-6578196": {
+    "es": {
+      "tldr": [
+        "Actualización de botín de banda el 14 dic: primera mitad mejora utilidad, segunda mitad sube nivel de objeto moderadamente.",
+        "Ejemplos de cambios en jefes de Hyjal Summit (Ancient of Decay, Vaelorian, Sylvestris Dusksong).",
+        "Compromiso de minimizar aumento de poder de jugador en WoW: Forever."
+      ],
+      "seo_description": "Próxima actualización de botín de banda en WoW Forever: mejoras de utilidad y leve subida de ilvl, con ejemplos de Hyjal."
+    },
+    "en": {
+      "tldr": [
+        "Raid loot update Dec 14: first half encounters get utility improvements, latter half get modest ilvl increases.",
+        "Examples shown from Hyjal Summit bosses (Ancient of Decay, Vaelorian, Sylvestris Dusksong).",
+        "Commitment to minimizing player power growth in WoW: Forever."
+      ],
+      "seo_description": "Upcoming raid loot update in WoW Forever: utility improvements and slight ilvl bumps, with Hyjal examples."
+    }
+  },
+  "blizz-6578165": {
+    "es": {
+      "tldr": [
+        "Hechizos de absorción de rango bajo (Barrera de Hielo, Escudo de Maná, Guardas, Palabra de Poder: Escudo, Drenar Vida) aumentan efectividad para nivelar.",
+        "Hyjal Summit: Anara Viento Gélido - Singularidad y Lluvia de Estrellas -35% daño, ahora resistibles; enfriamientos aumentados.",
+        "Marca Lunar: enfriamiento +7s, objetivos 5 (era 6), daño -4%."
+      ],
+      "seo_description": "Hotfixes 11 dic: buffs a absorciones de bajo rango para nivelar y nerfs a jefes de Hyjal Summit (Anara, Marca Lunar)."
+    },
+    "en": {
+      "tldr": [
+        "Low-rank absorb spells (Ice Barrier, Mana Shield, Wards, PW:S, Drain Life) increased effectiveness for leveling.",
+        "Hyjal Summit: Anara Chillwind - Singularity and Starfall -35% damage, now resistible; cooldowns increased.",
+        "Lunar Mark: cooldown +7s, targets 5 (was 6), damage -4%."
+      ],
+      "seo_description": "Dec 11 hotfixes: low-rank absorb buffs for leveling and Hyjal Summit boss nerfs (Anara, Lunar Mark)."
+    }
+  },
+  "blizz-6577927": {
+    "es": {
+      "tldr": [
+        "Elixires de estadísticas de 30 min ahora duran 1 hora; frascos reducen costes de materiales (ej. Frasco de Titanes 20 Gromsangre).",
+        "Agua de Fuego de Invernalia y Agua de Fuego Destilada duran 30 min (eran 20).",
+        "Aumento del flujo de materiales de banda desde mazmorras de fin de juego."
+      ],
+      "seo_description": "Ajustes de consumibles en vivo: elixires a 1 hora, frascos más baratos, agua de fuego 30 min y más materiales de mazmorras."
+    },
+    "en": {
+      "tldr": [
+        "Stat-increase Elixirs duration increased from 30 min to 1 hour; Flask material costs reduced (e.g., Flask of Titans 20 Gromsblood).",
+        "Winterfall Firewater and Distilled Firewater now last 30 min (was 20).",
+        "Increased flow of raid materials from endgame dungeons."
+      ],
+      "seo_description": "Consumables adjustments live: Elixirs to 1 hour, cheaper Flasks, Firewater 30 min, more dungeon raid materials."
+    }
   }
 };
