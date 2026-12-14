@@ -12335,5 +12335,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "New Talebound Normal nerfs: Glass Cannon 50% barrier, encounter fixes, CC and spawn tweaks."
     }
+  },
+  "wh-384172": {
+    "es": {
+      "tldr": [
+        "Los jugadores pueden farmear reputación con Los Vigilantes en la banda Barrow Deeps hasta Amistoso.",
+        "Al alcanzar Amistoso, se obtiene una misión de Nelanna Keeneye para intercambiar 8 Lingotes de Torio Encantado por un anillo.",
+        "Dos anillos disponibles: Signo de Iniciado de Ferocidad (golpe, poder de ataque) y Signo de Iniciado de Brillantez (estamina)."
+      ],
+      "seo_description": "Consigue anillos de reputación de Los Vigilantes farmeando basura en Barrow Deeps. Intercambia lingotes de torio encantado por anillos únicos."
+    },
+    "en": {
+      "tldr": [
+        "Players can farm Watchers reputation in Barrow Deeps raid up to Friendly.",
+        "At Friendly, Nelanna Keeneye offers a quest trading 8 Enchanted Thorium Bars for a ring.",
+        "Two rings available: Initiate's Signet of Ferocity (hit, attack power) and Initiate's Signet of Brilliance (stamina)."
+      ],
+      "seo_description": "Earn Watchers reputation rings farming Barrow Deeps trash. Trade Enchanted Thorium Bars for unique rings with hit, attack power, or stamina."
+    }
   }
 };
