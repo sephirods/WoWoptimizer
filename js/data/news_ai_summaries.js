@@ -12461,5 +12461,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Vexillum claims World First Hyjal Summit in WoW: Forever; tight race, logs shared."
     }
+  },
+  "blizz-31293899": {
+    "es": {
+      "tldr": [
+        "Glass Cannon ahora reduce la Barrera máxima al 50% (antes 30 fijo).",
+        "Se corrige el reinicio del encuentro con Alexandre Dozsenc en Darkhaven al usar Coven de Brujas.",
+        "Múltiples ajustes en dificultad Normal: eliminación de CC, reducción de daño, menos adds y límites de spawn."
+      ],
+      "seo_description": "Hotfixes de Midnight: Glass Cannon reduce barrera al 50%, arreglo en Darkhaven y ajustes de dificultad Normal."
+    },
+    "en": {
+      "tldr": [
+        "Glass Cannon now reduces max Barrier by 50% (was flat 30).",
+        "Fixed Darkhaven encounter reset when Witch's Coven used during phase transition.",
+        "Normal difficulty tweaks: CC removed from several enemies, damage fixes, fewer adds, and spawn caps added."
+      ],
+      "seo_description": "Midnight hotfixes: Glass Cannon barrier reduced to 50%, Darkhaven encounter fix, Normal difficulty tweaks."
+    }
   }
 };
