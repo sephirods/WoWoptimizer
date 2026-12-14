@@ -12353,5 +12353,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Earn Watchers reputation rings farming Barrow Deeps trash. Trade Enchanted Thorium Bars for unique rings with hit, attack power, or stamina."
     }
+  },
+  "blizz-31293503": {
+    "es": {
+      "tldr": [
+        "Hotfixes el 14 de diciembre mejorarán la utilidad y deseabilidad del botín de banda.",
+        "Primeras mitades: mejoras de utilidad; segundas mitades: subidas modestas de nivel de objeto.",
+        "Compromiso de limitar el aumento de poder de jugador en WoW: Forever."
+      ],
+      "seo_description": "WoW Forever: hotfixes del 14/12 mejoran botín de banda, utilidad y nivel de objeto, sin inflar poder."
+    },
+    "en": {
+      "tldr": [
+        "Dec 14 hotfixes will improve raid loot desirability and usefulness.",
+        "First half encounters: utility improvements; latter half: modest item-level increases.",
+        "Commitment to minimizing player power growth in WoW: Forever."
+      ],
+      "seo_description": "WoW Forever: Dec 14 hotfixes boost raid loot utility and item levels, keeping power growth minimal."
+    }
+  },
+  "blizz-31293259": {
+    "es": {
+      "tldr": [
+        "Buffs a rangos bajos de escudos de daño y Drenar Vida para mejorar el nivelado sin afectar nivel 60.",
+        "Ajustes específicos para Mago, Sacerdote y Brujo en varias rangos de hechizos.",
+        "Nerfs a Anara Viento Gélido y Estrellas Caídas en Hyjal Summit: menos daño, más enfriamiento."
+      ],
+      "seo_description": "Hotfixes 11/12: buffs a hechizos de bajo rango para nivelado, nerfs a jefes de Hyjal Summit."
+    },
+    "en": {
+      "tldr": [
+        "Lower-rank absorb spells and Drain Life buffed for leveling, no max-level power increase.",
+        "Specific adjustments for Mage, Priest, Warlock spell ranks.",
+        "Hyjal Summit bosses Anara Chillwind and Starfall nerfed: damage reduced, cooldowns increased."
+      ],
+      "seo_description": "Dec 11 hotfixes: low-rank spell buffs for leveling, Hyjal Summit boss nerfs, no max-level power gain."
+    }
+  },
+  "blizz-31290968": {
+    "es": {
+      "tldr": [
+        "Duración de elixires de 30 min aumentada a 1 hora; costos de frascos reducidos.",
+        "Agua de Fuego Invernal y Destilada ahora duran 30 min (antes 20).",
+        "Objetivo: reducir coste de consumibles de banda y frecuencia de re-buffeo."
+      ],
+      "seo_description": "Consumibles de banda ajustados: elixires duran 1h, frascos más baratos, menos re-buffeo en banda."
+    },
+    "en": {
+      "tldr": [
+        "30-min stat elixirs duration increased to 1 hour; Flask material costs reduced.",
+        "Winterfall Firewater and Distilled Firewater now last 30 minutes (was 20).",
+        "Goal: lower raid consumable costs and reduce mid-raid re-buffing."
+      ],
+      "seo_description": "Raid consumables updated: elixirs last 1 hour, flasks cheaper, less mid-raid re-buffing needed."
+    }
+  },
+  "blizz-31290801": {
+    "es": {
+      "tldr": [
+        "Blizzard solicita feedback sobre El Núcleo del Mundo (Normal) en el PTR.",
+        "Pide detalles de composición de banda, tamaño y clase/especialización.",
+        "Referencia a diseño de encuentros de banda de la Temporada 3."
+      ],
+      "seo_description": "Se busca feedback de El Núcleo del Mundo (Normal) en PTR: composición, tamaño, clase y mecánicas."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard requests feedback on The Worldcore (Normal) PTR encounter.",
+        "Asks for raid composition, size, class/spec details.",
+        "References Season 3 raid encounter design philosophy."
+      ],
+      "seo_description": "Feedback wanted for The Worldcore (Normal) PTR: group composition, size, class, and mechanics."
+    }
+  },
+  "wh-384173": {
+    "es": {
+      "tldr": [
+        "Talebound: salud y daño de enemigos reducidos 20-33% en Normal y tutorial.",
+        "Todas las habilidades de clase mejoradas; duración de tambaleo aumentada a 1s.",
+        "Tasa de Relatos de Valor aumentada; misión Omnium Folio corregida."
+      ],
+      "seo_description": "Talebound ajustado: enemigos más débiles, clases buffeadas, más Relatos de Valor, misión arreglada."
+    },
+    "en": {
+      "tldr": [
+        "Talebound: enemy health and damage reduced 20-33% on Normal and tutorial.",
+        "All class skills buffed; stagger duration increased to 1 second.",
+        "Tales of Valor acquisition rate increased; Omnium Folio quest fixed."
+      ],
+      "seo_description": "Talebound tuning: enemies weaker, classes buffed, more Tales of Valor, quest fixed."
+    }
+  },
+  "wh-384174": {
+    "es": {
+      "tldr": [
+        "Vexillum logra World First de Hyjal Summit en WoW: Forever.",
+        "Carrera muy reñida con Numen y otras hermandades; matan al Rey Salvaje.",
+        "Barrow Deeps aún no completado; logs y VOD disponibles."
+      ],
+      "seo_description": "Vexillum consigue World First de Hyjal Summit en WoW: Forever; carrera cerrada, logs publicados."
+    },
+    "en": {
+      "tldr": [
+        "Vexillum achieves World First clear of Hyjal Summit in WoW: Forever.",
+        "Close race with Numen and others; killed The Wild King.",
+        "Barrow Deeps not yet cleared; kill logs and VOD provided."
+      ],
+      "seo_description": "Vexillum claims World First Hyjal Summit in WoW: Forever; tight race, logs shared."
+    }
   }
 };
