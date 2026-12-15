@@ -12677,5 +12677,95 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever raid item updates now live; all planned raid drops improved."
     }
+  },
+  "blizz-6586412": {
+    "es": {
+      "tldr": [
+        "La probabilidad de Invierno Gélido con Descarga de Escarcha ahora escala según el tiempo de lanzamiento.",
+        "Se corrigió el error que impedía lanzar hechizos en Barrow Deeps con Poder Abrumador y Claridad Mental activos.",
+        "Se redujo el poder de melee de los Frenéticos de Subcrepúsculo en Hyjal Summit; mejoras modestas a botín de banda."
+      ],
+      "seo_description": "Hotfixes WoW Forever: cambios a Invierno Gélido, corrección en Barrow Deeps, nerf a Hyjal Summit y mejoras a botín de banda."
+    },
+    "en": {
+      "tldr": [
+        "Winter's Chill chance from Frostbolt now scales with cast time.",
+        "Fixed spell casting issue in Barrow Deeps when Power Overwhelming and Clearcasting are active.",
+        "Reduced Underdusk Frenzies melee power in Hyjal Summit; modest raid gear improvements."
+      ],
+      "seo_description": "WoW Forever hotfixes: Winter's Chill changes, Barrow Deeps fix, Hyjal Summit nerf, raid gear improvements."
+    }
+  },
+  "blizz-6586352": {
+    "es": {
+      "tldr": [
+        "Las pruebas del PTR de Furia of the Sunwell han comenzado.",
+        "Disponible para Burning Crusade Classic.",
+        "Los jugadores pueden probar el contenido de Sunwell Plateau."
+      ],
+      "seo_description": "Pruebas PTR de Furia of the Sunwell ya disponibles para Burning Crusade Classic."
+    },
+    "en": {
+      "tldr": [
+        "Fury of the Sunwell PTR testing has begun.",
+        "Available for Burning Crusade Classic.",
+        "Players can test Sunwell Plateau content."
+      ],
+      "seo_description": "Fury of the Sunwell PTR testing now live for Burning Crusade Classic."
+    }
+  },
+  "blizz-6586350": {
+    "es": {
+      "tldr": [
+        "Sunwell Plateau abre para pruebas PTR el 18 dic a las 21:00 CET.",
+        "Las pruebas finalizan el 21 dic a las 21:00 CET.",
+        "Se invita a los jugadores a participar."
+      ],
+      "seo_description": "Sunwell Plateau PTR del 18 al 21 dic, 21:00 CET. Únete a las pruebas."
+    },
+    "en": {
+      "tldr": [
+        "Sunwell Plateau opens for PTR testing Dec 18 at 21:00 CET.",
+        "Testing ends Dec 21 at 21:00 CET.",
+        "Players invited to participate."
+      ],
+      "seo_description": "Sunwell Plateau PTR testing Dec 18-21, 21:00 CET. Join the test."
+    }
+  },
+  "blizz-6586344": {
+    "es": {
+      "tldr": [
+        "Se abrió el PTR 2.5.6 para Furia of the Sunwell.",
+        "Instala el cliente PTR desde Battle.net Launcher (Classic Era).",
+        "Kael'thas invoca a Kil'jaeden; únete a la Ofensiva del Sol Partido."
+      ],
+      "seo_description": "Aniversario BCC: PTR de Furia of the Sunwell disponible. Prueba Sunwell Plateau."
+    },
+    "en": {
+      "tldr": [
+        "2.5.6 PTR opened for Fury of the Sunwell.",
+        "Install PTR client via Battle.net Launcher (Classic Era).",
+        "Kael'thas summons Kil'jaeden; join the Shattered Sun Offensive."
+      ],
+      "seo_description": "Burning Crusade Classic Anniversary: Fury of the Sunwell PTR live. Test Sunwell Plateau."
+    }
+  },
+  "blizz-6586011": {
+    "es": {
+      "tldr": [
+        "Las actualizaciones de objetos de banda ya están en vivo.",
+        "Todos los botines de banda planeados han sido actualizados.",
+        "Parte del compromiso de WoW Forever de limitar el aumento de poder."
+      ],
+      "seo_description": "Actualización de objetos de banda WoW Forever ya en vivo. Todos los botines mejorados."
+    },
+    "en": {
+      "tldr": [
+        "Raid item updates are now live.",
+        "All planned raid drops have been updated.",
+        "Part of WoW Forever's commitment to minimal power increase."
+      ],
+      "seo_description": "WoW Forever raid item updates now live. All planned raid drops improved."
+    }
   }
 };
