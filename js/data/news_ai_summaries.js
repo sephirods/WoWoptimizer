@@ -12569,5 +12569,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Patch 12.2 adds Radiant Augment Rune (100k gold, +25 primary stat 1hr) at Renown 15; per-character purchase required despite warband reputation."
     }
+  },
+  "blizz-31332354": {
+    "es": {
+      "tldr": [
+        "Armadura épica JcJ ajustada a nivel de objeto 68",
+        "Pechos y piernas épicos JcJ ajustados a nivel de objeto 70",
+        "Armas de Rango 14 establecidas en nivel de objeto 68 con estadísticas redistribuidas a Aguante"
+      ],
+      "seo_description": "Actualización de equipo JcJ: armadura épica iLvl 68, pechos/piernas iLvl 70, armas Rango 14 iLvl 68 con enfoque en Aguante. Hotfix pronto."
+    },
+    "en": {
+      "tldr": [
+        "Epic PvP armor adjusted to item level 68",
+        "Epic PvP chests and legs adjusted to item level 70",
+        "Rank 14 weapons set to item level 68 with stats redistributed toward Stamina"
+      ],
+      "seo_description": "PvP gear updates: epic armor iLvl 68, chests/legs iLvl 70, Rank 14 weapons iLvl 68 with Stamina focus. Hotfix soon."
+    }
+  },
+  "blizz-31331033": {
+    "es": {
+      "tldr": [
+        "La probabilidad de Invierno Gélido ahora escala con el tiempo de lanzamiento de Descarga de Escarcha",
+        "Corregido error que impedía lanzar hechizos con Poder Abrumador y Claridad Mental en Pozo de Pena",
+        "Recompensas de banda de Barrow Deeps, Cima Hyjal y Guarida de Onyxia mejoradas modestamente"
+      ],
+      "seo_description": "Hotfixes WoW Forever: escalado de Invierno Gélido, corrección en Pozo de Pena, nerf a Frenéticos Infrasol, mejoras de botín de banda."
+    },
+    "en": {
+      "tldr": [
+        "Winter's Chill application chance now scales with Frostbolt cast time",
+        "Fixed spell casting issue with Power Overwhelming and Clearcasting in Well of Sorrow",
+        "Raid gear rewards modestly improved in Barrow Deeps, Hyjal Summit, and Onyxia's Lair"
+      ],
+      "seo_description": "WoW Forever hotfixes: Winter's Chill scaling, Well of Sorrow fix, Underdusk Frenzies nerf, raid gear improvements."
+    }
+  },
+  "blizz-31330359": {
+    "es": {
+      "tldr": [
+        "Pruebas del RPP de Furia de Sunwell iniciadas para Burning Crusade Classic",
+        "Incluye contenido de la Meseta de Sunwell",
+        "Disponible mediante cliente RPP (Classic Era) en Battle.net"
+      ],
+      "seo_description": "Pruebas de Furia de Sunwell en RPP para Burning Crusade Classic; incluye banda Meseta de Sunwell."
+    },
+    "en": {
+      "tldr": [
+        "Fury of the Sunwell PTR testing underway for Burning Crusade Classic",
+        "Includes Sunwell Plateau raid content",
+        "Accessible via PTR (Classic Era) client on Battle.net"
+      ],
+      "seo_description": "Fury of the Sunwell PTR testing begins for Burning Crusade Classic, featuring Sunwell Plateau raid."
+    }
+  },
+  "blizz-31330343": {
+    "es": {
+      "tldr": [
+        "Pruebas de banda Meseta de Sunwell en RPP abren 18 dic a las 12:00 PST",
+        "Cierran 21 dic a las 12:00 PST",
+        "Ventana de prueba de 72 horas para la banda"
+      ],
+      "seo_description": "Pruebas de Meseta de Sunwell en RPP del 18 al 21 dic, 12:00 PST. Únete a la Ofensiva del Sol Partido."
+    },
+    "en": {
+      "tldr": [
+        "Sunwell Plateau PTR testing opens Dec 18 at 12:00 PM PST",
+        "Testing closes Dec 21 at 12:00 PM PST",
+        "72-hour window to test the raid"
+      ],
+      "seo_description": "Sunwell Plateau PTR testing Dec 18-21, 12 PM PST. Join the Shattered Sun Offensive."
+    }
+  },
+  "blizz-31330313": {
+    "es": {
+      "tldr": [
+        "RPP 2.5.6 abierto para probar contenido Furia de Sunwell",
+        "Instalar cliente RPP (Classic Era) desde Battle.net Launcher",
+        "Enfrenta a Kael'thas y Kil'jaeden en Meseta de Sunwell"
+      ],
+      "seo_description": "Burning Crusade Classic 2.5.6 RPP activo para Furia de Sunwell; prueba la banda Meseta de Sunwell contra Kil'jaeden."
+    },
+    "en": {
+      "tldr": [
+        "2.5.6 PTR opened for Fury of the Sunwell content testing",
+        "Install PTR (Classic Era) client via Battle.net Launcher",
+        "Face Kael'thas and Kil'jaeden in Sunwell Plateau"
+      ],
+      "seo_description": "Burning Crusade Classic 2.5.6 PTR live for Fury of the Sunwell; test Sunwell Plateau raid vs Kil'jaeden."
+    }
+  },
+  "blizz-31328042": {
+    "es": {
+      "tldr": [
+        "Actualización de objetos de banda ya está en vivo",
+        "Todas las recompensas de banda planeadas han sido actualizadas",
+        "Mejoras modestas en el botín de encuentros de banda"
+      ],
+      "seo_description": "Actualización de objetos de banda WoW Forever ya en vivo; todas las recompensas planeadas mejoradas."
+    },
+    "en": {
+      "tldr": [
+        "Raid item updates are now live",
+        "All intended raid drops have been updated",
+        "Modest improvements to raid encounter rewards"
+      ],
+      "seo_description": "WoW Forever raid item updates now live; all planned raid drops improved."
+    }
   }
 };
