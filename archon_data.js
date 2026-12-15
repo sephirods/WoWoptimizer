@@ -1,5 +1,5 @@
 // Archon.gg Datos Oficiales Unificados (Stats + Árboles Talentos 1:1 + BiS Gear + Abalorios Healers)
-window.ARCHON_LAST_UPDATED = "2026-12-14T18:29:49.814Z";
+window.ARCHON_LAST_UPDATED = "2026-12-15T06:33:34.405Z";
 window.ARCHON_PRESETS = {
   "deathknight": {
     "blood": {
@@ -8599,112 +8599,112 @@ window.ARCHON_PRESETS = {
             "id": 271546,
             "name": "",
             "params": "pcs=271549:271545:271544:271547:271546&gems=240906&ench=8017&spec=265",
-            "popularity": 79.4,
+            "popularity": 80.4,
             "parses": 4
           },
           {
             "id": 268265,
             "name": "",
             "params": "bonus=13534&pcs=271549:271545:271544:271547:268265&gems=240983&spec=265",
-            "popularity": 96.1,
+            "popularity": 97.3,
             "parses": 5
           },
           {
             "id": 271544,
             "name": "",
             "params": "pcs=271549:271545:271544:271547&ench=8001&spec=265",
-            "popularity": 85.3,
+            "popularity": 86.3,
             "parses": 4
           },
           {
             "id": 268253,
             "name": "",
             "params": "pcs=271549:271545:271544:271547:268253&spec=265",
-            "popularity": 51.8,
+            "popularity": 52.4,
             "parses": 2
           },
           {
             "id": 271549,
             "name": "",
             "params": "pcs=271549:271545:271544:271547&ench=7987&spec=265",
-            "popularity": 92.8,
+            "popularity": 93.9,
             "parses": 5
           },
           {
             "id": 239648,
             "name": "",
             "params": "bonus=8790&pcs=271549:271545:271544:271547:239648&gems=240906&spec=265",
-            "popularity": 80.2,
+            "popularity": 81.1,
             "parses": 4
           },
           {
             "id": 271547,
             "name": "",
             "params": "pcs=271549:271545:271544:271547&spec=265",
-            "popularity": 82.9,
+            "popularity": 83.8,
             "parses": 4
           },
           {
             "id": 239649,
             "name": "",
             "params": "bonus=8790&pcs=271549:271545:271544:271547:239649&gems=240906&spec=265",
-            "popularity": 42.2,
+            "popularity": 42.7,
             "parses": 2
           },
           {
             "id": 271545,
             "name": "",
             "params": "pcs=271549:271545:271544:271547&ench=7935&spec=265",
-            "popularity": 90.9,
+            "popularity": 91.9,
             "parses": 5
           },
           {
             "id": 268255,
             "name": "",
             "params": "pcs=271549:271545:271544:271547:268255&ench=7963&spec=265",
-            "popularity": 57.8,
+            "popularity": 58.5,
             "parses": 3
           },
           {
             "id": 268252,
             "name": "",
             "params": "bonus=13534&pcs=271549:271545:271544:271547:268252&gems=240906&ench=7967&spec=265",
-            "popularity": 75.2,
+            "popularity": 76.1,
             "parses": 4
           },
           {
             "id": 281029,
             "name": "",
             "params": "bonus=13534&pcs=271549:271545:271544:271547:281029&gems=240906&ench=7967&spec=265",
-            "popularity": 49.6,
+            "popularity": 50.2,
             "parses": 2
           },
           {
             "id": 271092,
             "name": "",
             "params": "pcs=271549:271545:271544:271547:271092&ench=8689&spec=265",
-            "popularity": 82.9,
+            "popularity": 83.9,
             "parses": 4
           },
           {
             "id": 245769,
             "name": "",
             "params": "bonus=8790&pcs=271549:271545:271544:271547:245769&spec=265",
-            "popularity": 57.2,
+            "popularity": 57.9,
             "parses": 3
           },
           {
             "id": 270169,
             "name": "",
             "params": "nofollow",
-            "popularity": 43,
+            "popularity": 43.5,
             "parses": 2
           },
           {
             "id": 281215,
             "name": "",
             "params": "nofollow",
-            "popularity": 43,
+            "popularity": 43.5,
             "parses": 2
           }
         ]
@@ -9867,112 +9867,112 @@ window.ARCHON_PRESETS = {
             "id": 271456,
             "name": "",
             "params": "pcs=271459:271456:271454:271457&gems=240890&ench=7961&spec=73",
-            "popularity": 85.5,
+            "popularity": 87.7,
             "parses": 2
           },
           {
             "id": 268265,
             "name": "",
             "params": "bonus=13534&pcs=271459:271456:271454:271457:268265&gems=240983&spec=73",
-            "popularity": 80.3,
+            "popularity": 82.3,
             "parses": 2
           },
           {
             "id": 271454,
             "name": "",
             "params": "pcs=271459:271456:271454:271457&ench=8031&spec=73",
-            "popularity": 83.5,
+            "popularity": 85.6,
             "parses": 2
           },
           {
             "id": 268253,
             "name": "",
             "params": "pcs=271459:271456:271454:271457:268253&spec=73",
-            "popularity": 47.5,
+            "popularity": 48.7,
             "parses": 1
           },
           {
             "id": 271459,
             "name": "",
             "params": "pcs=271459:271456:271454:271457&ench=7987&spec=73",
-            "popularity": 85.8,
+            "popularity": 88,
             "parses": 2
           },
           {
             "id": 237834,
             "name": "",
             "params": "bonus=8790&pcs=271459:271456:271454:271457:237834&gems=240890&spec=73",
-            "popularity": 70.8,
+            "popularity": 72.6,
             "parses": 2
           },
           {
             "id": 271457,
             "name": "",
             "params": "pcs=271459:271456:271454:271457&spec=73",
-            "popularity": 83.5,
+            "popularity": 85.5,
             "parses": 2
           },
           {
             "id": 268259,
             "name": "",
             "params": "pcs=271459:271456:271454:271457:268259&gems=240890&spec=73",
-            "popularity": 46.8,
+            "popularity": 48,
             "parses": 1
           },
           {
             "id": 271455,
             "name": "",
             "params": "pcs=271459:271456:271454:271457:271455&ench=8159&spec=73",
-            "popularity": 80.8,
+            "popularity": 82.8,
             "parses": 2
           },
           {
             "id": 237828,
             "name": "",
             "params": "bonus=8790&pcs=271459:271456:271454:271457:237828&ench=7993&spec=73",
-            "popularity": 46.6,
+            "popularity": 47.7,
             "parses": 1
           },
           {
             "id": 281029,
             "name": "",
             "params": "bonus=13534&pcs=271459:271456:271454:271457:281029&gems=240890&ench=7967&spec=73",
-            "popularity": 59.7,
+            "popularity": 61.2,
             "parses": 2
           },
           {
             "id": 268266,
             "name": "",
             "params": "bonus=13534&pcs=271459:271456:271454:271457:268266&gems=240890&ench=7967&spec=73",
-            "popularity": 31.7,
+            "popularity": 32.5,
             "parses": 1
           },
           {
             "id": 268209,
             "name": "",
             "params": "pcs=271459:271456:271454:271457:268209&ench=8689&spec=73",
-            "popularity": 59.9,
+            "popularity": 61.4,
             "parses": 2
           },
           {
             "id": 268196,
             "name": "",
             "params": "pcs=271459:271456:271454:271457:268196&ench=4216&spec=73",
-            "popularity": 51.2,
+            "popularity": 52.5,
             "parses": 1
           },
           {
             "id": 270173,
             "name": "",
             "params": "nofollow",
-            "popularity": 55.3,
+            "popularity": 56.7,
             "parses": 1
           },
           {
             "id": 270175,
             "name": "",
             "params": "nofollow",
-            "popularity": 55.3,
+            "popularity": 56.7,
             "parses": 1
           }
         ]
@@ -10720,28 +10720,28 @@ window.ARCHON_HEALER_TRINKETS = {
         {
           "itemId": 270162,
           "name": "",
-          "popularity": 36.3,
+          "popularity": 37.1,
           "maxKey": "",
           "icon": "inv_121_trinket_raid_ulatek_ritualvessel"
         },
         {
           "itemId": 270162,
           "name": "",
-          "popularity": 30.9,
+          "popularity": 31.6,
           "maxKey": "",
           "icon": "inv_121_trinket_raid_ulatek_ritualvessel"
         },
         {
           "itemId": 270162,
           "name": "",
-          "popularity": 11.2,
+          "popularity": 11.4,
           "maxKey": "",
           "icon": "inv_121_trinket_raid_ulatek_ritualvessel"
         },
         {
           "itemId": 270164,
           "name": "",
-          "popularity": 4.2,
+          "popularity": 4.3,
           "maxKey": "",
           "icon": "inv_10_tailoring_bag1_color2"
         },
@@ -10755,49 +10755,49 @@ window.ARCHON_HEALER_TRINKETS = {
         {
           "itemId": 270164,
           "name": "",
-          "popularity": 1.9,
+          "popularity": 2,
           "maxKey": "",
           "icon": "inv_10_tailoring_bag1_color2"
         },
         {
           "itemId": 270162,
           "name": "Soulcoiler Ritual Vessel",
-          "popularity": 84.3,
+          "popularity": 86.3,
           "maxKey": "",
           "icon": "inv_121_trinket_raid_ulatek_ritualvessel"
         },
         {
           "itemId": 270164,
           "name": "Gebbo's Bottomless Bag",
-          "popularity": 44.4,
+          "popularity": 45.4,
           "maxKey": "",
           "icon": "inv_10_tailoring_bag1_color2"
         },
         {
           "itemId": 281215,
           "name": "Twisted Horror's Tendril",
-          "popularity": 37.9,
+          "popularity": 38.8,
           "maxKey": "",
           "icon": "8268563"
         },
         {
           "itemId": 270171,
           "name": "Preternatural Antivenom",
-          "popularity": 16.1,
+          "popularity": 16.5,
           "maxKey": "",
           "icon": "inv_11_0_dungeon_tentaclevial_green"
         },
         {
           "itemId": 270167,
           "name": "Wavecaller's Seastone",
-          "popularity": 5.6,
+          "popularity": 5.7,
           "maxKey": "",
           "icon": "inv_tradeskillitem_sorcererswater"
         },
         {
           "itemId": 280835,
           "name": "Sigil of the Impending Eclipse",
-          "popularity": 1,
+          "popularity": 1.1,
           "maxKey": "",
           "icon": "8268562"
         }
