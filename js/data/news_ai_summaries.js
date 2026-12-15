@@ -12479,5 +12479,95 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Midnight hotfixes: Glass Cannon barrier reduced to 50%, Darkhaven encounter fix, Normal difficulty tweaks."
     }
+  },
+  "wh-384214": {
+    "es": {
+      "tldr": [
+        "El set de nivel 2 reduce el costo de Estrella Colapsante a 25 fragmentos de alma.",
+        "El set de nivel 4 otorga Restos Estelares (máx. 5) que al terminar Metamorfosis del Vacío, Consumir invoca uno infligiendo 50% de daño y generando 1 fragmento.",
+        "El set incentiva lanzar Estrella Colapsante tantas veces como sea posible durante Metamorfosis del Vacío."
+      ],
+      "seo_description": "Análisis del set de nivel de Cazador de Demonios Devorador en parche 12.2: bonificaciones de 2 y 4 piezas, sinergia con Estrella Colapsante y Metamorfosis del Vacío."
+    },
+    "en": {
+      "tldr": [
+        "2-piece bonus reduces Collapsing Star cost to 25 Soul Fragments (from 30).",
+        "4-piece grants Star Remnants (stacks to 5); after Void Metamorphosis ends, Consume calls down a remnant dealing 50% damage and generating 1 Soul Fragment.",
+        "Set encourages frequent Collapsing Star casts during Void Metamorphosis for maximum value."
+      ],
+      "seo_description": "Devourer Demon Hunter tier set review for patch 12.2: 2pc and 4pc details, Collapsing Star synergy, and Void Metamorphosis optimization."
+    }
+  },
+  "blizz-31295663": {
+    "es": {
+      "tldr": [
+        "Guerrero Armas: Golpe de lanza ahora genera 15 de ira y hace daño extra contra absorciones físicas.",
+        "Golpe Mortal aumenta a 150% de daño de arma; Furia: Enfurecer rediseñado con probabilidad por golpe crítico.",
+        "Protección: Voluntad de Hierro se convierte en talento de 3 puntos con reducción de duración."
+      ],
+      "seo_description": "Ajustes de clase Guerrero en WoW Forever (15 dic): mejoras a Armas y Furia, rediseño de Enfurecer y cambios a talento de Protección."
+    },
+    "en": {
+      "tldr": [
+        "Warrior Arms: Spearing Strike now generates 15 Rage and deals bonus damage vs physical absorbs.",
+        "Mortal Strike increased to 150% weapon damage; Fury Enrage reworked with crit-based scaling.",
+        "Protection: Iron Will becomes 3-point talent granting duration reduction."
+      ],
+      "seo_description": "Warrior class tuning in WoW Forever (Dec 15): Arms and Fury buffs, Enrage redesign, and Protection talent changes."
+    }
+  },
+  "blizz-31295661": {
+    "es": {
+      "tldr": [
+        "Paladín Sagrado: Choque Sagrado y Penitencia duplican su curación base; Juramento de Luz sin coste de maná.",
+        "Sacerdote: Protección de Almas al 60% de descuento en maná; Infusión de Poder afecta al sacerdote y su objetivo.",
+        "Chamán: Marea Curativa reduce enfriamiento a 8s y aumenta coeficiente de poder de hechizo al 20%."
+      ],
+      "seo_description": "Grandes mejoras de curación para Paladín, Sacerdote y Chamán en WoW Forever: duplican curaciones clave, reducen costes de maná y mejoran talentos."
+    },
+    "en": {
+      "tldr": [
+        "Holy Paladin: Holy Shock and Penance base healing doubled; Oath of Light mana cost removed.",
+        "Priest: Soul Warding mana discount to 60%; Power Infusion now applies to priest and target, PW:S benefits.",
+        "Shaman: Riptide cooldown reduced to 8s, spell power coefficient increased to 20% per tick."
+      ],
+      "seo_description": "Major healing buffs for Paladin, Priest, Shaman in WoW Forever: doubled key heals, mana cost reductions, and talent improvements."
+    }
+  },
+  "wh-384196": {
+    "es": {
+      "tldr": [
+        "Escudos de Mago y Sacerdote mejorados mediante parches en caliente.",
+        "Barrera de Hielo +10% (rango máximo) / +20% (rangos bajos); Guardas de Fuego/Escarcha +15%/+30%.",
+        "Palabra de Poder: Escudo +6.9% (máx) escalando a 30% en rangos bajos; Drenar Vida de Brujo +10%/+20%."
+      ],
+      "seo_description": "Parche en caliente mejora escudos de Mago (Barrera de Hielo, Guardas, Escudo de Maná) y Sacerdote (Palabra de Poder: Escudo), además de Drenar Vida de Brujo."
+    },
+    "en": {
+      "tldr": [
+        "Mage and Priest shields buffed via hotfixes.",
+        "Ice Barrier +10% max rank / +20% lower; Fire/Frost Ward +15%/+30%; Mana Shield +8%/+20%.",
+        "Power Word: Shield +6.9% max scaling to 30% lower; Warlock Drain Life +10%/+20%."
+      ],
+      "seo_description": "Hotfixes increase Mage shields (Ice Barrier, Wards, Mana Shield) and Priest Power Word: Shield, plus Warlock Drain Life healing."
+    }
+  },
+  "wh-384162": {
+    "es": {
+      "tldr": [
+        "Nueva runa de aumento reutilizable: Runa de Aumento Radiante en Renombre 15 con Núcleo Radiante por 100k de oro.",
+        "Otorga +25 de estadística principal durante 1 hora (enfriamiento 1 min); precio de venta 20k.",
+        "Cada personaje debe comprarla aunque la reputación sea de banda guerrera; alternativa más barata: Runa de Aumento Tocada por el Vacío."
+      ],
+      "seo_description": "Parche 12.2 añade Runa de Aumento Radiante (100k oro, +25 estadística principal 1h) en Renombre 15; cada personaje debe comprarla pese a reputación de banda."
+    },
+    "en": {
+      "tldr": [
+        "New reusable augment rune: Radiant Augment Rune at Renown 15 with The Radiant Core for 100k gold.",
+        "Grants +25 primary stat for 1 hour (1 min cooldown); sell price 20k.",
+        "Each character must purchase despite warband reputation; cheaper alternative: Void-Touched Augment Rune."
+      ],
+      "seo_description": "Patch 12.2 adds Radiant Augment Rune (100k gold, +25 primary stat 1hr) at Renown 15; per-character purchase required despite warband reputation."
+    }
   }
 };
