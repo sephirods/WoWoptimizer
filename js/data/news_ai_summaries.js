@@ -12893,5 +12893,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Holy Paladin Tier Set review for Midnight Season 3: 2-set stores Holy Shock healing, 4-set enhances Beacon of Virtue, but bug allows cap exploit."
     }
+  },
+  "wh-384247": {
+    "es": {
+      "tldr": [
+        "Descubierto un noveno jefe oculto (Umbrinoth) en la incursión Profundidades del Túmulo tras derrotar a Sonya Darkhollow.",
+        "Se invoca resucitando a Sonya Darkhollow, desbloqueando al verdadero jefe final.",
+        "La hermandad Ice Bear avanza en el encuentro, llevando al jefe al 23% antes del enfurecimiento a los 8:34."
+      ],
+      "seo_description": "Noveno jefe oculto Umbrinoth hallado en Profundidades del Túmulo; se invoca resucitando a Sonya Darkhollow, Ice Bear progresa."
+    },
+    "en": {
+      "tldr": [
+        "Hidden ninth boss Umbrinoth discovered in Barrow Deeps raid after defeating Sonya Darkhollow.",
+        "Summoned by resurrecting Sonya Darkhollow, unlocking the true final boss.",
+        "Guild Ice Bear progressing, reaching 23% before enrage at 8:34."
+      ],
+      "seo_description": "Hidden ninth boss Umbrinoth found in Barrow Deeps; summoned by resurrecting Sonya Darkhollow, Ice Bear progressing."
+    }
+  },
+  "wh-384168": {
+    "es": {
+      "tldr": [
+        "Para abrir las puertas cerradas se necesita el Broche de los Guardianes.",
+        "El broche se forja combinando cinco fragmentos corruptos obtenidos de los jefes previos.",
+        "Requiere reputación Honrada con Los Vigías y comprar la Filigrana intrincada de Nelanna Keeneye."
+      ],
+      "seo_description": "Guía para desbloquear puertas en Profundidades del Túmulo: forja el Broche de los Guardianes con fragmentos de jefes y reputación Vigías."
+    },
+    "en": {
+      "tldr": [
+        "Unlocking the locked doors requires the Brooch of the Wardens.",
+        "The brooch is forged by combining five corrupted shards from previous bosses.",
+        "Requires Honored reputation with The Watchers and purchasing Intricate Filigree from Nelanna Keeneye."
+      ],
+      "seo_description": "Guide to unlocking Barrow Deeps locked doors: forge Brooch of the Wardens with boss shards and Watchers reputation."
+    }
+  },
+  "wh-384245": {
+    "es": {
+      "tldr": [
+        "Blizzard inicia las pruebas de la nueva mazmorra Thraegar's Stand en el RPP 12.2.",
+        "Los jugadores pueden obtener y personalizar Piedras angulares míticas del vendedor en capitales.",
+        "El equipo se escala automáticamente a nivel de objeto 226 para las pruebas."
+      ],
+      "seo_description": "Pruebas de Thraegar's Stand comienzan en RPP 12.2; Piedras angulares míticas disponibles, equipo escala a ilvl 226."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard starts testing for new dungeon Thraegar's Stand in Patch 12.2 PTR.",
+        "Players can acquire and customize Mythic Keystones from vendor in capital cities.",
+        "Gear automatically scales to item level 226 for testing."
+      ],
+      "seo_description": "Thraegar's Stand dungeon testing begins in Patch 12.2 PTR; Mythic Keystones available, gear scales to ilvl 226."
+    }
+  },
+  "wh-384240": {
+    "es": {
+      "tldr": [
+        "El Folio Omnium recibe mejoras masivas de daño y curación con el reinicio semanal.",
+        "Efectos planos de daño y curación triplicados; estadísticas secundarias aumentadas un 25%.",
+        "Runas específicas (Masa crítica, Caparazón vacío, Autocuración, Fuego desatado, etc.) aumentan 200%; Runas de Potenciación otorgan 50% más stats."
+      ],
+      "seo_description": "Folio Omnium recibe buffs masivos: daño/curación triplicados, stats secundarios +25%, efectos de runas +200%."
+    },
+    "en": {
+      "tldr": [
+        "Omnium Folio receives massive damage and healing buffs with weekly reset.",
+        "Flat damage and healing effects tripled; secondary stats increased by 25%.",
+        "Specific runes (Critical Mass, Void-Tainted Shell, Self-Mending, Unleashed Fire, etc.) increased 200%; Rune of Empowerment grants 50% more stats."
+      ],
+      "seo_description": "Omnium Folio receives massive buffs: damage/healing tripled, secondary stats +25%, rune effects increased 200%."
+    }
+  },
+  "wh-384224": {
+    "es": {
+      "tldr": [
+        "El Festival del Velo Invernal 2026 trae nueva montura, mascota, decoraciones y transfiguraciones.",
+        "El evento dura del 15 de diciembre al 2 de enero.",
+        "El regalo especial del 25 de diciembre es el juguete Arco lanzador."
+      ],
+      "seo_description": "Velo Invernal 2026 añade montura, mascota, transfiguraciones; juguete Arco lanzador disponible el 25 de diciembre."
+    },
+    "en": {
+      "tldr": [
+        "Winter Veil 2026 adds new mount, pet, decor, and transmogs.",
+        "Event runs December 15 to January 2.",
+        "Special gift on December 25 is the Throw Bow toy."
+      ],
+      "seo_description": "Winter Veil 2026 adds new mount, pet, transmogs; Throw Bow toy available Dec 25."
+    }
+  },
+  "wh-384237": {
+    "es": {
+      "tldr": [
+        "La misión semanal de oro regresa a Fortaleza de Faucesnegras, Templo Sumergido y Terraza del Formador.",
+        "La recompensa (Saco de Minahonda) tiene ~50% de probabilidad de dar 10 de oro.",
+        "Se han dataminado misiones semanales futuras para Stratholme y Scholomance."
+      ],
+      "seo_description": "Misión semanal de oro vuelve a Faucesnegras, Templo Sumergido, Terraza del Formador; 50% chance 10 oro, misiones Stratholme/Scholomance dataminadas."
+    },
+    "en": {
+      "tldr": [
+        "Weekly Gold quest returns to Blackmaw Hold, Sunken Temple, and Shaper's Terrace.",
+        "Reward (Undermine Satchel) has ~50% chance to grant 10 gold.",
+        "Future weekly quests for Stratholme and Scholomance have been datamined."
+      ],
+      "seo_description": "Weekly Gold quest returns to Blackmaw Hold, Sunken Temple, Shaper's Terrace; 50% chance for 10 gold, Stratholme/Scholomance quests datamined."
+    }
   }
 };
