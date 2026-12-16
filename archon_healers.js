@@ -1,5 +1,5 @@
 // Archon.gg Datos Oficiales Unificados (Stats + Árboles Talentos 1:1 + BiS Gear + Abalorios Healers)
-window.ARCHON_LAST_UPDATED = "2026-12-15T18:36:42.411Z";
+window.ARCHON_LAST_UPDATED = "2026-12-16T06:40:48.201Z";
 window.ARCHON_PRESETS = {
   "deathknight": {
     "blood": {
@@ -5040,105 +5040,105 @@ window.ARCHON_PRESETS = {
             "id": 271519,
             "name": "",
             "params": "pcs=271517:271522:271519:271520&gems=240890&ench=7961&spec=270",
-            "popularity": 86.8,
+            "popularity": 86.3,
             "parses": 5
           },
           {
             "id": 268265,
             "name": "",
             "params": "bonus=13534&pcs=271517:271522:271519:271520:268265&gems=240983&spec=270",
-            "popularity": 92.4,
+            "popularity": 91.9,
             "parses": 5
           },
           {
             "id": 271517,
             "name": "",
             "params": "pcs=271517:271522:271519:271520&ench=8031&spec=270",
-            "popularity": 92,
+            "popularity": 91.5,
             "parses": 5
           },
           {
             "id": 239656,
             "name": "",
             "params": "bonus=8790&pcs=271517:271522:271519:271520:239656&spec=270",
-            "popularity": 38.4,
+            "popularity": 38.2,
             "parses": 2
           },
           {
             "id": 271522,
             "name": "",
             "params": "pcs=271517:271522:271519:271520&ench=7987&spec=270",
-            "popularity": 87.5,
+            "popularity": 87,
             "parses": 5
           },
           {
             "id": 268240,
             "name": "",
             "params": "pcs=271517:271522:271519:271520:268240&gems=240890&spec=270",
-            "popularity": 42.6,
+            "popularity": 42.4,
             "parses": 2
           },
           {
             "id": 271520,
             "name": "",
             "params": "pcs=271517:271522:271519:271520&spec=270",
-            "popularity": 83.6,
+            "popularity": 83.1,
             "parses": 4
           },
           {
             "id": 244573,
             "name": "",
             "params": "bonus=8790&pcs=271517:271522:271519:271520:244573&gems=240890&spec=270",
-            "popularity": 34.8,
+            "popularity": 34.6,
             "parses": 2
           },
           {
             "id": 271518,
             "name": "",
             "params": "pcs=271517:271522:271519:271520:271518&ench=7937&spec=270",
-            "popularity": 82.1,
+            "popularity": 81.6,
             "parses": 4
           },
           {
             "id": 268247,
             "name": "",
             "params": "pcs=271517:271522:271519:271520:268247&ench=7993&spec=270",
-            "popularity": 31.6,
+            "popularity": 31.5,
             "parses": 1
           },
           {
             "id": 268266,
             "name": "",
             "params": "bonus=13534&pcs=271517:271522:271519:271520:268266&gems=240890&ench=8025&spec=270",
-            "popularity": 60.3,
+            "popularity": 60,
             "parses": 3
           },
           {
             "id": 268252,
             "name": "",
             "params": "bonus=13534&pcs=271517:271522:271519:271520:268252&gems=240890&ench=8025&spec=270",
-            "popularity": 57.3,
+            "popularity": 57,
             "parses": 3
           },
           {
             "id": 245770,
             "name": "",
             "params": "bonus=8790&pcs=271517:271522:271519:271520:245770&ench=8039&spec=270",
-            "popularity": 43.4,
+            "popularity": 43.1,
             "parses": 2
           },
           {
             "id": 270162,
             "name": "",
             "params": "nofollow",
-            "popularity": 48.1,
+            "popularity": 47.8,
             "parses": 2
           },
           {
             "id": 270167,
             "name": "",
             "params": "nofollow",
-            "popularity": 48.1,
+            "popularity": 47.8,
             "parses": 2
           }
         ]
