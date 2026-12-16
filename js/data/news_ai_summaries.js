@@ -13001,5 +13001,77 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Weekly Gold quest returns to Blackmaw Hold, Sunken Temple, Shaper's Terrace; 50% chance for 10 gold, Stratholme/Scholomance quests datamined."
     }
+  },
+  "blizz-6589147": {
+    "es": {
+      "tldr": [
+        "Shadowbound Storybook ya no se puede montar en interiores.",
+        "Omnium Folio: runas de daño y curación +200%; Rune of Empowerment al 50%.",
+        "Reputación Nightfallen restaurada a Exaltado; nuevos Nightborne la obtienen automáticamente; Talebound otorga 4 pociones extra al revivir."
+      ],
+      "seo_description": "Hotfixes 15 dic: Shadowbound Storybook no se monta en interiores, Omnium Folio +200% runas, reputación Nightfallen restaurada y Talebound da 4 pociones extra."
+    },
+    "en": {
+      "tldr": [
+        "Shadowbound Storybook can no longer be ridden indoors.",
+        "Omnium Folio damage/healing runes increased 200%; Rune of Empowerment raised to 50%.",
+        "Nightfallen reputation reset fixed and restored to Exalted; new Nightborne auto-Exalted; Talebound extra life grants 4 potions."
+      ],
+      "seo_description": "Dec 15 hotfixes: Shadowbound Storybook no indoor riding, Omnium Folio runes +200%, Nightfallen rep restored, Talebound extra life grants 4 potions."
+    }
+  },
+  "blizz-6589094": {
+    "es": {
+      "tldr": [
+        "Playtest de Radiant Screams el 16 dic a las 20:00 CET en el PTR Midnight 12.2.0.",
+        "Radiant Screams son manifestaciones de las heridas de Azeroth que hay que sellar en la Bóveda del Manto.",
+        "Instrucciones: instalar PTR, copiar personaje y completar el capítulo 1 para participar."
+      ],
+      "seo_description": "Playtest Radiant Screams 16 dic 20:00 CET: sella heridas de Azeroth en Mantle Vault, disponible en PTR Midnight 12.2.0."
+    },
+    "en": {
+      "tldr": [
+        "Radiant Screams playtest on Dec 16 at 20:00 CET on PTR Midnight 12.2.0.",
+        "Radiant Screams are manifestations of Azeroth's wounds to seal in the Mantle Vault.",
+        "Steps: install PTR, copy character, complete Chapter 1 to join."
+      ],
+      "seo_description": "Radiant Screams playtest Dec 16 20:00 CET: seal Azeroth's wounds in Mantle Vault, join via PTR Midnight 12.2.0."
+    }
+  },
+  "blizz-6589032": {
+    "es": {
+      "tldr": [
+        "Paladín Sagrado: Shock Sagrado y Destello de Luz +100% curación base; Oath of Light sin coste de maná y bonificación aumentada.",
+        "Sacerdote: Soul Warding reduce maná de Palabra de Poder: Escudo al 60%; Penitencia +100% curación base.",
+        "Ajustes de maná y talentos: Infusion of Light sin cargas, Illumination 70% reembolso, Light's Vigil -20% maná."
+      ],
+      "seo_description": "Clases 15 dic: Paladín Sagrado Shock y Destello de Luz +100% curación, Sacerdote Escudo de Alma 60% maná, Penitencia +100% curación."
+    },
+    "en": {
+      "tldr": [
+        "Holy Paladin: Holy Shock and Flash of Light base healing +100%; Oath of Light no mana cost and bonus increased.",
+        "Priest: Soul Warding mana discount to Power Word: Shield 60%; Penance base healing +100%.",
+        "Mana and talent tweaks: Infusion of Light no charges, Illumination 70% refund, Light's Vigil -20% mana."
+      ],
+      "seo_description": "Dec 15 class tuning: Paladin Holy Shock & Flash of Light +100% healing, Priest Soul Warding 60% mana discount, Penance +100% healing."
+    }
+  },
+  "blizz-6588584": {
+    "es": {
+      "tldr": [
+        "Pruebas de mazmorras Temporada 3 inician 15 dic con Thraegar's Stand.",
+        "Llaves míticas disponibles en vendedores de Ventormenta, Orgrimmar y Lunargenta.",
+        "Equipo con nivel de objeto 226+ se escala automáticamente para las pruebas."
+      ],
+      "seo_description": "Test mazmorras Temporada 3 desde 15 dic: Thraegar's Stand disponible, llaves míticas en vendedores, equipo ilvl 226+ se escala automáticamente."
+    },
+    "en": {
+      "tldr": [
+        "Season 3 dungeon testing starts Dec 15 with Thraegar's Stand.",
+        "Mythic Keystones obtainable from vendors in Stormwind, Orgrimmar, Silvermoon.",
+        "Gear ilvl 226+ auto-scales for testing."
+      ],
+      "seo_description": "Season 3 dungeon testing from Dec 15: Thraegar's Stand available, Mythic Keystones from vendors, ilvl 226+ gear auto-scales."
+    }
   }
 };
