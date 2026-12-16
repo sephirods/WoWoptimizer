@@ -2,6 +2,34 @@
 window.WOW_NEWS_DATABASE = {
   "blueTracker": [
     {
+      "id": "blizz-31345653",
+      "postId": 31345653,
+      "topicId": 2452142,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-16T00:04:43.476Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "The WoW Forever Patch 1.60.2 Public Test Realm",
+        "es": "The WoW Forever Patch 1.60.2 Public Test Realm"
+      },
+      "summary": {
+        "en": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. \nTo get started testing the PTR, first install its unique client by going to your Battle...",
+        "es": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. \nTo get started testing the PTR, first install its unique client by going to your Battle..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content.</p>\n<p>To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and changing your game version to<br>\n<strong>PTR (WoW: Forever)</strong>.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" data-download-href=\"/en/wow/uploads/short-url/1otZBhotXVJFVwnp3aZEpmoemHp.png?dl=1\" title=\"image\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" alt=\"image\" data-base62-sha1=\"1otZBhotXVJFVwnp3aZEpmoemHp\" width=\"335\" height=\"207\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">335×207 7.91 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’ll have more details about content in this patch coming very soon!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content.</p>\n<p>To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and changing your game version to<br>\n<strong>PTR (WoW: Forever)</strong>.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" data-download-href=\"/en/wow/uploads/short-url/1otZBhotXVJFVwnp3aZEpmoemHp.png?dl=1\" title=\"image\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" alt=\"image\" data-base62-sha1=\"1otZBhotXVJFVwnp3aZEpmoemHp\" width=\"335\" height=\"207\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">335×207 7.91 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’ll have more details about content in this patch coming very soon!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142/1"
+    },
+    {
       "id": "blizz-31344853",
       "postId": 31344853,
       "topicId": 2437078,
@@ -196,34 +224,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/fury-of-the-sunwell-ptr-testing-is-now-underway/2450837/1"
-    },
-    {
-      "id": "blizz-31330343",
-      "postId": 31330343,
-      "topicId": 2450836,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-15T00:05:09.286Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Sunwell Plateau PTR Testing - December 18-21",
-        "es": "Sunwell Plateau PTR Testing - December 18-21"
-      },
-      "summary": {
-        "en": "On Friday, December 18, we’ll open the Sunwell Plateau raid for PTR testing at 12:00 Noon PST. \nThe raid is set to close on Monday, December 21 at 12:00 Noon PST. \nSee you there!...",
-        "es": "On Friday, December 18, we’ll open the Sunwell Plateau Banda for PTR testing at 12:00 Noon PST. \nThe Banda is set to close on Monday, December 21 at 12:00 Noon PST. \nSee you there!..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>On Friday, December 18, we’ll open the Sunwell Plateau raid for PTR testing at 12:00 Noon PST.</p>\n<p>The raid is set to close on Monday, December 21 at 12:00 Noon PST.</p>\n<p>See you there!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>On Friday, December 18, we’ll open the Sunwell Plateau raid for PTR testing at 12:00 Noon PST.</p>\n<p>The raid is set to close on Monday, December 21 at 12:00 Noon PST.</p>\n<p>See you there!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/sunwell-plateau-ptr-testing-december-18-21/2450836/1"
     },
     {
       "id": "blizz-1239494",
@@ -450,6 +450,34 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81129/1"
     },
     {
+      "id": "blizz-6589294",
+      "postId": 6589294,
+      "topicId": 651478,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-16T00:07:23.068Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "The WoW Forever Patch 1.60.2 Public Test Realm",
+        "es": "The WoW Forever Patch 1.60.2 Public Test Realm"
+      },
+      "summary": {
+        "en": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. \nTo get started testing the PTR, first install its unique client by going to your Battle...",
+        "es": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. \nTo get started testing the PTR, first install its unique client by going to your Battle..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content.</p>\n<p>To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and changing your game version to<br>\n<strong>PTR (WoW: Forever)</strong>.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d176jfkp3gfyt8.cloudfront.net/original/1X/09c6b13bf9a083dcad657b6feef248da036a146b.png\" data-download-href=\"/en/wow/uploads/short-url/1otZBhotXVJFVwnp3aZEpmoemHp.png?dl=1\" title=\"image\"><img src=\"https://d176jfkp3gfyt8.cloudfront.net/original/1X/09c6b13bf9a083dcad657b6feef248da036a146b.png\" alt=\"image\" data-base62-sha1=\"1otZBhotXVJFVwnp3aZEpmoemHp\" width=\"335\" height=\"207\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">335×207 7.91 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’ll have more details about content in this patch coming very soon!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content.</p>\n<p>To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and changing your game version to<br>\n<strong>PTR (WoW: Forever)</strong>.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d176jfkp3gfyt8.cloudfront.net/original/1X/09c6b13bf9a083dcad657b6feef248da036a146b.png\" data-download-href=\"/en/wow/uploads/short-url/1otZBhotXVJFVwnp3aZEpmoemHp.png?dl=1\" title=\"image\"><img src=\"https://d176jfkp3gfyt8.cloudfront.net/original/1X/09c6b13bf9a083dcad657b6feef248da036a146b.png\" alt=\"image\" data-base62-sha1=\"1otZBhotXVJFVwnp3aZEpmoemHp\" width=\"335\" height=\"207\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">335×207 7.91 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’ll have more details about content in this patch coming very soon!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/651478/1"
+    },
+    {
       "id": "blizz-6589147",
       "postId": 6589147,
       "topicId": 647742,
@@ -644,6 +672,34 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/sunwell-plateau-ptr-testing-18-21-december/651187/1"
+    },
+    {
+      "id": "blizz-31330343",
+      "postId": 31330343,
+      "topicId": 2450836,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-15T00:05:09.286Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Sunwell Plateau PTR Testing - December 18-21",
+        "es": "Sunwell Plateau PTR Testing - December 18-21"
+      },
+      "summary": {
+        "en": "On Friday, December 18, we’ll open the Sunwell Plateau raid for PTR testing at 12:00 Noon PST. \nThe raid is set to close on Monday, December 21 at 12:00 Noon PST. \nSee you there!...",
+        "es": "On Friday, December 18, we’ll open the Sunwell Plateau Banda for PTR testing at 12:00 Noon PST. \nThe Banda is set to close on Monday, December 21 at 12:00 Noon PST. \nSee you there!..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>On Friday, December 18, we’ll open the Sunwell Plateau raid for PTR testing at 12:00 Noon PST.</p>\n<p>The raid is set to close on Monday, December 21 at 12:00 Noon PST.</p>\n<p>See you there!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>On Friday, December 18, we’ll open the Sunwell Plateau raid for PTR testing at 12:00 Noon PST.</p>\n<p>The raid is set to close on Monday, December 21 at 12:00 Noon PST.</p>\n<p>See you there!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/sunwell-plateau-ptr-testing-december-18-21/2450836/1"
     },
     {
       "id": "blizz-6586344",
@@ -1344,62 +1400,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059/1"
-    },
-    {
-      "id": "blizz-31271505",
-      "postId": 31271505,
-      "topicId": 2446009,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Whimsickle (WoW Developer)",
-      "dateRaw": "2026-12-10T18:24:53.651Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Feedback: Vixilath (Mythic)",
-        "es": "Feedback: Vixilath (Mítica+)"
-      },
-      "summary": {
-        "en": "Hello, \nPlease share any feedback you have about your experience with Vixilath (Mythic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your raid...",
-        "es": "Hello, \nPlease share any feedback you have about your experience with Vixilath (Mítica+) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your Ban..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Vixilath (Mythic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Vixilath (Mythic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-vixilath-mythic/2446009/1"
-    },
-    {
-      "id": "blizz-31271465",
-      "postId": 31271465,
-      "topicId": 2446006,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Whimsickle (WoW Developer)",
-      "dateRaw": "2026-12-10T18:22:24.571Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Feedback: Forgewatcher Eccutus (Mythic)",
-        "es": "Feedback: Forgewatcher Eccutus (Mítica+)"
-      },
-      "summary": {
-        "en": "Hello, \nPlease share any feedback you have about your experience with Forgewatcher Eccutus (Mythic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size ...",
-        "es": "Hello, \nPlease share any feedback you have about your experience with Forgewatcher Eccutus (Mítica+) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Forgewatcher Eccutus (Mythic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,<br>\nPlease share any feedback you have about your experience with Forgewatcher Eccutus (Mythic) in this thread.<br>\nNoting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.<br>\nWe’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.<br>\nThank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-forgewatcher-eccutus-mythic/2446006/1"
     }
   ],
   "blizzardNews": [
