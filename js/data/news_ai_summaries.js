@@ -13073,5 +13073,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Season 3 dungeon testing from Dec 15: Thraegar's Stand available, Mythic Keystones from vendors, ilvl 226+ gear auto-scales."
     }
+  },
+  "blizz-31340259": {
+    "es": {
+      "tldr": [
+        "Pruebas de mazmorras de la Temporada 3 de Midnight se reanudan el 15 de diciembre con Thraegar's Stand.",
+        "Disponible vendedor de Piedras Angulares en Ventormenta, Orgrimmar y Lunargenta para personalizar llaves míticas.",
+        "Equipamiento nivel 226+ escala automáticamente; NPC de teletransporte facilita acceso y retorno."
+      ],
+      "seo_description": "Pruebas de Midnight Temporada 3 vuelven el 15 dic: prueba Thraegar's Stand, personaliza llaves míticas, equipo escala automáticamente."
+    },
+    "en": {
+      "tldr": [
+        "Midnight Season 3 dungeon testing resumes Dec 15 with new dungeon Thraegar's Stand.",
+        "Keystone Vendor in Stormwind, Orgrimmar, Silvermoon allows acquiring/customizing Mythic Keystones.",
+        "Gear ilvl 226+ scales automatically; Dungeon Teleports NPC assists travel to and from dungeon."
+      ],
+      "seo_description": "Midnight Season 3 dungeon testing returns Dec 15: test Thraegar's Stand, customize Mythic Keystones, gear scales automatically."
+    }
+  },
+  "blizz-6589294": {
+    "es": {
+      "tldr": [
+        "Ya está disponible el PTR de WoW Forever 1.60.2 para probar contenido futuro.",
+        "Instala el cliente PTR desde la app Battle.net: selecciona WoW Forever y cambia versión a PTR.",
+        "Próximamente se revelarán más detalles sobre el contenido de este parche."
+      ],
+      "seo_description": "WoW Forever 1.60.2 PTR activo: instala vía Battle.net, prueba nuevo contenido, más detalles pronto."
+    },
+    "en": {
+      "tldr": [
+        "WoW Forever 1.60.2 PTR now live for testing upcoming content.",
+        "Install PTR client via Battle.net Launcher: select WoW Forever, switch game version to PTR.",
+        "Further details on patch content coming soon."
+      ],
+      "seo_description": "WoW Forever 1.60.2 PTR live: install via Battle.net, test upcoming content, more details coming soon."
+    }
   }
 };
