@@ -2,6 +2,34 @@
 window.WOW_NEWS_DATABASE = {
   "blueTracker": [
     {
+      "id": "blizz-31347239",
+      "postId": 31347239,
+      "topicId": 2452302,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-16T02:13:28.609Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "WoW: Forever Additional Raid Adjustments - December 16",
+        "es": "WoW: Forever Additional Banda Adjustments - December 16"
+      },
+      "summary": {
+        "en": "Greetings, \nAs many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to p...",
+        "es": "Greetings, \nAs many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to p..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings,</p>\n<p>As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids missed the mark in terms of our philosophy around the level of challenge and approachability intended for WoW: Forever.</p>\n<p>As we’ve said before, we tend to overtune rather than undertune content at launch, because it’s more fair to reduce the difficulty of content than to increase difficulty after content has gone live. Some of this has to do with our decision to avoid public testing of new raids. We still believe that the surprise and excitement of everyone seeing something totally new on launch day is worth some friction in the days that follow, while we dial in the challenge.</p>\n<p>We plan to share more on our process, our plans for future content, and our thoughts on the current paradigm around consumes. While we aren’t quite ready to share that today, we do plan to discuss this on our next episode of the WoW: Forever Podcast. Please keep an eye out for that episode in January, when we’ll dig into this in more detail there.</p>\n<p>For now, we want to focus this post on what we are doing in the short term. As you’ve no doubt noticed, we’ve sent a number of hotfixes since last week to the raids, as we’ve watched players continue to progress through them. However, in looking at the data, these adjustments have not been enough to allow groups to feel like they can make consistent progress without an unsustainable investment in consumables.</p>\n<p><strong>Starting tomorrow, we will roll out additional impactful reductions to the health and damage of almost every encounter in the two new raids. (The recently discovered Umbrinoth will not be adjusted. He’s intended to be an optional challenge.)</strong></p>\n<p>Our goal is to bring the level of difficulty much more in line with what a World of Warcraft player might expect from an opening raid tier. We want to get the word out about this now for those who are currently progressing these encounters or are planning to raid this over the next 18 hours or so.</p>\n<p>After tomorrow’s updates, we will continue to evaluate how these changes are landing, and we will look for any remaining pain points that might still need to be addressed. We are also discussing making potential targeted adjustments to the availability of consumables and materials as well. We appreciate everyone who has given us feedback on this.</p>\n<p>Thank you,<br>\n<em>The WoW: Forever Development Team</em></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings,</p>\n<p>As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids missed the mark in terms of our philosophy around the level of challenge and approachability intended for WoW: Forever.</p>\n<p>As we’ve said before, we tend to overtune rather than undertune content at launch, because it’s more fair to reduce the difficulty of content than to increase difficulty after content has gone live. Some of this has to do with our decision to avoid public testing of new raids. We still believe that the surprise and excitement of everyone seeing something totally new on launch day is worth some friction in the days that follow, while we dial in the challenge.</p>\n<p>We plan to share more on our process, our plans for future content, and our thoughts on the current paradigm around consumes. While we aren’t quite ready to share that today, we do plan to discuss this on our next episode of the WoW: Forever Podcast. Please keep an eye out for that episode in January, when we’ll dig into this in more detail there.</p>\n<p>For now, we want to focus this post on what we are doing in the short term. As you’ve no doubt noticed, we’ve sent a number of hotfixes since last week to the raids, as we’ve watched players continue to progress through them. However, in looking at the data, these adjustments have not been enough to allow groups to feel like they can make consistent progress without an unsustainable investment in consumables.</p>\n<p><strong>Starting tomorrow, we will roll out additional impactful reductions to the health and damage of almost every encounter in the two new raids. (The recently discovered Umbrinoth will not be adjusted. He’s intended to be an optional challenge.)</strong></p>\n<p>Our goal is to bring the level of difficulty much more in line with what a World of Warcraft player might expect from an opening raid tier. We want to get the word out about thahora es for those who are currently progressing these encounters or are planning to raid this over the next 18 hours or so.</p>\n<p>After tomorrow’s updates, we will continue to evaluate how these changes are landing, and we will look for any remaining pain points that might still need to be addressed. We are also discussing making potential targeted adjustments to the availability of consumables and materials as well. We appreciate everyone who has given us feedback on this.</p>\n<p>Thank you,<br>\n<em>The WoW: Forever Development Team</em></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1"
+    },
+    {
       "id": "blizz-31345653",
       "postId": 31345653,
       "topicId": 2452142,
@@ -196,34 +224,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040/25"
-    },
-    {
-      "id": "blizz-31330359",
-      "postId": 31330359,
-      "topicId": 2450837,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-15T00:07:21.185Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Fury of the Sunwell PTR Testing is now Underway",
-        "es": "Fury of the Sunwell PTR Testing is now Underway"
-      },
-      "summary": {
-        "en": "...",
-        "es": "..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><aside class=\"onebox category-onebox\" style=\"box-shadow: -5px 0px #0088CC;\">\n  <article class=\"onebox-body category-onebox-body\">\n    <h3>\n      <a class=\"badge-category__wrapper\" href=\"/en/wow/c/in-development/burning-crusade-256-ptr-fury-of-the-sunwell/354\">\n         <span class=\"badge-category__name\">Burning Crusade Classic - Fury of the Sunwell PTR</span>\n       \n      </a>\n    </h3>\n  </article>\n  <div class=\"clearfix\"></div>\n</aside>\n</div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><aside class=\"onebox category-onebox\" style=\"box-shadow: -5px 0px #0088CC;\">\n  <article class=\"onebox-body category-onebox-body\">\n    <h3>\n      <a class=\"badge-category__wrapper\" href=\"/en/wow/c/in-development/burning-crusade-256-ptr-fury-of-the-sunwell/354\">\n         <span class=\"badge-category__name\">Burning Crusade Classic - Furia of the Sunwell PTR</span>\n       \n      </a>\n    </h3>\n  </article>\n  <div class=\"clearfix\"></div>\n</aside>\n</div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/fury-of-the-sunwell-ptr-testing-is-now-underway/2450837/1"
     },
     {
       "id": "blizz-1239494",
@@ -450,6 +450,34 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81129/1"
     },
     {
+      "id": "blizz-6589544",
+      "postId": 6589544,
+      "topicId": 651499,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-16T02:13:33.688Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "WoW: Forever Additional Raid Adjustments - 16 December",
+        "es": "WoW: Forever Additional Banda Adjustments - 16 December"
+      },
+      "summary": {
+        "en": "Greetings, \nAs many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to p...",
+        "es": "Greetings, \nAs many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to p..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings,</p>\n<p>As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids missed the mark in terms of our philosophy around the level of challenge and approachability intended for WoW: Forever.</p>\n<p>As we’ve said before, we tend to overtune rather than undertune content at launch, because it’s more fair to reduce the difficulty of content than to increase difficulty after content has gone live. Some of this has to do with our decision to avoid public testing of new raids. We still believe that the surprise and excitement of everyone seeing something totally new on launch day is worth some friction in the days that follow, while we dial in the challenge.</p>\n<p>We plan to share more on our process, our plans for future content, and our thoughts on the current paradigm around consumes. While we aren’t quite ready to share that today, we do plan to discuss this on our next episode of the WoW: Forever Podcast. Please keep an eye out for that episode in January, when we’ll dig into this in more detail there.</p>\n<p>For now, we want to focus this post on what we are doing in the short term. As you’ve no doubt noticed, we’ve sent a number of hotfixes since last week to the raids, as we’ve watched players continue to progress through them. However, in looking at the data, these adjustments have not been enough to allow groups to feel like they can make consistent progress without an unsustainable investment in consumables.</p>\n<p><strong>Starting later today (CET), we will roll out additional impactful reductions to the health and damage of almost every encounter in the two new raids. (The recently discovered Umbrinoth will not be adjusted. He’s intended to be an optional challenge.)</strong></p>\n<p>Our goal is to bring the level of difficulty much more in line with what a World of Warcraft player might expect from an opening raid tier. We want to get the word out about this now for those who are currently progressing these encounters or are planning to raid this over the next 18 hours or so.</p>\n<p>After the updates later today, we will continue to evaluate how these changes are landing, and we will look for any remaining pain points that might still need to be addressed. We are also discussing making potential targeted adjustments to the availability of consumables and materials as well. We appreciate everyone who has given us feedback on this.</p>\n<p>Thank you,<br>\n<em>The WoW: Forever Development Team</em></p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Greetings,</p>\n<p>As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids missed the mark in terms of our philosophy around the level of challenge and approachability intended for WoW: Forever.</p>\n<p>As we’ve said before, we tend to overtune rather than undertune content at launch, because it’s more fair to reduce the difficulty of content than to increase difficulty after content has gone live. Some of this has to do with our decision to avoid public testing of new raids. We still believe that the surprise and excitement of everyone seeing something totally new on launch day is worth some friction in the days that follow, while we dial in the challenge.</p>\n<p>We plan to share more on our process, our plans for future content, and our thoughts on the current paradigm around consumes. While we aren’t quite ready to share that today, we do plan to discuss this on our next episode of the WoW: Forever Podcast. Please keep an eye out for that episode in January, when we’ll dig into this in more detail there.</p>\n<p>For now, we want to focus this post on what we are doing in the short term. As you’ve no doubt noticed, we’ve sent a number of hotfixes since last week to the raids, as we’ve watched players continue to progress through them. However, in looking at the data, these adjustments have not been enough to allow groups to feel like they can make consistent progress without an unsustainable investment in consumables.</p>\n<p><strong>Starting later today (CET), we will roll out additional impactful reductions to the health and damage of almost every encounter in the two new raids. (The recently discovered Umbrinoth will not be adjusted. He’s intended to be an optional challenge.)</strong></p>\n<p>Our goal is to bring the level of difficulty much more in line with what a World of Warcraft player might expect from an opening raid tier. We want to get the word out about thahora es for those who are currently progressing these encounters or are planning to raid this over the next 18 hours or so.</p>\n<p>After the updates later today, we will continue to evaluate how these changes are landing, and we will look for any remaining pain points that might still need to be addressed. We are also discussing making potential targeted adjustments to the availability of consumables and materials as well. We appreciate everyone who has given us feedback on this.</p>\n<p>Thank you,<br>\n<em>The WoW: Forever Development Team</em></p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-16-december/651499/1"
+    },
+    {
       "id": "blizz-6589294",
       "postId": 6589294,
       "topicId": 651478,
@@ -644,6 +672,34 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/fury-of-the-sunwell-ptr-testing-is-now-underway/651188/1"
+    },
+    {
+      "id": "blizz-31330359",
+      "postId": 31330359,
+      "topicId": 2450837,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-15T00:07:21.185Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Fury of the Sunwell PTR Testing is now Underway",
+        "es": "Fury of the Sunwell PTR Testing is now Underway"
+      },
+      "summary": {
+        "en": "...",
+        "es": "..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><aside class=\"onebox category-onebox\" style=\"box-shadow: -5px 0px #0088CC;\">\n  <article class=\"onebox-body category-onebox-body\">\n    <h3>\n      <a class=\"badge-category__wrapper\" href=\"/en/wow/c/in-development/burning-crusade-256-ptr-fury-of-the-sunwell/354\">\n         <span class=\"badge-category__name\">Burning Crusade Classic - Fury of the Sunwell PTR</span>\n       \n      </a>\n    </h3>\n  </article>\n  <div class=\"clearfix\"></div>\n</aside>\n</div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><aside class=\"onebox category-onebox\" style=\"box-shadow: -5px 0px #0088CC;\">\n  <article class=\"onebox-body category-onebox-body\">\n    <h3>\n      <a class=\"badge-category__wrapper\" href=\"/en/wow/c/in-development/burning-crusade-256-ptr-fury-of-the-sunwell/354\">\n         <span class=\"badge-category__name\">Burning Crusade Classic - Furia of the Sunwell PTR</span>\n       \n      </a>\n    </h3>\n  </article>\n  <div class=\"clearfix\"></div>\n</aside>\n</div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/fury-of-the-sunwell-ptr-testing-is-now-underway/2450837/1"
     },
     {
       "id": "blizz-6586350",
@@ -1344,62 +1400,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040/23"
-    },
-    {
-      "id": "blizz-31276332",
-      "postId": 31276332,
-      "topicId": 2446356,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-10T23:20:04.173Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "WoW Forever Raid Adjustments – December 10",
-        "es": "WoW Forever Banda Adjustments – December 10"
-      },
-      "summary": {
-        "en": "It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings...",
-        "es": "It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings very closely, and we’ve spent the last 24 hours developing some fine tuning for a few of the bosses that need it the most.&nbsp;</p>\n<p>We want WoW Forever raids to have a steady and satisfying difficulty curve. Raid encounters should generally be approachable for a wide variety of raid groups, particularly those who are experiencing success in endgame dungeons such as Upper Blackrock Spire, Stratholme, Scholomance, and Shaper's Terrace. Being able to make appreciable progress through a large raid like Hyjal Summit or Barrow Deeps in your first foray into the dungeon should be the goal for those groups.</p>\n<p>Our conclusion today has been: a lot of the early bosses in the raids simply do too much damage or have too much health, and the healing requirements are higher than we'd like. With hotfixes that are now live:<br> <br> <strong>Barrow Deeps</strong></p>\n<ul>\n<li>All enemies’ melee damage reduced by 25%.</li>\n<li>Deepfrost Webspinner’s Poison Spray damage reduced by 12%.</li>\n<li>Deepfrost Matriarch’s Poison Charge periodic damage now ticks less frequently.</li>\n<li>Deepscar Wendigo’s Frost Breath damage reduced by 10%.</li>\n<li>Deepscar Brute’s War Stomp damage reduced by 30%, Cleave damage reduced by 40%, Cleave now chains to 3 targets (was 5), and Execute damage reduced by 30%.</li>\n<li>Deepscar Hunter's Rend Flesh damage reduced by 10%.</li>\n<li><strong>Chillhowl</strong>\n<ul>\n<li>Health reduced by 20%.</li>\n<li>Blizzard damage reduced by 10%.</li>\n<li>Fixed an issue that was causing Stalagmite Upheaval hitting a player twice from a single cast.</li>\n</ul>\n</li>\n<li><strong>Khalith the Dreadspinner</strong>\n<ul>\n<li>Broodweaver Arrax health reduced by 10%.</li>\n<li>Khalith the Dreadspinner health reduced by 10%.</li>\n<li>Ruinous Blight initial hit damage reduced by 10%. Damage over time remains unchanged.</li>\n</ul>\n</li>\n<li><strong>Amethrax</strong>\n<ul>\n<li>Geode Pulse damage reduced by 10%.</li>\n</ul>\n</li>\n<li><strong>Elder Tangleclaw</strong>\n<ul>\n<li>All four totems (Earth, Fire, Wind, Water) health reduced by 20%.</li>\n<li>Elder Tangleclaw health reduced by 20%.</li>\n<li>Crushing Waters health reduced by 20%.</li>\n</ul>\n</li>\n<li><strong>Well of Sorrow</strong>\n<ul>\n<li>Health reduced by 20%.</li>\n<li>Power Overwhelming damage reduced by 20% per stack.</li>\n<li>Corrupted Tears health reduced by 20%.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Hyjal Summit</strong></p>\n<ul>\n<li>All enemies’ melee damage reduced by 25%.</li>\n<li>Snow Giant Frostbolt Volley now impacts 10 targets (was 15) and damage increased by 20%.</li>\n<li>Snow Giant Frostbolt Volley casts less frequently.</li>\n<li>Snow Giant Frost Nova damage reduced by 50%.</li>\n<li><strong>Bandalar</strong>\n<ul>\n<li>Bandalar health reduced by 20%.</li>\n<li>Treants’ health reduced by 20%.</li>\n<li>Thorns aura damage reduced by 15%.</li>\n</ul>\n</li>\n<li><strong>Time-Lost Battalion</strong>\n<ul>\n<li>Chaotic Attack damage reduced by 10%.</li>\n<li>Phasic Rend damage reduced by 10%.</li>\n</ul>\n</li>\n<li><strong>Old Gloomlurker</strong>\n<ul>\n<li>Mist-Forgotten Horrors health reduced by 25%.</li>\n<li>Gruesome Wail damage reduced by 10%.</li>\n</ul>\n</li>\n<li><strong>Elder Minderel</strong>\n<ul>\n<li>Ala'ro's health reduced by 10%.</li>\n<li>Elder Minderel's health reduced by 10%.</li>\n<li>Moonfire direct damage reduced by 10%.</li>\n<li>Moonfire periodic damage reduced by 10%.</li>\n</ul>\n</li>\n<li><strong>Ancient of Decay</strong>\n<ul>\n<li>Health reduced by 20%.</li>\n<li>Mycosis damage reduced by 20%.</li>\n</ul>\n</li>\n<li><strong>Gharalis</strong>\n<ul>\n<li>Boiling Scream initial damage reduced by 10% and periodic damage reduced by 20%.</li>\n</ul>\n</li>\n<li><strong>Anara Chillwind</strong>\n<ul>\n<li>Health reduced by 20%.</li>\n<li>Lunar Cascade damage reduced by 20%.</li>\n<li>Starfall impact time increased by 0.5 seconds.</li>\n<li>Starfall now has a spell visual indicating its impact location.</li>\n<li>Starfall now grabs the targets location when the cast completes and not slightly after.</li>\n<li>Singularity periodic damage reduced by 20%.</li>\n</ul>\n</li>\n<li><strong>The Wild King</strong>\n<ul>\n<li>Dreamfall damage reduced by 10%.</li>\n<li>Fixed an issue that sometimes prevented the Wild King from casting Dreamfall or Convoke the Spirits.</li>\n</ul>\n</li>\n</ul>\n<p>We have a known issue affecting those who complete Hyjal Summit. The quest “The Wild King Must Die” is currently offering no rewards. We will get this bug fixed as quickly as possible next week. For players who complete the quest before it’s fixed, we’ll grant the rewards in a subsequent hotfix.</p>\n<p>As you can see, this round of changes is aimed primarily at smoothing out some difficulty and healing requirements around unavoidable raid damage and bringing the health of early and mid-tier bosses down to make the fight length more manageable on mana bars.</p>\n<p>As we said before, we want raids to both be approachable, but also for there to be some aspirational goals, particularly in the final few bosses in each raid. We’ll continue to keep an eye on everything in the days to come.</p>\n<p>Thank you very much for all of your feedback!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings very closely, and we’ve spent the last 24 hours developing some fine tuning for a few of the bosses that need it the most.&nbsp;</p>\n<p>We want WoW Forever raids to have a steady and satisfying difficulty curve. Raid encounters should generally be approachable for a wide variety of raid groups, particularly those who are experiencing success in endgame dungeons such as Upper Blackrock Spire, Stratholme, Scholomance, and Shaper's Terrace. Being able to make appreciable progress through a large raid like Hyjal Summit or Barrow Deeps in your first foray into the dungeon should be the goal for those groups.</p>\n<p>Our conclusion today has been: a lot of the early bosses in the raids simply do too much damage or have too much health, and the healing requirements are higher than we'd like. With hotfixes that are now live:<br> <br> <strong>Barrow Deeps</strong></p>\n<ul>\n<li>All enemies’ melee daño reducido un 25%.</li>\n<li>Deepfrost Webspinner’s Poison Spray daño reducido un 12%.</li>\n<li>Deepfrost Matriarch’s Poison Charge periodic damage now ticks less frequently.</li>\n<li>Deepscar Wendigo’s Escarcha Breath daño reducido un 10%.</li>\n<li>Deepscar Brute’s War Stomp daño reducido un 30%, Cleave daño reducido un 40%, Cleave now chains to 3 targets (was 5), and Execute daño reducido un 30%.</li>\n<li>Deepscar Hunter's Rend Flesh daño reducido un 10%.</li>\n<li><strong>Chillhowl</strong>\n<ul>\n<li>Health reduced by 20%.</li>\n<li>Blizzard daño reducido un 10%.</li>\n<li>Fixed an issue that was causing Stalagmite Upheaval hitting a player twice from a single cast.</li>\n</ul>\n</li>\n<li><strong>Khalith the Dreadspinner</strong>\n<ul>\n<li>Broodweaver Arrax health reduced by 10%.</li>\n<li>Khalith the Dreadspinner health reduced by 10%.</li>\n<li>Ruinous Blight initial hit daño reducido un 10%. Damage over time remains unchanged.</li>\n</ul>\n</li>\n<li><strong>Amethrax</strong>\n<ul>\n<li>Geode Pulse daño reducido un 10%.</li>\n</ul>\n</li>\n<li><strong>Elder Tangleclaw</strong>\n<ul>\n<li>All four totems (Earth, Fuego, Wind, Water) health reduced by 20%.</li>\n<li>Elder Tangleclaw health reduced by 20%.</li>\n<li>Crushing Waters health reduced by 20%.</li>\n</ul>\n</li>\n<li><strong>Well of Sorrow</strong>\n<ul>\n<li>Health reduced by 20%.</li>\n<li>Power Overwhelming daño reducido un 20% per stack.</li>\n<li>Corrupted Tears health reduced by 20%.</li>\n</ul>\n</li>\n</ul>\n<p><strong>Hyjal Summit</strong></p>\n<ul>\n<li>All enemies’ melee daño reducido un 25%.</li>\n<li>Snow Giant Frostbolt Volley now impacts 10 targets (was 15) and daño aumentado un 20%.</li>\n<li>Snow Giant Frostbolt Volley casts less frequently.</li>\n<li>Snow Giant Escarcha Nova daño reducido un 50%.</li>\n<li><strong>Bandalar</strong>\n<ul>\n<li>Bandalar health reduced by 20%.</li>\n<li>Treants’ health reduced by 20%.</li>\n<li>Thorns aura daño reducido un 15%.</li>\n</ul>\n</li>\n<li><strong>Time-Lost Battalion</strong>\n<ul>\n<li>Chaotic Attack daño reducido un 10%.</li>\n<li>Phasic Rend daño reducido un 10%.</li>\n</ul>\n</li>\n<li><strong>Old Gloomlurker</strong>\n<ul>\n<li>Mist-Forgotten Horrors health reduced by 25%.</li>\n<li>Gruesome Wail daño reducido un 10%.</li>\n</ul>\n</li>\n<li><strong>Elder Minderel</strong>\n<ul>\n<li>Ala'ro's health reduced by 10%.</li>\n<li>Elder Minderel's health reduced by 10%.</li>\n<li>Moonfire direct daño reducido un 10%.</li>\n<li>Moonfire periodic daño reducido un 10%.</li>\n</ul>\n</li>\n<li><strong>Ancient of Decay</strong>\n<ul>\n<li>Health reduced by 20%.</li>\n<li>Mycosis daño reducido un 20%.</li>\n</ul>\n</li>\n<li><strong>Gharalis</strong>\n<ul>\n<li>Boiling Scream initial daño reducido un 10% and periodic daño reducido un 20%.</li>\n</ul>\n</li>\n<li><strong>Anara Chillwind</strong>\n<ul>\n<li>Health reduced by 20%.</li>\n<li>Lunar Cascade daño reducido un 20%.</li>\n<li>Starfall impact time increased by 0.5 seconds.</li>\n<li>Starfall now has a spell visual indicating its impact location.</li>\n<li>Starfall now grabs the targets location when the cast completes and not slightly after.</li>\n<li>Singularity periodic daño reducido un 20%.</li>\n</ul>\n</li>\n<li><strong>The Wild King</strong>\n<ul>\n<li>Dreamfall daño reducido un 10%.</li>\n<li>Fixed an issue that sometimes prevented the Wild King from casting Dreamfall or Convoke the Spirits.</li>\n</ul>\n</li>\n</ul>\n<p>We have a known issue affecting those who complete Hyjal Summit. The quest “The Wild King Must Die” is currently offering no rewards. We will get this bug fixed as quickly as possible next week. For players who complete the quest before it’s fixed, we’ll grant the rewards in a subsequent hotfix.</p>\n<p>As you can see, this round of changes is aimed primarily at smoothing out some difficulty and healing requirements around unavoidable raid damage and bringing the health of early and mid-tier bosses down to make the fight length more manageable on mana bars.</p>\n<p>As we said before, we want raids to both be approachable, but also for there to be some aspirational goals, particularly in the final few bosses in each raid. We’ll continue to keep an eye on everything in the days to come.</p>\n<p>Thank you very much for all of your feedback!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1"
-    },
-    {
-      "id": "blizz-31272255",
-      "postId": 31272255,
-      "topicId": 2446059,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-10T19:08:37.833Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "The WoW Forever Podcast: Episode 10 - Game Design and Development Philosophy",
-        "es": "The WoW Forever Podcast: Episode 10 - Game Design and Development Philosophy"
-      },
-      "summary": {
-        "en": "[Design Philosophy | Episode 10 - The WoW: Forever Podcast]...",
-        "es": "[Design Philosophy | Episode 10 - The WoW: Forever Podcast]..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><div class=\"youtube-onebox lazy-video-container\" data-video-id=\"7ZpIqLlEYKw\" data-video-title=\"Design Philosophy | Episode 10 - The WoW: Forever Podcast\" data-video-start-time=\"\" data-provider-name=\"youtube\">\n  <a href=\"https://www.youtube.com/watch?v=7ZpIqLlEYKw\" target=\"_blank\" class=\"video-thumbnail\" rel=\"noopener\">\n    <img class=\"youtube-thumbnail\" src=\"https://img.youtube.com/vi/7ZpIqLlEYKw/maxresdefault.jpg\" title=\"Design Philosophy | Episode 10 - The WoW: Forever Podcast\" width=\"833\" height=\"468\">\n  </a>\n</div>\n</div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><div class=\"youtube-onebox lazy-video-container\" data-video-id=\"7ZpIqLlEYKw\" data-video-title=\"Design Philosophy | Episode 10 - The WoW: Forever Podcast\" data-video-start-time=\"\" data-provider-name=\"youtube\">\n  <a href=\"https://www.youtube.com/watch?v=7ZpIqLlEYKw\" target=\"_blank\" class=\"video-thumbnail\" rel=\"noopener\">\n    <img class=\"youtube-thumbnail\" src=\"https://img.youtube.com/vi/7ZpIqLlEYKw/maxresdefault.jpg\" title=\"Design Philosophy | Episode 10 - The WoW: Forever Podcast\" width=\"833\" height=\"468\">\n  </a>\n</div>\n</div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-10-game-design-and-development-philosophy/2446059/1"
     }
   ],
   "blizzardNews": [
