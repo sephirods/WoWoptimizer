@@ -12767,5 +12767,131 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever raid item updates now live. All planned raid drops improved."
     }
+  },
+  "wh-384232": {
+    "es": {
+      "tldr": [
+        "Blizzard subirá el nivel de objeto del equipo JcJ épico a 68 (pecho y piernas a 70).",
+        "Armas de Rango 14 (Gran Mariscal/Señor de la Guerra) pasarán a ilvl 68 y redistribuirán stats a Aguante.",
+        "Cambios previstos para mañana y se confirmarán en el próximo hotfix."
+      ],
+      "seo_description": "Blizzard anuncia mejoras al equipo JcJ en WoW: Forever: ilvl 68/70 y cambios en armas de Rango 14."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard raising epic PvP armor to ilvl 68 (chest/legs to 70).",
+        "Rank 14 weapons set to ilvl 68 with stats shifted toward Stamina.",
+        "Changes expected tomorrow, confirmed in next hotfix update."
+      ],
+      "seo_description": "Blizzard buffs PvP gear in WoW: Forever: ilvl 68/70 adjustments and Rank 14 weapon stat redistribution."
+    }
+  },
+  "wh-384230": {
+    "es": {
+      "tldr": [
+        "Hotfix del 14 dic: Winter's Chill ahora escala con tiempo de lanzamiento de Frostbolt.",
+        "Corregido error en Pozos de Pena (Barrow Deeps) que impedía lanzar hechizos con dos buffs activos.",
+        "Reducido poder de melee de Underdusk Frenzies en Hyjal y mejoradas recompensas de banda modestamente."
+      ],
+      "seo_description": "Hotfixes del 14/12/2026: ajustes a Mago, corrección en Barrow Deeps, nerf a Hyjal y mejora de botín de banda."
+    },
+    "en": {
+      "tldr": [
+        "Dec 14 hotfix: Winter's Chill chance now scales with Frostbolt cast time.",
+        "Fixed Barrow Deeps Well of Sorrow spell-casting bug with Power Overwhelming and Clearcasting.",
+        "Hyjal Summit Underdusk Frenzies melee power reduced; raid gear rewards modestly improved."
+      ],
+      "seo_description": "Dec 14, 2026 hotfixes: Mage Winter's Chill scaling, Barrow Deeps fix, Hyjal nerf, and raid loot improvements."
+    }
+  },
+  "wh-384223": {
+    "es": {
+      "tldr": [
+        "Parche 1.60.1.71427 impide iniciar sesión en WoW: Forever tras actualizar.",
+        "Blizzard recomienda no cerrar sesión si aún estás dentro del juego.",
+        "Problema ya marcado como solucionado (FIXED)."
+      ],
+      "seo_description": "Jugadores no pueden entrar a WoW: Forever tras parche 1.60.1.71427; se aconseja no desconectarse."
+    },
+    "en": {
+      "tldr": [
+        "Patch 1.60.1.71427 prevents login to WoW: Forever after update.",
+        "Players currently logged in should not log out.",
+        "Issue marked as fixed."
+      ],
+      "seo_description": "Players unable to log into WoW: Forever after patch 1.60.1.71427; advised not to log out if still in game."
+    }
+  },
+  "wh-384219": {
+    "es": {
+      "tldr": [
+        "Encuesta sobre WoW: Midnight disponible en el launcher de Battle.net para jugadores seleccionados.",
+        "Aparece en la sección Destacado junto al paquete de celebración; puede requerir reinicios.",
+        "Blizzard pide no compartir el contenido de la encuesta."
+      ],
+      "seo_description": "Encuesta de Midnight en Battle.net launcher para jugadores elegidos; feedback confidencial."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Midnight survey now live in Battle.net launcher for selected players.",
+        "Found in Featured section near Celebration Bundle; may appear after restarts.",
+        "Participants asked not to share survey contents."
+      ],
+      "seo_description": "Midnight survey available for some players on Battle.net launcher; confidential feedback requested."
+    }
+  },
+  "wh-384222": {
+    "es": {
+      "tldr": [
+        "Ion Hazzikostas retrasa el parche 12.2 de Midnight ~2 semanas (estimado 16-17 feb).",
+        "Objetivo: pulir la experiencia y evitar problemas de calidad en parches recientes.",
+        "Se replantea la cadencia de parches cada 8 semanas para mayor flexibilidad."
+      ],
+      "seo_description": "Parche 12.2 de Midnight retrasado a mediados de febrero; Ion Hazzikostas prioriza calidad sobre cadencia rígida."
+    },
+    "en": {
+      "tldr": [
+        "Ion Hazzikostas delays Midnight Patch 12.2 by ~2 weeks (estimated Feb 16-17).",
+        "Extra time to ensure polished experience after recent quality issues.",
+        "Team re-evaluating rigid 8-week patch cadence for future flexibility."
+      ],
+      "seo_description": "Midnight Patch 12.2 delayed to mid-February; Ion Hazzikostas prioritizes quality over strict 8-week cadence."
+    }
+  },
+  "wh-384218": {
+    "es": {
+      "tldr": [
+        "Set de banda T3 Augmentation Evoker (Visage of the Dread Aspect): 2pc duplica daño del Duplicate.",
+        "4pc: chance de mejorar Azure Strike (+300% daño, extiende Duplicate 3s, máx 2 cargas).",
+        "Proc ~4 por minuto, no escala con Celeridad ni Duplicates extra; primera mecánica que extiende Duplicate sin Ebon Might."
+      ],
+      "seo_description": "Revisión del set T3 Augmentation Evoker en parche 12.2: bonificaciones 2pc/4pc centradas en Duplicate y Azure Strike."
+    },
+    "en": {
+      "tldr": [
+        "Augmentation Evoker Tier 3 (Visage of the Dread Aspect): 2pc doubles Duplicate damage.",
+        "4pc: chance to empower Azure Strike (+300% damage, extends Duplicate 3s, stacks 2).",
+        "~4 procs/min, no haste scaling or extra Duplicate scaling; first effect extending Duplicate without Ebon Might."
+      ],
+      "seo_description": "Patch 12.2 Augmentation Evoker tier set review: 2pc/4pc bonuses focus on Duplicate and Azure Strike empowerment."
+    }
+  },
+  "wh-384215": {
+    "es": {
+      "tldr": [
+        "El bonus de 2 piezas almacena el 25% del cura/daño efectivo de Choque Sagrado en un Orbe Vacío, liberándolo con Palabra de Gloria.",
+        "El bonus de 4 piezas hace que Faro de Virtud lance 2 Choques Sagrados al 100% de efectividad en el objetivo principal.",
+        "Existe un bug que permite superar el límite de almacenamiento del 33% de salud máxima."
+      ],
+      "seo_description": "Reseña del set de nivel de Paladín Sagrado para Midnight Temporada 3: bonus de 2 y 4 piezas, y un bug que rompe el límite de almacenamiento."
+    },
+    "en": {
+      "tldr": [
+        "2-set bonus stores 25% of effective Holy Shock healing/damage in a Void Orb, released on Word of Glory cast.",
+        "4-set bonus makes Beacon of Virtue cast 2 Holy Shocks at 100% effectiveness on primary target.",
+        "A bug currently allows exceeding the 33% max health storage cap."
+      ],
+      "seo_description": "Holy Paladin Tier Set review for Midnight Season 3: 2-set stores Holy Shock healing, 4-set enhances Beacon of Virtue, but bug allows cap exploit."
+    }
   }
 };
