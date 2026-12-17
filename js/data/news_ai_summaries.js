@@ -13703,5 +13703,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Hardcore WoW: Forever on PTR for early testing; report bugs via F6."
     }
+  },
+  "blizz-31361305": {
+    "es": {
+      "tldr": [
+        "Corrección al talento Enrage de Guerrero Furia: ahora otorga aumento de daño correcto al recibir golpe crítico.",
+        "Reducciones generales en La Barrow Deeps: salud de enemigos no jefes -15%, daño cuerpo a cuerpo -10%, y ajustes a múltiples criaturas y jefes.",
+        "Cambios de control de multitudes: Revenants de cristal inmunes a CC, Sabuesos hambrientos ya no pueden ser subyugados ni asustados."
+      ],
+      "seo_description": "Hotfixes de WoW Forever 16/12/2026: corrección a Guerrero Furia, nerfs en La Barrow Deeps y cambios de control de multitudes."
+    },
+    "en": {
+      "tldr": [
+        "Fixed Fury Warrior Enrage talent to grant correct damage increase when critically struck.",
+        "Broad nerfs in The Barrow Deeps: non-boss enemy health -15%, melee damage -10%, and multiple boss/creature adjustments.",
+        "Crowd control changes: Crystal Revenants immune to CC, Hungering Felhounds no longer subjugatable or fearable."
+      ],
+      "seo_description": "WoW Forever hotfixes Dec 16 2026: Fury Warrior Enrage fix, Barrow Deeps nerfs, and CC immunity changes."
+    }
+  },
+  "blizz-6592629": {
+    "es": {
+      "tldr": [
+        "Corrección al talento Enrage de Guerrero Furia: ahora otorga aumento de daño correcto al recibir golpe crítico.",
+        "Reducciones generales en La Barrow Deeps: salud de enemigos no jefes -15%, daño cuerpo a cuerpo -10%, y ajustes a múltiples criaturas y jefes.",
+        "Cambios de control de multitudes: Revenants de cristal inmunes a CC, Sabuesos hambrientos ya no pueden ser subyugados ni asustados."
+      ],
+      "seo_description": "Hotfixes de WoW Forever 16/12/2026: corrección a Guerrero Furia, nerfs en La Barrow Deeps y cambios de control de multitudes."
+    },
+    "en": {
+      "tldr": [
+        "Fixed Fury Warrior Enrage talent to grant correct damage increase when critically struck.",
+        "Broad nerfs in The Barrow Deeps: non-boss enemy health -15%, melee damage -10%, and multiple boss/creature adjustments.",
+        "Crowd control changes: Crystal Revenants immune to CC, Hungering Felhounds no longer subjugatable or fearable."
+      ],
+      "seo_description": "WoW Forever hotfixes Dec 16 2026: Fury Warrior Enrage fix, Barrow Deeps nerfs, and CC immunity changes."
+    }
   }
 };
