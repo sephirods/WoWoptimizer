@@ -13631,5 +13631,77 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Blizzard confirms UI bug showing false raid lockouts; raids have reset correctly, only visual issue."
     }
+  },
+  "wh-384273": {
+    "es": {
+      "tldr": [
+        "Salud del Rey Salvaje reducida un 60% en Hyjal Summit.",
+        "Enemigos y jefes de Barrow Deeps reciben grandes reducciones de salud y daño.",
+        "Corregido el talento Enfurecer del Guerrero Furia."
+      ],
+      "seo_description": "Nerfeos masivos a Barrow Deeps y Hyjal Summit: Rey Salvaje -60% salud, jefes y trash debilitados."
+    },
+    "en": {
+      "tldr": [
+        "Wild King health reduced by 60% in Hyjal Summit.",
+        "Barrow Deeps trash and bosses receive massive health and damage nerfs.",
+        "Fury Warrior Enrage talent fixed."
+      ],
+      "seo_description": "Massive nerfs to Barrow Deeps and Hyjal Summit: Wild King -60% health, bosses and trash weakened."
+    }
+  },
+  "wh-384272": {
+    "es": {
+      "tldr": [
+        "Los bloqueos de banda se reiniciaron correctamente pese a error en la IU.",
+        "El Buscador de grupos muestra incorrectamente bloqueos de la semana pasada.",
+        "Los jugadores pueden entrar a las bandas normalmente esta semana."
+      ],
+      "seo_description": "Blizzard confirma reinicio correcto de bloqueos de banda; error visual en Buscador de grupos."
+    },
+    "en": {
+      "tldr": [
+        "Raid lockouts reset correctly despite UI bug.",
+        "Group Finder incorrectly shows last week's lockouts.",
+        "Players can enter raids normally this week."
+      ],
+      "seo_description": "Blizzard confirms raid lockouts reset correctly; Group Finder UI shows false lockouts."
+    }
+  },
+  "wh-384265": {
+    "es": {
+      "tldr": [
+        "Liberados los 4 jefes finales de Barrow Deeps, revelando nuevos objetos.",
+        "Objetos únicos: Glaive Oscuro de Sonya, Cronómetro Invertido, Astucia del Amante.",
+        "Más objetos podrían aparecer conforme los jugadores obtengan botín."
+      ],
+      "seo_description": "Nuevos objetos de los jefes finales de Barrow Deeps: Glaive, Cronómetro y Cinturón únicos."
+    },
+    "en": {
+      "tldr": [
+        "Final four Barrow Deeps bosses released, revealing new items.",
+        "Unique items: Sonya's Darkened Glaive, Inverted Stopwatch, Lover's Guile.",
+        "More items may be discovered as players loot."
+      ],
+      "seo_description": "New items from Barrow Deeps final bosses: unique Glaive, Stopwatch, and Belt."
+    }
+  },
+  "wh-384268": {
+    "es": {
+      "tldr": [
+        "Hardcore WoW: Forever disponible para pruebas en el RPP.",
+        "Fase temprana de pruebas; el RPP puede desconectarse sin aviso.",
+        "Reportar errores con el reportero en juego (F6)."
+      ],
+      "seo_description": "Hardcore WoW: Forever en RPP para pruebas iniciales; reporta bugs con F6."
+    },
+    "en": {
+      "tldr": [
+        "Hardcore WoW: Forever now available for PTR testing.",
+        "Early testing phase; PTR may go offline without notice.",
+        "Report bugs using in-game issue reporter (F6)."
+      ],
+      "seo_description": "Hardcore WoW: Forever on PTR for early testing; report bugs via F6."
+    }
   }
 };
