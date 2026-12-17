@@ -13775,5 +13775,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Undocumented changes to Hyjal Summit final bosses: Crushing Brambles deadlier and unstunnable."
     }
+  },
+  "wh-384275": {
+    "es": {
+      "tldr": [
+        "El conjunto de nivel 12.2 \"Carga del Elegido del Buey\" potencia a Monje Caminante del Viento con daño de Vacío.",
+        "Bonus de 2 piezas: Patada de Viento Acelerado provoca explosión de Vacío en 10 m (100% extra al objetivo principal).",
+        "Bonus de 4 piezas: Puños de Furia tiene 35% de probabilidad de activar Patada de Viento Acelerado y aumenta 50% el daño de explosiones de Vacío."
+      ],
+      "seo_description": "Análisis del conjunto de armadura Monje Caminante del Viento parche 12.2: bonificaciones de Vacío, Patada de Viento Acelerado y Puños de Furia."
+    },
+    "en": {
+      "tldr": [
+        "Patch 12.2 \"Burden of the Ox's Chosen\" tier set empowers Windwalker Monk with Void damage.",
+        "2-piece bonus: Rushing Wind Kick triggers Void explosion within 10 yards (100% extra to primary target).",
+        "4-piece bonus: Fists of Fury has 35% chance to proc Rushing Wind Kick and increases Void explosion damage by 50%."
+      ],
+      "seo_description": "Windwalker Monk 12.2 tier set review: Void bonuses, Rushing Wind Kick explosions, and Fists of Fury procs."
+    }
   }
 };
