@@ -13487,5 +13487,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Brewmaster Monk 12.2 tier set review: Void Brand mechanics and passive gameplay analyzed."
     }
+  },
+  "blizz-24319210": {
+    "es": {
+      "tldr": [
+        "Modo Hardcore permanente: la muerte del personaje es irreversible y no hay resurrección posible.",
+        "Los personajes fallecidos se convierten en fantasmas para gestiones administrativas (hermandad, chat).",
+        "Lanzamiento el 5 de febrero a las 00:01 CET; opción de transferir el personaje muerto a otro conjunto de reglas."
+      ],
+      "seo_description": "WoW: Forever lanza modo Hardcore el 5 feb: muerte permanente, fantasmas y transferencia de personaje."
+    },
+    "en": {
+      "tldr": [
+        "Hardcore mode features permanent death: no resurrection via corpse run, spells, or class abilities.",
+        "Dead characters remain as ghosts for communication and guild leadership transfer.",
+        "Goes live February 4 at 3:00 pm PST; includes Hardcore Character Transfer to other rulesets."
+      ],
+      "seo_description": "WoW: Forever Hardcore launches Feb 4: permanent death, ghost state, and character transfer option."
+    }
+  },
+  "blizz-24315750": {
+    "es": {
+      "tldr": [
+        "Festival de Invierno del 15 dic al 2 ene con misiones en Orgrimmar y Forjaz y decoraciones en toda Azeroth.",
+        "Nuevos objetos: guirnalda ponible y chándal rojo/verde 'Grinch' comprados con copos de nieve encantados.",
+        "El 25 dic Gran Padre Invierno deja regalos bajo el árbol; misión diaria contra el Greench da montura."
+      ],
+      "seo_description": "Festival de Invierno en WoW: misiones, nuevos cosméticos, regalos del 25 dic y montura del Greench."
+    },
+    "en": {
+      "tldr": [
+        "Winter Veil runs Dec 15–Jan 2 with quests in Orgrimmar/Ironforge and decorations across Azeroth.",
+        "New wearable Winter Veil Wreath and Red-and-Greench Sweatsuit purchasable with Enchanted Snowflakes.",
+        "Greatfather Winter delivers gifts Dec 25; daily quest vs Greench rewards a festive mount."
+      ],
+      "seo_description": "Winter Veil event in WoW: quests, new cosmetics, Dec 25 gifts, and Greench mount reward."
+    }
+  },
+  "blizz-24317870": {
+    "es": {
+      "tldr": [
+        "Parche Eclipse (12.2) se retrasa a mediados de febrero (probable 16 feb) para mejorar calidad.",
+        "Originalmente previsto para finales de enero, ocho semanas tras 12.1.7.",
+        "Parte de la Saga del Alma-mundo; el equipo prioriza calidad sobre cadencia de 8 semanas."
+      ],
+      "seo_description": "Eclipse (12.2) se pospone a mediados de febrero; Blizzard busca mayor calidad en la Saga del Alma-mundo."
+    },
+    "en": {
+      "tldr": [
+        "Eclipse patch (12.2) delayed to mid-February (likely Feb 16) for extra polish.",
+        "Originally slated for late January, eight weeks after 12.1.7.",
+        "Part of Worldsoul Saga; team prioritizes quality over the eight-week cadence."
+      ],
+      "seo_description": "Eclipse (12.2) pushed to mid-February; Blizzard focuses on quality for Worldsoul Saga."
+    }
+  },
+  "wh-384267": {
+    "es": {
+      "tldr": [
+        "Nueva bolsa de 22 ranuras 'Big Bauble Bag' disponible en WoW: Forever tras hotfix reciente.",
+        "Se obtiene completando 'The Wild King Must Die' (derrotar al 13º jefe de Hyjal Summit).",
+        "Si ya completaste la misión, la bolsa está en el vendedor 'Lost and Found' en Bahía del Botín."
+      ],
+      "seo_description": "WoW: Forever añade bolsa de 22 ranuras 'Big Bauble Bag' tras derrotar al Rey Salvaje en Hyjal."
+    },
+    "en": {
+      "tldr": [
+        "New 22-slot 'Big Bauble Bag' now obtainable in WoW: Forever via recent hotfix.",
+        "Earned by completing 'The Wild King Must Die' quest (defeat 13th boss of Hyjal Summit).",
+        "If quest already done, bag available at Lost and Found vendor in Booty Bay."
+      ],
+      "seo_description": "WoW: Forever adds 22-slot Big Bauble Bag from Wild King kill in Hyjal Summit."
+    }
+  },
+  "wh-384266": {
+    "es": {
+      "tldr": [
+        "Blizzard sufre ataque DDoS el 16 dic afectando a Midnight y WoW: Forever (segundo día consecutivo).",
+        "BlizzardCS confirma el ataque y estima una hora para mitigarlo.",
+        "Jugadores pueden experimentar latencia y desconexiones hasta que se resuelva."
+      ],
+      "seo_description": "Ataque DDoS a Blizzard el 16 dic impacta Midnight y WoW: Forever; se esperan problemas de conexión."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard hit by DDoS attack on Dec 16 affecting Midnight and WoW: Forever (second consecutive day).",
+        "BlizzardCS confirms attack and estimates about an hour to mitigate.",
+        "Players may experience latency and disconnects until resolved."
+      ],
+      "seo_description": "DDoS attack on Blizzard Dec 16 impacts Midnight and WoW: Forever; connection issues expected."
+    }
+  },
+  "wh-384228": {
+    "es": {
+      "tldr": [
+        "Viviendas de jugadores ganan 3 niveles (13, 14, 15) en parche 12.2, subiendo presupuesto de decoración a ~8000.",
+        "Nivel 13: 'Expanded Hearthlight Armillary' añade 4 estados de ánimo; nivel 14 aumenta presupuestos (+10 habitaciones, +500 decoración).",
+        "Nivel 15: 'Additional Treasures from Distant Lands' y presupuesto de habitaciones 177."
+      ],
+      "seo_description": "Parche 12.2 añade 3 niveles a viviendas: más presupuesto decoración, nuevos estados de ánimo y tesoros."
+    },
+    "en": {
+      "tldr": [
+        "Player Housing gains 3 new levels (13, 14, 15) in patch 12.2, raising decor budget to nearly 8,000.",
+        "Level 13 adds Expanded Hearthlight Armillary with 4 new moods; level 14 boosts room (+10) and decor (+500) budgets.",
+        "Level 15 brings Additional Treasures from Distant Lands and room budget 177."
+      ],
+      "seo_description": "Patch 12.2 adds three Player Housing levels: higher decor budget, new armillary moods, and treasure rewards."
+    }
   }
 };
