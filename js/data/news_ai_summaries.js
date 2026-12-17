@@ -13793,5 +13793,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Windwalker Monk 12.2 tier set review: Void bonuses, Rushing Wind Kick explosions, and Fists of Fury procs."
     }
+  },
+  "blizz-24315651": {
+    "es": {
+      "tldr": [
+        "La temporada 2 de Midnight termina pronto: completa objetivos pendientes antes del inicio de la temporada 3.",
+        "Proezas de fuerza disponibles: Aventajado (heroico) e Innovador (mítico) por derrotar a Ula'tek en el Abismo Venenoso.",
+        "Última oportunidad para conseguir trofeos de hogar (Argénteo y Reluciente) que caen al derrotar a Ula'tek en banda."
+      ],
+      "seo_description": "Completa logros de temporada 2 de WoW Midnight antes del fin: proezas Ula'tek y trofeos de hogar."
+    },
+    "en": {
+      "tldr": [
+        "Season 2 of Midnight ending soon: finish remaining goals before Season 3 begins.",
+        "Feats of Strength available: Ahead of the Curve (Heroic) and Cutting Edge (Mythic) for defeating Ula'tek in Venomous Abyss.",
+        "Last chance to earn Housing decor trophies (Argent and Gleaming) dropping from Ula'tek raid kills."
+      ],
+      "seo_description": "Complete WoW Midnight Season 2 achievements before they're gone: Ula'tek feats and housing trophies."
+    }
+  },
+  "blizz-24315650": {
+    "es": {
+      "tldr": [
+        "Rebajas navideñas hasta el 5 de enero: World of Warcraft: Midnight con 50% de descuento en todas sus ediciones.",
+        "Servicios del juego (subida de nivel 80, cambio de nombre/raza/facción) con hasta 33% de descuento.",
+        "Descuentos en monturas, mascotas, transfiguraciones, juguetes y paquetes; decoración de hogares no incluida."
+      ],
+      "seo_description": "Rebajas navideñas WoW: 50% en Midnight, 33% en servicios, descuentos en monturas y mascotas hasta el 5 enero."
+    },
+    "en": {
+      "tldr": [
+        "Holiday sale through January 5: World of Warcraft: Midnight 50% off all editions.",
+        "Game services (Level 80 Boost, name/race/faction changes) up to 33% off.",
+        "Discounts on mounts, pets, transmogs, toys, and bundles; Housing decor not on sale."
+      ],
+      "seo_description": "WoW Holiday Sale: 50% off Midnight, 33% off services, discounts on mounts/pets until Jan 5."
+    }
+  },
+  "wh-384283": {
+    "es": {
+      "tldr": [
+        "Nuevo lote \"Crea tu lote\" en la tienda del juego por $40 USD: elige 4 de 9 monturas/mascotas retiradas.",
+        "Incluye monturas de suscripción anual (Gargantuan Grrloc, Ginormous Grrloc, Telix, Gleaming Moonbeast) y de tienda (Winged Guardian, Grinning Reaver, Warforged Nightmare).",
+        "Mascotas: Nibbles (Coleccionista Legion) y Guardian Cub; muchas ya no disponibles en tienda Battle.net."
+      ],
+      "seo_description": "Bundle 'Crea tu lote' WoW: 4 monturas/mascotas retiradas por $40, incluye Grrloc, Telix, Moonbeast y más."
+    },
+    "en": {
+      "tldr": [
+        "New \"Build-a-Bundle\" in-game shop for $40 USD: pick 4 of 9 previously removed mounts/pets.",
+        "Includes former 12-month sub mounts (Gargantuan Grrloc, Ginormous Grrloc, Telix, Gleaming Moonbeast) and shop mounts (Winged Guardian, Grinning Reaver, Warforged Nightmare).",
+        "Pets: Nibbles (Legion CE) and Guardian Cub; many no longer in Battle.net Shop."
+      ],
+      "seo_description": "WoW Build-a-Bundle: 4 removed mounts/pets for $40, includes Grrloc, Telix, Moonbeast, more."
+    }
+  },
+  "wh-384282": {
+    "es": {
+      "tldr": [
+        "Rebajas navideñas en la tienda Battle.net: World of Warcraft: Midnight 50% de descuento en todas las versiones.",
+        "Descuentos de hasta 50% en paquetes, monturas, transfiguraciones, mascotas, juguetes y servicios del juego.",
+        "La decoración de hogares no tiene descuento en esta oferta."
+      ],
+      "seo_description": "Oferta navideña Battle.net: Midnight 50% off, hasta 50% en monturas, mascotas, servicios y más; decoración hogares excluida."
+    },
+    "en": {
+      "tldr": [
+        "Holiday sale on Battle.net Shop: World of Warcraft: Midnight 50% off all versions.",
+        "Up to 50% off bundles, mounts, transmogs, pets, toys, and in-game services.",
+        "Housing decor not discounted in this sale."
+      ],
+      "seo_description": "Battle.net Holiday Sale: Midnight 50% off, up to 50% off mounts, pets, services; housing decor excluded."
+    }
+  },
+  "wh-384281": {
+    "es": {
+      "tldr": [
+        "Blizzard publica un video destacando profesiones y funciones de hogueras en WoW: Forever.",
+        "El video ofrece una visión general del sistema de acampada y sus mecánicas.",
+        "Centrado en las novedades de profesiones y la interacción con hogueras."
+      ],
+      "seo_description": "Blizzard lanza video sobre profesiones y hogueras en WoW: Forever, muestra sistema de acampada."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard releases new video highlighting professions and campfire features in WoW: Forever.",
+        "Video provides an overview of the camping system and its mechanics.",
+        "Focuses on profession updates and campfire interactions."
+      ],
+      "seo_description": "Blizzard video showcases professions and campfires in WoW: Forever, camping system overview."
+    }
+  },
+  "wh-384280": {
+    "es": {
+      "tldr": [
+        "La temporada 3 de Midnight se acerca: logros y recompensas de la temporada 2 serán eliminados pronto.",
+        "Proezas de fuerza: Aventajado (heroico) e Innovador (mítico) por derrotar a Ula'tek en Abismo Venenoso.",
+        "Trofeos de hogar (Argénteo y Reluciente) de la temporada 2 dejarán de estar disponibles."
+      ],
+      "seo_description": "Wowhead: Temporada 2 Midnight termina pronto, proezas Ula'tek y trofeos hogar dejarán de estar disponibles."
+    },
+    "en": {
+      "tldr": [
+        "Midnight Season 3 approaching: Season 2 achievements and rewards being removed soon.",
+        "Feats of Strength: Ahead of the Curve (Heroic) and Cutting Edge (Mythic) for defeating Ula'tek in Venomous Abyss.",
+        "Season 2 Housing decor trophies (Argent and Gleaming) will no longer be obtainable."
+      ],
+      "seo_description": "Wowhead: Midnight Season 2 ending soon, Ula'tek feats and housing trophies becoming unavailable."
+    }
   }
 };
