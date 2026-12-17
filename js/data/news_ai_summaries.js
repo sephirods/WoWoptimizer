@@ -13379,5 +13379,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever: Hyjal and Barrow Deeps raid adjustments after overtuning; more changes coming in January podcast."
     }
+  },
+  "blizz-31347239": {
+    "es": {
+      "tldr": [
+        "Hyjal Summit y Barrow Deeps reconocidos como demasiado difíciles y costosos en consumibles.",
+        "La dificultad de lanzamiento se sobreajustó intencionalmente; se reducirá para mejorar la accesibilidad.",
+        "Más detalles sobre filosofía de diseño y consumibles se discutirán en el podcast WoW: Forever en enero."
+      ],
+      "seo_description": "Blizzard reconoce el sobreajuste de bandas en WoW: Forever, planea ajustes y debate en podcast."
+    },
+    "en": {
+      "tldr": [
+        "Hyjal Summit and Barrow Deeps acknowledged as too difficult and consumable-expensive.",
+        "Launch difficulty intentionally overtuned; reductions coming to improve approachability.",
+        "Further design philosophy and consumable paradigm details to be discussed on WoW: Forever Podcast in January."
+      ],
+      "seo_description": "Blizzard acknowledges raid overtuning in WoW: Forever, plans adjustments and podcast discussion."
+    }
+  },
+  "blizz-31345653": {
+    "es": {
+      "tldr": [
+        "Ya está disponible el PTR de WoW Forever 1.60.2 para probar contenido futuro.",
+        "Instalación mediante el lanzador de Battle.net seleccionando la versión PTR.",
+        "Más detalles del parche se anunciarán próximamente."
+      ],
+      "seo_description": "WoW Forever 1.60.2 PTR lanzado; instálalo vía Battle.net para probar el nuevo contenido."
+    },
+    "en": {
+      "tldr": [
+        "WoW Forever 1.60.2 PTR now available for testing upcoming content.",
+        "Install PTR client via Battle.net launcher by selecting PTR version.",
+        "Further patch details to be announced soon."
+      ],
+      "seo_description": "WoW Forever 1.60.2 PTR launched; install via Battle.net to test upcoming content."
+    }
+  },
+  "blizz-31344853": {
+    "es": {
+      "tldr": [
+        "Runas del Omnium Folio mejoradas un 200%; Runa de Potenciación aumentada al 50%.",
+        "Error de reinicio de reputación Nocturnos corregido; reputación restaurada a Exaltado.",
+        "Vida extra en Talebound otorga 4 pociones; exploit de sacerdotes en Darkhaven solucionado."
+      ],
+      "seo_description": "Parches Midnight: Omnium Folio mejorado, reputación Nocturnos arreglada, pociones en Talebound."
+    },
+    "en": {
+      "tldr": [
+        "Omnium Folio runes buffed 200%; Rune of Empowerment increased to 50%.",
+        "Nightfallen reputation reset bug fixed; affected players restored to Exalted.",
+        "Talebound extra life now grants 4 potions; Darkhaven priest exploit resolved."
+      ],
+      "seo_description": "Midnight hotfixes: Omnium Folio buffed, Nightfallen rep fixed, Talebound potions added."
+    }
+  },
+  "blizz-31344356": {
+    "es": {
+      "tldr": [
+        "Evento de prueba 'Radiant Screams' el 16 dic a las 11:00 PST con desarrolladores.",
+        "Sellad Heridas Radiantes en la Bóveda del Manto para aliviar el dolor de Azeroth.",
+        "Requiere PTR Midnight 12.2.0, copiar personaje y completar Capítulo 1 de Eclipse."
+      ],
+      "seo_description": "Únete a devs de WoW el 16 dic para probar Radiant Screams en el PTR de Midnight: Eclipse."
+    },
+    "en": {
+      "tldr": [
+        "Radiant Screams playtest event Dec 16 at 11:00 PST with WoW developers.",
+        "Seal Radiant Wounds in Mantle Vault to cease Azeroth's pain.",
+        "Requires Midnight 12.2.0 PTR, character copy, and Chapter 1 completion."
+      ],
+      "seo_description": "Join WoW devs Dec 16 to playtest Radiant Screams in Midnight: Eclipse PTR."
+    }
+  },
+  "blizz-31343771": {
+    "es": {
+      "tldr": [
+        "Paladín: Golpe Sagrado y Destello de Luz curan el doble; Juramento de Luz rediseñado.",
+        "Sacerdote: Protección de Almas reduce maná 60%; Penitencia cura el doble.",
+        "Guerrero: ajustes JcJ; Vigilia de Luz reduce coste de maná 20%."
+      ],
+      "seo_description": "Parches WoW Forever mejoran curación de Paladín y Sacerdote, ajustan Guerrero JcJ."
+    },
+    "en": {
+      "tldr": [
+        "Paladin Holy Shock and Flash of Light healing doubled; Oath of Light reworked.",
+        "Priest Soul Warding mana discount increased to 60%; Penance healing doubled.",
+        "Warrior PvP adjustments included; Light's Vigil mana cost reduced 20%."
+      ],
+      "seo_description": "WoW Forever hotfixes buff Paladin and Priest healing, adjust Warrior PvP."
+    }
+  },
+  "wh-384234": {
+    "es": {
+      "tldr": [
+        "2 piezas: Patada de Oscuridad aplica Marca de Vacío (Daño de Sombra por tiempo).",
+        "4 piezas: Palma del Tigre puede reiniciar Patada de Oscuridad y detonar Marcas.",
+        "Bonificaciones pasivas; daño escala con Patada de Oscuridad, favorece talentos como Patada Mejorada."
+      ],
+      "seo_description": "Análisis del set de nivel 12.2 del Monje Maestro Cervecero: Marcas de Vacío y jugabilidad pasiva."
+    },
+    "en": {
+      "tldr": [
+        "2-piece: Blackout Kick applies Void Brand dealing shadow DoT.",
+        "4-piece: Tiger Palm can reset Blackout Kick cooldown and detonate Void Brands.",
+        "Set bonuses are passive; damage scales with Blackout Kick, favoring talents like Improved Blackout Kick."
+      ],
+      "seo_description": "Brewmaster Monk 12.2 tier set review: Void Brand mechanics and passive gameplay analyzed."
+    }
   }
 };
