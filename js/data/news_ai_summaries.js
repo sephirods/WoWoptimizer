@@ -13109,5 +13109,275 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever 1.60.2 PTR live: install via Battle.net, test upcoming content, more details coming soon."
     }
+  },
+  "wh-384264": {
+    "es": {
+      "tldr": [
+        "Lanzamiento global del modo Incondicional (Hardcore) el 4 de febrero a las 23:00 GMT",
+        "Muerte permanente: sin resurrección, ni hechizos de clase (Reencarnación, Piedra de alma)",
+        "Personajes muertos se convierten en fantasmas; opción de transferencia de personaje Incondicional"
+      ],
+      "seo_description": "WoW: Forever Hardcore se lanza el 4 feb. Muerte permanente, sin resucitar, fantasmas para gestión y transferencia de personaje."
+    },
+    "en": {
+      "tldr": [
+        "Global Hardcore Ruleset launch on February 4th at 23:00 GMT",
+        "Permanent death: no corpse runs, no class resurrections (Reincarnation, Soulstone)",
+        "Dead characters become ghosts for communication; Hardcore Character Transfer service available"
+      ],
+      "seo_description": "WoW: Forever Hardcore launches Feb 4. Permanent death, no rezzes, ghosts for logistics, character transfer option."
+    }
+  },
+  "wh-384263": {
+    "es": {
+      "tldr": [
+        "12 nuevos logros de Legado exclusivos del modo Incondicional",
+        "7 logros por subir de nivel y sobrevivir (ej. 'Solo un bocado', 'Todavía en pie')",
+        "5 logros requieren derrotar jefes en solitario antes de nivel específico (Rey Bangalash <40, Señor Supremo Kilgar <46)"
+      ],
+      "seo_description": "12 logros de Legado Incondicional en WoW: Forever. 7 por supervivencia, 5 jefes en solitario con límite de nivel. Puntos transferibles."
+    },
+    "en": {
+      "tldr": [
+        "12 new Hardcore-exclusive Legacy achievements",
+        "7 achievements for leveling/survival (e.g., 'Just a Taste', 'Still Standing')",
+        "5 require solo killing bosses before level caps (King Bangalash <40, Overlord Kilgar <46)"
+      ],
+      "seo_description": "12 Hardcore Legacy achievements in WoW: Forever. 7 for survival, 5 solo boss kills with level caps. Points transfer to other rulesets."
+    }
+  },
+  "wh-384259": {
+    "es": {
+      "tldr": [
+        "Conjunto de banda T3 Monje Tejedor de niebla: 'Carga del Elegido del Buey'",
+        "2 piezas: Pulso Zen hace que Don de Sheilun y Vivificar apliquen Capullo de Vacío (absorbe 4000% PdH)",
+        "4 piezas: Pulso Zen reduce CD de Té de Enfoque de Trueno 5s; Capullo de Vacío estalla curando 5 aliados (1200% PdH)"
+      ],
+      "seo_description": "Análisis del set T3 Monje Tejedor de niebla parche 12.2: Capullo de Vacío en 2p, estalla curando en 4p. Poderoso y complejo."
+    },
+    "en": {
+      "tldr": [
+        "Mistweaver Monk T3 set 'Burden of the Ox's Chosen' reviewed",
+        "2pc: Zen Pulse makes Sheilun's Gift/Vivify apply Void Cocoon (absorbs 4000% SP)",
+        "4pc: Zen Pulse reduces Thunder Focus Tea CD by 5s; Void Cocoon bursts healing 5 allies (1200% SP)"
+      ],
+      "seo_description": "Mistweaver Monk T3 set patch 12.2 analysis: Void Cocoon on 2pc, bursts healing on 4pc. Strong and complex interactions."
+    }
+  },
+  "wh-384257": {
+    "es": {
+      "tldr": [
+        "Conjunto de banda Cazador de demonios Venganza: 'Danza de las Shivarra'",
+        "2 piezas: Sello de Llama y Bomba de Almas crean explosión de Vacío extra (300% PdA), sin interacciones destacadas",
+        "4 piezas: Aura de Inmolación se enciende segunda vez como Vacío (100% dmg Sombra), Fragilidad aumenta daño 4% a afligidos"
+      ],
+      "seo_description": "Set T3 Venganza DH parche 12.2: 2p decepcionante, 4p duplica Inmolación como Sombra y sinergiza con talentos y Fragilidad."
+    },
+    "en": {
+      "tldr": [
+        "Vengeance DH T3 set 'Dance of the Shivarra' reviewed",
+        "2pc: Sigil of Flame/Spirit Bomb create extra Void explosion (300% AP), no notable interactions",
+        "4pc: Immolation Aura ignites second time as Void (100% Shadow dmg), Frailty increases damage to afflicted by 4%"
+      ],
+      "seo_description": "Vengeance DH T3 set patch 12.2: 2pc underwhelming, 4pc doubles Immolation Aura as Shadow, synergizes with talents and Frailty."
+    }
+  },
+  "wh-384256": {
+    "es": {
+      "tldr": [
+        "Blizzard admite problema de consumibles en bandas de WoW: Forever (Cima Hyjal, Sima de Barrow)",
+        "Casi todos los encuentros recibirán 'reducciones impactantes' de salud y daño",
+        "Filosofía: sobreajustar al lanzamiento para luego reducir dificultad; sin pruebas públicas para mantener sorpresa"
+      ],
+      "seo_description": "Blizzard nerfea bandas de WoW: Forever por uso excesivo de consumibles. Reducciones de salud/daño en casi todos los jefes."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard acknowledges consumable issue in WoW: Forever raids (Hyjal Summit, Barrow Deeps)",
+        "Almost every encounter will receive 'impactful reductions' to health and damage",
+        "Philosophy: overtune at launch then reduce difficulty; no public testing to preserve surprise"
+      ],
+      "seo_description": "Blizzard nerfs WoW: Forever raids due to excessive consumable use. Health/damage reductions coming to nearly all encounters."
+    }
+  },
+  "wh-384255": {
+    "es": {
+      "tldr": [
+        "Más de 250 objetos mejorados en parches urgentes: equipo JcJ, de banda y anillos de reputación de Sima de Barrow",
+        "Aumentos de nivel de objeto y stats (ej. Togas de Manáfago ilvl 65→72, Intelecto 15→16)",
+        "Incluye piezas de banda JcE, anillos de reputación, conjuntos JcJ y armas"
+      ],
+      "seo_description": "250+ objetos buffeados en WoW: Forever: JcJ, banda, anillos Sima de Barrow. Subidas de ilvl y stats detalladas."
+    },
+    "en": {
+      "tldr": [
+        "Over 250 items buffed in hotfixes: PvP gear, Tier gear, Barrow Deeps reputation rings",
+        "Item level and stat increases (e.g., Manaflare Robes ilvl 65→72, Intellect 15→16)",
+        "Includes PvE tier pieces, reputation rings, PvP set pieces, and weapons"
+      ],
+      "seo_description": "250+ items buffed in WoW: Forever hotfixes: PvP, Tier, Barrow Deeps rings. Detailed ilvl and stat upgrades listed."
+    }
+  },
+  "wh-384253": {
+    "es": {
+      "tldr": [
+        "El PTR Eterno ya está disponible para pruebas",
+        "Modelos SD de Celestiales y formas de Druida filtrados (Oso, Lechuza, Felino, Viaje)",
+        "Nuevos tótems de Chamán también revelados"
+      ],
+      "seo_description": "El PTR Eterno revela modelos SD de Celestiales, formas de Druida (Oso, Lechuza, Felino, Viaje) y nuevos tótems de Chamán."
+    },
+    "en": {
+      "tldr": [
+        "Forever PTR now available for testing",
+        "Skyborne SD models and Druid forms datamined (Bear, Moonkin, Cat, Travel)",
+        "New Shaman totems also revealed"
+      ],
+      "seo_description": "Forever PTR reveals Skyborne SD models, Druid forms (Bear, Moonkin, Cat, Travel), and new Shaman totems."
+    }
+  },
+  "wh-384252": {
+    "es": {
+      "tldr": [
+        "Correcciones del 15 dic: Montura Cuento Sombrío no usable en interiores",
+        "Runas del Folio Omnium +200% daño/curación, Runa de Potenciación al 50%",
+        "Reputación Nocturnos restaurada a Exaltado; nuevos Nocturnos la obtienen automáticamente"
+      ],
+      "seo_description": "Hotfixes 15 dic: Cuento Sombrío prohibido en interiores, runas Omnium +200%, Potenciación 50%, reputación Nocturnos arreglada."
+    },
+    "en": {
+      "tldr": [
+        "Dec 15 hotfixes: Shadowbound Storybook mount banned indoors",
+        "Omnium Folio runes +200% damage/healing, Rune of Empowerment to 50%",
+        "Nightfallen reputation fixed to Exalted; new Nightborne auto-granted Exalted"
+      ],
+      "seo_description": "Dec 15 hotfixes: Talebound mount indoor ban, Omnium Folio runes +200%, Rune of Empowerment 50%, Nightfallen rep fixed."
+    }
+  },
+  "wh-384251": {
+    "es": {
+      "tldr": [
+        "Evento 'Juega con los Azules' el 16 dic a las 11:00 PST en el PTR 12.2",
+        "Prueba la nueva característica Gritos Radiantes en Midnight: Eclipse",
+        "Sella Heridas Radiantes en la Bóveda del Manto para aliviar el dolor de Azeroth"
+      ],
+      "seo_description": "Únete a los devs el 16 dic en el PTR 12.2 para probar Gritos Radiantes, sella heridas en la Bóveda del Manto para Midnight: Eclipse."
+    },
+    "en": {
+      "tldr": [
+        "Play with the Blues event Dec 16 at 11:00 PST on 12.2 PTR",
+        "Test new Radiant Screams feature in Midnight: Eclipse",
+        "Seal Radiant Wounds in Mantle Vault to cease Azeroth's pain"
+      ],
+      "seo_description": "Join WoW devs Dec 16 on 12.2 PTR to playtest Radiant Screams, seal wounds in Mantle Vault for Midnight: Eclipse."
+    }
+  },
+  "wh-384250": {
+    "es": {
+      "tldr": [
+        "Nuevo modo Escaparate de Vivienda en el PTR 12.2: navega y envía hogares",
+        "Mejoras de interfaz, comodidades de decoración y nuevos empeños",
+        "Ajustes de clases y nuevos reactivos de recolección anunciados"
+      ],
+      "seo_description": "PTR 12.2 añade Escaparate de Vivienda, mejoras de interfaz, ajustes de clases y nuevos reactivos de recolección para Midnight: Eclipse."
+    },
+    "en": {
+      "tldr": [
+        "New Housing Showcase mode on 12.2 PTR: browse and submit homes",
+        "Interface improvements, decor conveniences, and new endeavors",
+        "Class tuning and new gathering reagents announced"
+      ],
+      "seo_description": "12.2 PTR adds Housing Showcase, interface upgrades, class tuning, and new gathering reagents for Midnight: Eclipse."
+    }
+  },
+  "wh-384248": {
+    "es": {
+      "tldr": [
+        "Reducción de salud y daño en bandas Ciénaga de Barrow y Cumbre Hyjal",
+        "Paladín Sagrado: Choque Sagrado +100%, Votos de Luz mejorados, costes de maná reducidos",
+        "Sacerdote Disciplina: Protección de Almas ahora 60% descuento de maná en Palabra de Poder: Escudo"
+      ],
+      "seo_description": "Hotfixes 15 dic: nerfs a Ciénaga de Barrow y Cumbre Hyjal; grandes mejoras a Paladín Sagrado y Sacerdote Disciplina."
+    },
+    "en": {
+      "tldr": [
+        "Health and damage nerfs to Barrow Deeps and Hyjal Summit raids",
+        "Holy Paladin buffs: Holy Shock +100%, Oath of Light improved, mana costs reduced",
+        "Discipline Priest: Soul Warding now 60% mana discount on Power Word: Shield"
+      ],
+      "seo_description": "Dec 15 hotfixes nerf Barrow Deeps/Hyjal Summit raids; major Holy Paladin and Discipline Priest buffs."
+    }
+  },
+  "blizz-31357638": {
+    "es": {
+      "tldr": [
+        "Conjunto de reglas Hardcore habilitado en el PTR de WoW Eterno para pruebas iniciales",
+        "Fase temprana: el PTR puede desconectarse sin previo aviso",
+        "Reporta errores con el reportero en juego (F6 sobre NPC/objeto/hechizo)"
+      ],
+      "seo_description": "Modo Hardcore llega al PTR de WoW Eterno para pruebas tempranas; reporta fallos con F6 ya que el reino puede caerse."
+    },
+    "en": {
+      "tldr": [
+        "Hardcore ruleset enabled on WoW Forever PTR for initial testing",
+        "Early testing phase: PTR may go offline without notice",
+        "Report issues via in-game reporter (F6 over NPC/item/spell)"
+      ],
+      "seo_description": "Hardcore mode arrives on WoW Forever PTR for early testing; report issues via F6 as realm may go offline."
+    }
+  },
+  "wh-384233": {
+    "es": {
+      "tldr": [
+        "Nuevo set de nivel \"Alas del Alba\" para Sacerdote Sombra en parche 12.2",
+        "2 piezas: Explosión Mental invoca Apariciones de Vacío y reduce CD 1.5s",
+        "4 piezas: Explosión Mental aplica Desgarro de Vacío (+6% daño) y cambia estilo de juego"
+      ],
+      "seo_description": "Set de nivel Sacerdote Sombra 12.2: bonificaciones 2/4 piezas, cambios a Explosión Mental y sinergias de talentos en Midnight Season 3."
+    },
+    "en": {
+      "tldr": [
+        "New \"Wings of Dawn\" tier set for Shadow Priest in Patch 12.2",
+        "2-piece: Mind Blast summons Void Apparitions and reduces CD by 1.5s",
+        "4-piece: Mind Blast applies Void Tear (+6% damage) and transforms playstyle"
+      ],
+      "seo_description": "Shadow Priest Tier Set 12.2: 2/4-piece bonuses, Mind Blast changes, and talent synergies in Midnight Season 3."
+    }
+  },
+  "blizz-6592147": {
+    "es": {
+      "tldr": [
+        "Reglas Hardcore habilitadas en PTR de WoW Forever para pruebas iniciales",
+        "Estado temprano: PTR puede desconectarse sin aviso previo",
+        "Reportar errores con F6 sobre NPCs, criaturas, objetos o hechizos"
+      ],
+      "seo_description": "PTR 1.60.2 WoW Forever: Hardcore activado para pruebas, estado temprano y cómo reportar errores con F6."
+    },
+    "en": {
+      "tldr": [
+        "Hardcore ruleset enabled on WoW Forever PTR for initial testing",
+        "Early state: PTR may go offline without notice",
+        "Report bugs with F6 while hovering NPCs, creatures, items, or spells"
+      ],
+      "seo_description": "PTR 1.60.2 WoW Forever: Hardcore enabled for testing, early state, and how to report bugs with F6."
+    }
+  },
+  "blizz-6589544": {
+    "es": {
+      "tldr": [
+        "Hyjal Summit y Barrow Deeps demasiado difíciles y costosos en consumibles",
+        "Blizzard reconoce que dificultad de lanzamiento falló el objetivo",
+        "Ajustes adicionales planeados; detalles en podcast WoW: Forever en enero"
+      ],
+      "seo_description": "WoW Forever: ajustes a bandas Hyjal y Barrow Deeps tras dificultad excesiva; más cambios en podcast enero."
+    },
+    "en": {
+      "tldr": [
+        "Hyjal Summit and Barrow Deeps too difficult and consumable-expensive",
+        "Blizzard admits launch difficulty missed the mark",
+        "Further adjustments planned; details on WoW: Forever podcast in January"
+      ],
+      "seo_description": "WoW Forever: Hyjal and Barrow Deeps raid adjustments after overtuning; more changes coming in January podcast."
+    }
   }
 };
