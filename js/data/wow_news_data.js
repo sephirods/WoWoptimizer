@@ -2,6 +2,34 @@
 window.WOW_NEWS_DATABASE = {
   "blueTracker": [
     {
+      "id": "blizz-31359721",
+      "postId": 31359721,
+      "topicId": 2452040,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-16T23:49:15.699Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Weekly Raid lockout hasn't reset yet",
+        "es": "Weekly Banda lockout hasn't reset yet"
+      },
+      "summary": {
+        "en": "Confirming that we’ve been tracking a bug where some players are seeing lockout indicators in the Group Finder UI for raids they completed last week. \nFor every player we’ve checke...",
+        "es": "Confirming that we’ve been tracking a bug where some players are seeing lockout indicators in the Group Finder UI for Bandas they completed last week. \nFor every player we’ve check..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Confirming that we’ve been tracking a bug where some players are seeing lockout indicators in the Group Finder UI for raids they completed last week.</p>\n<p>For every player we’ve checked into, we see those raids do in fact appear to be reset, and we believe the bug is just with the UI and you should be able to enter the instance this week and find that the instance has been correctly reset.</p>\n<p>Thank you for your reports!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Confirming that we’ve been tracking a bug where some players are seeing lockout indicators in the Group Finder UI for raids they completed last week.</p>\n<p>For every player we’ve checked into, we see those raids do in fact appear to be reset, and we believe the bug is just with the UI and you should be able to enter the instance this week and find that the instance has been correctly reset.</p>\n<p>Thank you for your reports!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/weekly-raid-lockout-hasnt-reset-yet/2452040/25"
+    },
+    {
       "id": "blizz-31357638",
       "postId": 31357638,
       "topicId": 2453136,
@@ -196,34 +224,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-midnight-season-3-dungeon-testing-december-15th/2451637/1"
-    },
-    {
-      "id": "blizz-31332354",
-      "postId": 31332354,
-      "topicId": 2450860,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-15T03:21:30.247Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Is PvP Gear going to be updated as well?",
-        "es": "Is PvP Gear going to be updated as well?"
-      },
-      "summary": {
-        "en": "Yes. We’ve been working on updates to PvP items. The summary of that work is: \n\nAdjusting epic PvP armor to be iLvl 68\nAdusting epic PvP chests and legs to be iLvl 70\nAdjusting Ran...",
-        "es": "Yes. We’ve been working on updates to PvP items. The summary of that work is: \n\nAdjusting epic PvP armor to be iLvl 68\nAdusting epic PvP chests and legs to be iLvl 70\nAdjusting Ran..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Yes. We’ve been working on updates to PvP items. The summary of that work is:</p>\n<ul>\n<li>Adjusting epic PvP armor to be iLvl 68</li>\n<li>Adusting epic PvP chests and legs to be iLvl 70</li>\n<li>Adjusting Rank 14 (High Warlord / Grand Marshal) weapons to be iLvl 68</li>\n<li>Redistributing the stats on Rank 14 weapons toward Stamina</li>\n</ul>\n<p>Once we’re done with this set of updates (probably tomorrow), the changes will be confirmed in the next <a href=\"https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/\">hotfixes update</a>.</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Yes. We’ve been working on updates to PvP items. The summary of that work is:</p>\n<ul>\n<li>Adjusting epic PvP armor to be iLvl 68</li>\n<li>Adusting epic PvP chests and legs to be iLvl 70</li>\n<li>Adjusting Rank 14 (High Warlord / Grand Marshal) weapons to be iLvl 68</li>\n<li>Redistributing the stats on Rank 14 weapons toward Stamina</li>\n</ul>\n<p>Once we’re done with this set of updates (probably tomorrow), the changes will be confirmed in the next <a href=\"https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/\">hotfixes update</a>.</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2"
     },
     {
       "id": "blizz-1239494",
@@ -450,6 +450,34 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81129/1"
     },
     {
+      "id": "blizz-6592470",
+      "postId": 6592470,
+      "topicId": 651739,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-16T23:50:56.903Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Raid lockouts didnt reset after last maintenance",
+        "es": "Banda lockouts didnt reset after last Mantenimiento"
+      },
+      "summary": {
+        "en": "Confirming that we’ve been tracking a bug where some players are seeing lockout indicators in the Group Finder UI for raids they completed last week. \nFor every player we’ve checke...",
+        "es": "Confirming that we’ve been tracking a bug where some players are seeing lockout indicators in the Group Finder UI for Bandas they completed last week. \nFor every player we’ve check..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Confirming that we’ve been tracking a bug where some players are seeing lockout indicators in the Group Finder UI for raids they completed last week.</p>\n<p>For every player we’ve checked into, we see those raids do in fact appear to be reset, and we believe the bug is just with the UI and you should be able to enter the instance this week and find that the instance has been correctly reset.</p>\n<p>Thank you for your reports!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Confirming that we’ve been tracking a bug where some players are seeing lockout indicators in the Group Finder UI for raids they completed last week.</p>\n<p>For every player we’ve checked into, we see those raids do in fact appear to be reset, and we believe the bug is just with the UI and you should be able to enter the instance this week and find that the instance has been correctly reset.</p>\n<p>Thank you for your reports!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/raid-lockouts-didnt-reset-after-last-maintenance/651739/4"
+    },
+    {
       "id": "blizz-6592147",
       "postId": 6592147,
       "topicId": 651768,
@@ -644,6 +672,34 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-midnight-season-3-dungeon-testing-december-15th/651396/1"
+    },
+    {
+      "id": "blizz-31332354",
+      "postId": 31332354,
+      "topicId": 2450860,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-15T03:21:30.247Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Is PvP Gear going to be updated as well?",
+        "es": "Is PvP Gear going to be updated as well?"
+      },
+      "summary": {
+        "en": "Yes. We’ve been working on updates to PvP items. The summary of that work is: \n\nAdjusting epic PvP armor to be iLvl 68\nAdusting epic PvP chests and legs to be iLvl 70\nAdjusting Ran...",
+        "es": "Yes. We’ve been working on updates to PvP items. The summary of that work is: \n\nAdjusting epic PvP armor to be iLvl 68\nAdusting epic PvP chests and legs to be iLvl 70\nAdjusting Ran..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Yes. We’ve been working on updates to PvP items. The summary of that work is:</p>\n<ul>\n<li>Adjusting epic PvP armor to be iLvl 68</li>\n<li>Adusting epic PvP chests and legs to be iLvl 70</li>\n<li>Adjusting Rank 14 (High Warlord / Grand Marshal) weapons to be iLvl 68</li>\n<li>Redistributing the stats on Rank 14 weapons toward Stamina</li>\n</ul>\n<p>Once we’re done with this set of updates (probably tomorrow), the changes will be confirmed in the next <a href=\"https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/\">hotfixes update</a>.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Yes. We’ve been working on updates to PvP items. The summary of that work is:</p>\n<ul>\n<li>Adjusting epic PvP armor to be iLvl 68</li>\n<li>Adusting epic PvP chests and legs to be iLvl 70</li>\n<li>Adjusting Rank 14 (High Warlord / Grand Marshal) weapons to be iLvl 68</li>\n<li>Redistributing the stats on Rank 14 weapons toward Stamina</li>\n</ul>\n<p>Once we’re done with this set of updates (probably tomorrow), the changes will be confirmed in the next <a href=\"https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/\">hotfixes update</a>.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2"
     },
     {
       "id": "blizz-6586412",
@@ -1344,62 +1400,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-the-worldcore-normal/650243/1"
-    },
-    {
-      "id": "blizz-6577503",
-      "postId": 6577503,
-      "topicId": 650189,
-      "forumDomain": "eu.forums.blizzard.com",
-      "region": "EU",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Whimsickle (WoW Developer)",
-      "dateRaw": "2026-12-11T18:21:34.427Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Feedback: Echo of Archaedas (Mythic)",
-        "es": "Feedback: Echo of Archaedas (Mítica+)"
-      },
-      "summary": {
-        "en": "Hello, \nPlease share any feedback you have about your experience with the Echo of Archaedas (Mythic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size...",
-        "es": "Hello, \nPlease share any feedback you have about your experience with the Echo of Archaedas (Mítica+) in this thread. \nNoting the nature of your group (pre-made vs. guild), the siz..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with the Echo of Archaedas (Mythic) in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with the Echo of Archaedas (Mythic) in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://eu.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/642632\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/feedback-echo-of-archaedas-mythic/650189/1"
-    },
-    {
-      "id": "blizz-31287771",
-      "postId": 31287771,
-      "topicId": 2447335,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Whimsickle (WoW Developer)",
-      "dateRaw": "2026-12-11T18:15:20.113Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "Feedback: The Oracle (Mythic)",
-        "es": "Feedback: The Oracle (Mítica+)"
-      },
-      "summary": {
-        "en": "Hello, \nPlease share any feedback you have about your experience with The Oracle (Mythic) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your ra...",
-        "es": "Hello, \nPlease share any feedback you have about your experience with The Oracle (Mítica+) in this thread. \nNoting the nature of your group (pre-made vs. guild), the size of your B..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with The Oracle (Mythic) in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Hello,</p>\n<p>Please share any feedback you have about your experience with The Oracle (Mythic) in this thread.</p>\n<p>Noting the nature of your group (pre-made vs. guild), the size of your raid, and the class/spec you played can also provide great context for your feedback.</p>\n<p>We’d also like to call your attention to some recent thoughts we shared around <a href=\"https://us.forums.blizzard.com/en/wow/t/raid-encounter-design-in-season-3/2414817\">Raid Encounter Design in Season 3</a>. If you have specific feedback about mechanical penalties that feel too strict, please note those mechanics specifically in your feedback.</p>\n<p>Thank you for spending your time to test on the PTR - we really appreciate it!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/feedback-the-oracle-mythic/2447335/1"
     }
   ],
   "blizzardNews": [
