@@ -13595,5 +13595,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Patch 12.2 adds three Player Housing levels: higher decor budget, new armillary moods, and treasure rewards."
     }
+  },
+  "blizz-31359721": {
+    "es": {
+      "tldr": [
+        "Blizzard confirma un error visual en el Buscador de grupos que muestra bloqueos de banda incorrectos.",
+        "Las bandas realmente se han reiniciado; el problema es solo de interfaz.",
+        "Los jugadores pueden entrar a las instancias normalmente esta semana."
+      ],
+      "seo_description": "Blizzard confirma error visual en bloqueos de banda: las instancias se reiniciaron correctamente, solo falla la interfaz."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard confirms a UI bug showing incorrect raid lockouts in Group Finder.",
+        "Raids have actually reset; the issue is only visual.",
+        "Players can enter instances normally this week."
+      ],
+      "seo_description": "Blizzard confirms UI bug showing false raid lockouts; raids have reset correctly, only visual issue."
+    }
+  },
+  "blizz-6592470": {
+    "es": {
+      "tldr": [
+        "Blizzard confirma un error visual en el Buscador de grupos que muestra bloqueos de banda incorrectos.",
+        "Las bandas realmente se han reiniciado; el problema es solo de interfaz.",
+        "Los jugadores pueden entrar a las instancias normalmente esta semana."
+      ],
+      "seo_description": "Blizzard confirma error visual en bloqueos de banda: las instancias se reiniciaron correctamente, solo falla la interfaz."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard confirms a UI bug showing incorrect raid lockouts in Group Finder.",
+        "Raids have actually reset; the issue is only visual.",
+        "Players can enter instances normally this week."
+      ],
+      "seo_description": "Blizzard confirms UI bug showing false raid lockouts; raids have reset correctly, only visual issue."
+    }
   }
 };
