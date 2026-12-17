@@ -13739,5 +13739,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever hotfixes Dec 16 2026: Fury Warrior Enrage fix, Barrow Deeps nerfs, and CC immunity changes."
     }
+  },
+  "wh-384274": {
+    "es": {
+      "tldr": [
+        "Nuevo conjunto de nivel 'Vestiduras de la Elegida de Elune' introduce haz de Fuego del Vacío al gastar Poder Astral.",
+        "Bonificación de 4 piezas aumenta daño de Fuego del Vacío, genera Poder Astral y reduce enfriamiento de Eclipse.",
+        "Ajustes recientes: daño de Fuego del Vacío +70% (2 piezas) y bonificación de 4 piezas subida al 20% (era 10%)."
+      ],
+      "seo_description": "Análisis del conjunto de nivel de Druida Equilibrio en parche 12.2: bonificaciones, cambios de ajuste y impacto en rotación."
+    },
+    "en": {
+      "tldr": [
+        "New 'Raiment of Elune's Chosen' tier set adds Voidfire beam proc on Astral Power spend.",
+        "4-piece bonus increases Voidfire damage, generates Astral Power, and reduces Eclipse cooldown.",
+        "Recent tuning: Voidfire damage +70% (2pc) and 4pc Voidfire damage increase raised to 20% (was 10%)."
+      ],
+      "seo_description": "Patch 12.2 Balance Druid tier set review: bonuses, tuning changes, and rotation impact."
+    }
+  },
+  "wh-384276": {
+    "es": {
+      "tldr": [
+        "Los nerfs anunciados no se aplicaron correctamente: daño de Zarzas Aplastantes aumentó 35% en lugar de reducirse 10%.",
+        "Salud del jefe y otras habilidades reducidas, pero Zarzas Aplastantes ahora hacen 1,624 de daño natural (antes 1,203).",
+        "Zarzas Aplastantes ya no pueden ser aturdidas, dificultando el encuentro para grupos desprevenidos."
+      ],
+      "seo_description": "Cambios no documentados en jefes finales de Cumbre de Hyjal: Zarzas Aplastantes más letales y sin aturdir."
+    },
+    "en": {
+      "tldr": [
+        "Announced nerfs not properly applied: Crushing Brambles damage increased 35% instead of 10% reduction.",
+        "Boss health and other abilities reduced, but Crushing Brambles now tick for 1,624 Nature damage (up from 1,203).",
+        "Crushing Brambles can no longer be stunned, making encounter harder for unprepared groups."
+      ],
+      "seo_description": "Undocumented changes to Hyjal Summit final bosses: Crushing Brambles deadlier and unstunnable."
+    }
   }
 };
