@@ -13901,5 +13901,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Wowhead: Midnight Season 2 ending soon, Ula'tek feats and housing trophies becoming unavailable."
     }
+  },
+  "blizz-31374554": {
+    "es": {
+      "tldr": [
+        "Corregido apilamiento de Leader of the Pack y Moonkin Aura con buff de Silla de Campamento.",
+        "Mago Arcano: Ira Arcana y Contrahechizo ahora benefician de Eureka! y Sutileza Arcana; Brujo: Lluvia de Fuego ya no se beneficia de Celeridad.",
+        "Barrow Deeps: nuevo NPC fantasmal para teletransporte y crédito de Conquistador de las Profundidades; Hyjal Summit: ajustes en encuentros."
+      ],
+      "seo_description": "Hotfixes WoW Forever 17 dic 2026: correcciones de camping, clases (Mago/Brujo) y mazmorras (Barrow Deeps, Hyjal Summit)."
+    },
+    "en": {
+      "tldr": [
+        "Fixed Leader of the Pack and Moonkin Aura stacking with Camp Chair camping buff.",
+        "Mage Arcane: Arcane Wrath and Counterspell now benefit from Eureka! and Arcane Subtlety; Warlock: Rain of Fire channel no longer benefits from Haste.",
+        "Barrow Deeps: ghostly Fallen Warden allows spirit teleport and Conqueror of the Deeps credit fix; Hyjal Summit: encounter adjustments."
+      ],
+      "seo_description": "WoW Forever hotfixes Dec 17 2026: camping fix, class changes (Mage/Warlock), raid updates (Barrow Deeps, Hyjal Summit)."
+    }
+  },
+  "blizz-6595485": {
+    "es": {
+      "tldr": [
+        "Corregido apilamiento de Leader of the Pack y Moonkin Aura con buff de Silla de Campamento.",
+        "Mago Arcano: Ira Arcana y Contrahechizo ahora benefician de Eureka! y Sutileza Arcana; Brujo: Lluvia de Fuego ya no se beneficia de Celeridad.",
+        "Barrow Deeps: crédito de legado al derrotar jefes finales y teletransporte fantasmal; Hyjal Summit: reinicio de encuentros al salir."
+      ],
+      "seo_description": "Hotfixes WoW Forever 17 dic 2026: camping, clases (Mago/Brujo), Barrow Deeps (crédito legado) y Hyjal Summit."
+    },
+    "en": {
+      "tldr": [
+        "Fixed Leader of the Pack and Moonkin Aura stacking with Camp Chair camping buff.",
+        "Mage Arcane: Arcane Wrath and Counterspell now benefit from Eureka! and Arcane Subtlety; Warlock: Rain of Fire channel no longer benefits from Haste.",
+        "Barrow Deeps: Legacy credit for final bosses and ghostly teleport; Hyjal Summit: encounter resets on exit."
+      ],
+      "seo_description": "WoW Forever hotfixes Dec 17 2026: camping fix, class changes (Mage/Warlock), Barrow Deeps legacy credit, Hyjal Summit updates."
+    }
   }
 };
