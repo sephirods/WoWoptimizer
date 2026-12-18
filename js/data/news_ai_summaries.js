@@ -14063,5 +14063,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "PULL 10 podcast with Vel and Emallson: Warcraft Logs, parsing, tier lists, WoW: Forever."
     }
+  },
+  "blizz-24319213": {
+    "es": {
+      "tldr": [
+        "Llega el conjunto de reglas Hardcore de WoW: Forever el 5 de febrero con muerte permanente y una sola vida.",
+        "Queda poco para terminar la temporada 2 de Midnight antes de la temporada 3; completar logros y tareas pendientes.",
+        "Novedades: actualización de Eclipse, hoja de ruta de la Saga del Alma-mundo, Puesto Comercial de enero y Festival de Invierno."
+      ],
+      "seo_description": "Hardcore WoW: Forever llega el 5 feb: muerte permanente. Termina temporada 2 Midnight, novedades Eclipse, Puesto Comercial y Festival Invierno."
+    },
+    "en": {
+      "tldr": [
+        "WoW: Forever Hardcore Ruleset launches February 4 with permanent death and one life only.",
+        "Complete remaining Midnight Season 2 tasks before Season 3 arrives, including feats and rewards.",
+        "Updates on Eclipse and The Worldsoul Saga roadmap, January Trading Post, and Feast of Winter Veil celebrations."
+      ],
+      "seo_description": "WoW: Forever Hardcore launches Feb 4 with permadeath. Finish Midnight Season 2, Eclipse update, Worldsoul Saga roadmap, Trading Post & Winter Veil."
+    }
   }
 };
