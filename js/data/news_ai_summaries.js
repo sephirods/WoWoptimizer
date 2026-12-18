@@ -14081,5 +14081,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW: Forever Hardcore launches Feb 4 with permadeath. Finish Midnight Season 2, Eclipse update, Worldsoul Saga roadmap, Trading Post & Winter Veil."
     }
+  },
+  "wh-384299": {
+    "es": {
+      "tldr": [
+        "El modo \"Forever Hardcore\" se lanza el 4 de febrero a las 3:00 pm PST con muerte permanente y sin resurrección.",
+        "Última oportunidad para completar tareas de la temporada 2 de Midnight antes de la temporada 3.",
+        "Actualización sobre Eclipse y la hoja de ruta de The Worldsoul Saga, además del Trading Post de enero y el Festival de Invierno."
+      ],
+      "seo_description": "WoW: Forever Hardcore llega el 4 feb con muerte permanente; cierra temporada 2 de Midnight y novedades de Eclipse y Worldsoul Saga."
+    },
+    "en": {
+      "tldr": [
+        "Forever Hardcore ruleset launches Feb 4 at 3:00 pm PST with permanent death and no resurrections.",
+        "Complete remaining Midnight Season 2 tasks before Season 3 begins.",
+        "Eclipse update and Worldsoul Saga roadmap, plus January Trading Post and Winter Veil festivities."
+      ],
+      "seo_description": "WoW Forever Hardcore launches Feb 4 with permadeath; finish Midnight Season 2, plus Eclipse update and Worldsoul Saga roadmap."
+    }
   }
 };
