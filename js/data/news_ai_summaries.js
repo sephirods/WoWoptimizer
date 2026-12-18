@@ -13937,5 +13937,59 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever hotfixes Dec 17 2026: camping fix, class changes (Mage/Warlock), Barrow Deeps legacy credit, Hyjal Summit updates."
     }
+  },
+  "wh-384290": {
+    "es": {
+      "tldr": [
+        "Más pociones de maná y cambios en herboristería en hotfixes del 17 dic",
+        "Correcciones en clases: Mago Arcano (Eureka/Sutileza Arcana) y Brujo (Lluvia de Fuego)",
+        "Arreglos en mazmorras: Barrow Deeps (crédito Legacy, teletransporte) y Hyjal Summit"
+      ],
+      "seo_description": "Hotfixes 17 dic: más pociones maná, herboristería, fixes Mago/Brujo, Barrow Deeps y Hyjal Summit."
+    },
+    "en": {
+      "tldr": [
+        "More mana potions and herbalism changes in Dec 17 hotfixes",
+        "Class fixes: Arcane Mage (Eureka/Arcane Subtlety) and Warlock (Rain of Fire)",
+        "Dungeon fixes: Barrow Deeps (Legacy credit, teleport) and Hyjal Summit"
+      ],
+      "seo_description": "Dec 17 hotfixes: more mana potions, herbalism, Mage/Warlock fixes, Barrow Deeps & Hyjal Summit."
+    }
+  },
+  "wh-384289": {
+    "es": {
+      "tldr": [
+        "Herboristería recibe gran buff: nodos dan 4-6 hierbas (antes 1-3)",
+        "Loto negro ahora cae de flores aleatorias",
+        "Precios de consumibles y hierbas de fin de juego bajarán drásticamente"
+      ],
+      "seo_description": "Herboristería buff masivo: nodos 4-6 hierbas, Loto negro en flores aleatorias, precios caen."
+    },
+    "en": {
+      "tldr": [
+        "Herbalism massive buff: nodes yield 4-6 herbs (was 1-3)",
+        "Black Lotus now drops from random flowers",
+        "Herb and consumable prices expected to crash short-term"
+      ],
+      "seo_description": "Massive herbalism buff: nodes 4-6 herbs, Black Lotus from random flowers, prices crash."
+    }
+  },
+  "wh-384227": {
+    "es": {
+      "tldr": [
+        "Jugadores piden vendedores de consumibles para bandas estilo TBC (Marcas de Illidari)",
+        "Blizzard ya nerfeó encuentros y redujo materiales de fabricación de consumibles",
+        "Propuesta: vendedores que intercambien moneda de banda por frascos y consumibles"
+      ],
+      "seo_description": "¿Vendedores consumibles en bandas? Jugadores piden sistema TBC; Blizzard ya redujo costes."
+    },
+    "en": {
+      "tldr": [
+        "Players request raid consumable vendors like TBC's Mark of Illidari system",
+        "Blizzard already nerfed raids and reduced consumable material requirements",
+        "Proposal: vendors exchanging raid currency for flasks and consumables"
+      ],
+      "seo_description": "Raid consumable vendors? Players want TBC system; Blizzard already reduced costs."
+    }
   }
 };
