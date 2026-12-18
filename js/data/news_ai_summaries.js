@@ -13991,5 +13991,77 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Raid consumable vendors? Players want TBC system; Blizzard already reduced costs."
     }
+  },
+  "wh-384292": {
+    "es": {
+      "tldr": [
+        "La bonificación de 2 piezas añade Erupción de Vacío a Ejecutar para daño en área.",
+        "La bonificación de 4 piezas duplica el daño de Erupción de Vacío y aumenta drásticamente la probabilidad de Muerte Súbita.",
+        "El conjunto se centra en potenciar Ejecutar y proporcionar cleave moderado, mejorando el daño del Guerrero Protección."
+      ],
+      "seo_description": "Análisis del conjunto de armadura Protección Guerrero parche 12.2: bonificaciones Execute y Void Eruption."
+    },
+    "en": {
+      "tldr": [
+        "2-piece bonus adds Void Eruption to Execute for cleave damage.",
+        "4-piece doubles Void Eruption damage and greatly increases Sudden Death proc rate.",
+        "Set focuses on Execute damage and cleave, improving Protection Warrior damage output."
+      ],
+      "seo_description": "Protection Warrior Tier Set 12.2 review: Execute and Void Eruption bonuses analyzed."
+    }
+  },
+  "wh-384293": {
+    "es": {
+      "tldr": [
+        "La bonificación de 2 piezas reemplaza Oleada de Lava con Oleada de Vacío, otorgando Estallidos de Lava instantáneos y Meteoros de Vacío.",
+        "La bonificación de 4 piezas añade Meteoros de Vacío a los hechizos de Guardián de Tormentas, concediendo un pequeño aumento de daño.",
+        "El conjunto es criticado como carente de inspiración, numéricamente débil e inferior al conjunto de la temporada anterior."
+      ],
+      "seo_description": "Reseña del conjunto elemental chamán 12.2: bonificaciones Void Surge y Meteoros, críticas negativas."
+    },
+    "en": {
+      "tldr": [
+        "2-piece replaces Lava Surge with Void Surge for instant Lava Bursts and Void Meteors.",
+        "4-piece adds Void Meteors to Stormkeeper spells, granting a small damage buff.",
+        "Set criticized as uninspired, weak, and inferior to previous tier sets."
+      ],
+      "seo_description": "Elemental Shaman 12.2 tier set review: Void Surge and Meteor bonuses, negative critique."
+    }
+  },
+  "wh-384294": {
+    "es": {
+      "tldr": [
+        "Blizzard anunció nerfs para la Anciana Minderel pero no se aplicaron en el juego.",
+        "Los nerfs previstos incluían reducción de salud, daño cuerpo a cuerpo y ajustes a habilidades.",
+        "Los jugadores siguen enfrentando el encuentro original sin los cambios anunciados."
+      ],
+      "seo_description": "Elder Minderel no recibió los nerfs anunciados en Hyjal Summit; encuentro sigue sin cambios."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard announced nerfs for Elder Minderel but they were not applied in-game.",
+        "Intended nerfs included health, melee damage, and ability adjustments.",
+        "Players still face the original, unnerfed encounter difficulty."
+      ],
+      "seo_description": "Elder Minderel missing announced nerfs in Hyjal Summit; encounter unchanged."
+    }
+  },
+  "wh-384286": {
+    "es": {
+      "tldr": [
+        "El podcast PULL 10 entrevista a Vel y Emallson de Warcraft Logs sobre su influencia en WoW.",
+        "Se discute detección de trampas, creación de tier lists y colaboración con Blizzard.",
+        "Incluye análisis de la primera semana de bandas, nerfs futuros y anuncio de Hardcore WoW: Forever."
+      ],
+      "seo_description": "PULL 10 podcast con Vel y Emallson: Warcraft Logs, parses, tier lists y WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "PULL 10 podcast interviews Vel and Emallson from Warcraft Logs on their influence on WoW.",
+        "Discusses cheat detection, tier list creation, and collaboration with Blizzard.",
+        "Covers first week raid data analysis, upcoming nerfs, and Hardcore WoW: Forever announcement."
+      ],
+      "seo_description": "PULL 10 podcast with Vel and Emallson: Warcraft Logs, parsing, tier lists, WoW: Forever."
+    }
   }
 };
