@@ -14117,5 +14117,77 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "January 2027 Trading Post preview: Thundering Primal Stegodon mount and Grump pet now available in Stormwind, Orgrimmar, Dornogal, and Silvermoon."
     }
+  },
+  "blizz-31387426": {
+    "es": {
+      "tldr": [
+        "El equipo de WoW Forever reconoce cambios recientes significativos y asegura que no serán la norma futura.",
+        "Las correcciones tempranas fueron necesarias mientras los jugadores suben de nivel y equipan personajes.",
+        "Planean compartir más detalles sobre contenido futuro y sistemas en el nuevo año."
+      ],
+      "seo_description": "WoW Forever team addresses recent changes, confirms slower update pace ahead, and teases future content plans for the new year."
+    },
+    "en": {
+      "tldr": [
+        "WoW Forever team acknowledges recent major changes and states they won't be the norm going forward.",
+        "Early fixes were necessary while players level and gear up characters.",
+        "Plans to share more about future content and systems in the new year."
+      ],
+      "seo_description": "WoW Forever team addresses recent changes, confirms slower update pace ahead, and teases future content plans for the new year."
+    }
+  },
+  "blizz-31387334": {
+    "es": {
+      "tldr": [
+        "Los buffs de Acampada ya no se pierden al recibir buffs similares; se pausan y reanudan automáticamente.",
+        "Se corrige error de Voluntad de Hierro del Guerrero que no reducía miedo y aturdimiento.",
+        "Mejoras en mazmorras: objetos de misión compartidos, fragmentos para todo el grupo y fixes de combate atascado."
+      ],
+      "seo_description": "WoW Forever hotfixes Dec 18: Camping buff stacking fixed, Warrior Iron Will corrected, dungeon quest items now shared, and more."
+    },
+    "en": {
+      "tldr": [
+        "Camping buffs no longer disappear when similar buffs are applied; they pause and resume automatically.",
+        "Fixed Warrior's Iron Will bug not granting fear and stun reduction.",
+        "Dungeon improvements: shared quest items, group-wide fragment drops, and fixes for stuck combat."
+      ],
+      "seo_description": "WoW Forever hotfixes Dec 18: Camping buff stacking fixed, Warrior Iron Will corrected, dungeon quest items now shared, and more."
+    }
+  },
+  "blizz-6598501": {
+    "es": {
+      "tldr": [
+        "El equipo de WoW Forever reconoce cambios recientes significativos y asegura que no serán la norma futura.",
+        "Las correcciones tempranas fueron necesarias mientras los jugadores suben de nivel y equipan personajes.",
+        "Planean compartir más detalles sobre contenido futuro y sistemas en el nuevo año."
+      ],
+      "seo_description": "WoW Forever team addresses recent changes, confirms slower update pace ahead, and teases future content plans for the new year."
+    },
+    "en": {
+      "tldr": [
+        "WoW Forever team acknowledges recent major changes and states they won't be the norm going forward.",
+        "Early fixes were necessary while players level and gear up characters.",
+        "Plans to share more about future content and systems in the new year."
+      ],
+      "seo_description": "WoW Forever team addresses recent changes, confirms slower update pace ahead, and teases future content plans for the new year."
+    }
+  },
+  "blizz-6598499": {
+    "es": {
+      "tldr": [
+        "Los buffs de Acampada ya no se pierden al recibir buffs similares; se pausan y reanudan automáticamente.",
+        "Se corrige error de Voluntad de Hierro del Guerrero que no reducía miedo y aturdimiento.",
+        "Mejoras en mazmorras: objetos de misión compartidos, fragmentos para todo el grupo y fixes de combate atascado."
+      ],
+      "seo_description": "WoW Forever hotfixes Dec 18: Camping buff stacking fixed, Warrior Iron Will corrected, dungeon quest items now shared, and more."
+    },
+    "en": {
+      "tldr": [
+        "Camping buffs no longer disappear when similar buffs are applied; they pause and resume automatically.",
+        "Fixed Warrior's Iron Will bug not granting fear and stun reduction.",
+        "Dungeon improvements: shared quest items, group-wide fragment drops, and fixes for stuck combat."
+      ],
+      "seo_description": "WoW Forever hotfixes Dec 18: Camping buff stacking fixed, Warrior Iron Will corrected, dungeon quest items now shared, and more."
+    }
   }
 };
