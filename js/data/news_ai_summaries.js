@@ -14099,5 +14099,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever Hardcore launches Feb 4 with permadeath; finish Midnight Season 2, plus Eclipse update and Worldsoul Saga roadmap."
     }
+  },
+  "wh-384300": {
+    "es": {
+      "tldr": [
+        "La vista previa del Puesto Comercial de enero de 2027 revela la montura Estegodón Primordial Retumbante y la mascota Grump.",
+        "Nuevas monturas y apariencias de transfiguración primigenias de una era olvidada.",
+        "Disponibles en los Puestos Comerciales de Ventormenta, Orgrimmar, Dornogal y Lunargenta renovada."
+      ],
+      "seo_description": "Vista previa del Puesto Comercial enero 2027: montura Estegodón Primordial Retumbante y mascota Grump en Ventormenta, Orgrimmar, Dornogal y Lunargenta."
+    },
+    "en": {
+      "tldr": [
+        "January 2027 Trading Post preview reveals Thundering Primal Stegodon mount and Grump pet.",
+        "New primal-themed mounts and transmog appearances from a forgotten era.",
+        "Available at Trading Posts in Stormwind, Orgrimmar, Dornogal, and renewed Silvermoon City."
+      ],
+      "seo_description": "January 2027 Trading Post preview: Thundering Primal Stegodon mount and Grump pet now available in Stormwind, Orgrimmar, Dornogal, and Silvermoon."
+    }
   }
 };
