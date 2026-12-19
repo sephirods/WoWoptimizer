@@ -14189,5 +14189,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW Forever hotfixes Dec 18: Camping buff stacking fixed, Warrior Iron Will corrected, dungeon quest items now shared, and more."
     }
+  },
+  "wh-384304": {
+    "es": {
+      "tldr": [
+        "Casa de Subastas desactivada en servidores NA de WoW: Forever",
+        "Jugadores no pueden comprar ni vender objetos en múltiples conjuntos de reglas",
+        "Blizzard no ha dado explicación oficial; se espera solución próximamente"
+      ],
+      "seo_description": "Casa de Subastas de WoW: Forever desactivada en NA; jugadores no pueden comerciar. Blizzard investiga."
+    },
+    "en": {
+      "tldr": [
+        "Auction House disabled on NA servers in WoW: Forever",
+        "Players unable to buy or sell items across multiple rulesets",
+        "No official explanation yet; fix expected soon"
+      ],
+      "seo_description": "WoW: Forever NA Auction House disabled; players cannot trade. Blizzard investigating."
+    }
+  },
+  "wh-384302": {
+    "es": {
+      "tldr": [
+        "Los potenciadores de hoguera ya no se pierden al recibir un potenciador de clase similar",
+        "El potenciador de acampada se pone a 0 mientras el otro está activo, pero persiste y vuelve tras expirar",
+        "Ejemplo: Bendición de Sabiduría y Pozo de Maná; el Pozo da 0 mp5 hasta que la Bendición se elimina"
+      ],
+      "seo_description": "Hotfix en WoW: Forever: los buffs de hoguera persisten al recibir buffs de clase similares, volviendo a activarse tras expirar."
+    },
+    "en": {
+      "tldr": [
+        "Campfire buffs no longer lost when receiving similar class buff",
+        "Camping buff shifts to 0 value while other buff active, but remains and resumes after",
+        "Example: Blessing of Wisdom and Mana Well; Mana Well gives 0 mp5 until Blessing removed"
+      ],
+      "seo_description": "WoW: Forever hotfix: Campfire buffs persist when similar class buffs applied, resume after expiration."
+    }
   }
 };
