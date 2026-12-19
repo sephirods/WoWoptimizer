@@ -14333,5 +14333,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Secret quest chain yields Sonya's Darkened Glaive, upgradeable to Quel'Shalla after defeating Umbrinoth (17 guilds)."
     }
+  },
+  "wh-384308": {
+    "es": {
+      "tldr": [
+        "Xbox anuncia serie de TV de Warcraft producida por Kilter Films (Westworld, Fallout).",
+        "Alianza con Skydance incluye también película de Halo.",
+        "Jonathan Nolan, Lisa Joy y Athena Wickham como productores ejecutivos."
+      ],
+      "seo_description": "Xbox anuncia serie de Warcraft por Kilter Films (Westworld, Fallout) y película de Halo con Skydance. Productores: Nolan, Joy, Wickham."
+    },
+    "en": {
+      "tldr": [
+        "Xbox announces Warcraft TV series produced by Kilter Films (Westworld, Fallout).",
+        "Partnership with Skydance also includes Halo feature film.",
+        "Executive producers: Jonathan Nolan, Lisa Joy, Athena Wickham."
+      ],
+      "seo_description": "Xbox announces Warcraft TV series by Kilter Films (Westworld, Fallout) and Halo film with Skydance. Producers: Nolan, Joy, Wickham."
+    }
   }
 };
