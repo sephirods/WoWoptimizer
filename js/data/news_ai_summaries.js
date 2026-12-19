@@ -14225,5 +14225,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "WoW: Forever hotfix: Campfire buffs persist when similar class buffs applied, resume after expiration."
     }
+  },
+  "blizz-24315290": {
+    "es": {
+      "tldr": [
+        "Lote festivo disponible en la tienda del juego hasta el 5 de enero (oferta termina 6 de enero 2027).",
+        "Elige 4 compañeros entre 9 monturas y mascotas para crear tu paquete personalizado.",
+        "Todas las monturas y mascotas también se venden por separado si ya tienes algunas."
+      ],
+      "seo_description": "Crea tu lote festivo de WoW: elige 4 de 9 monturas y mascotas en la tienda del juego hasta el 5 de enero."
+    },
+    "en": {
+      "tldr": [
+        "Holiday Build-a-Bundle live in the in-game shop through January 5 (ends Jan 6, 2027).",
+        "Pick any 4 of 9 mounts and pets to make a custom bundle.",
+        "All included mounts and pets are also sold individually."
+      ],
+      "seo_description": "Build your WoW Holiday Bundle: choose 4 of 9 mounts and pets in the in-game shop until Jan 5."
+    }
+  },
+  "wh-384307": {
+    "es": {
+      "tldr": [
+        "Corregida la habilidad de equitación de aprendiz gratis para paladines y brujos.",
+        "Los buffs de acampada ya no se pierden al recibir un buff similar; se pausan y reanudan.",
+        "Arreglado el error de Voluntad de hierro (guerrero) que no reducía miedo y aturdimiento, además de correcciones en mazmorras."
+      ],
+      "seo_description": "Hotfixes de WoW Forever: equitación de aprendiz para paladín/brujo, cambios a buffs de acampada, fix a Voluntad de hierro y mazmorras."
+    },
+    "en": {
+      "tldr": [
+        "Fixed free apprentice riding skill for Paladins and Warlocks.",
+        "Camping buffs no longer lost when similar buff applied; they pause and resume.",
+        "Warrior Iron Will fear/stun reduction fixed, plus dungeon fixes for Blackmaw Hold, Gadgetzan, Mauraudon."
+      ],
+      "seo_description": "WoW Forever hotfixes: Paladin/Warlock riding fixed, camping buff changes, Warrior Iron Will fix, dungeon updates."
+    }
+  },
+  "wh-384306": {
+    "es": {
+      "tldr": [
+        "El equipo de WoW Forever afirma que la magnitud y frecuencia de cambios recientes no será la norma.",
+        "Los ajustes decisivos fueron necesarios mientras los jugadores suben de nivel y equipan personajes.",
+        "Planean hablar más sobre contenido futuro, sistemas y otros temas en el nuevo año."
+      ],
+      "seo_description": "WoW Forever: el ritmo de cambios recientes no continuará; fixes tempranos hechos, planes de contenido futuro en 2027."
+    },
+    "en": {
+      "tldr": [
+        "WoW Forever team states recent change magnitude and frequency will not be the norm.",
+        "Decisive early fixes were needed while players level and gear up.",
+        "Future content, systems, and other topics will be discussed in the new year."
+      ],
+      "seo_description": "WoW Forever: recent change pace not normal; early fixes done, future content plans coming in new year."
+    }
+  },
+  "wh-384229": {
+    "es": {
+      "tldr": [
+        "Nueva personalización de ojos rojos para elfos de sangre en parche 12.2, sin vinculación a Guardián Oscuro.",
+        "Se obtiene completando la cadena de misiones de Astralor en Lunargenta, campaña 12.2, eventos Grito Radiante y Modo Agonía.",
+        "Recompensa también el Glifo de Angustia Arcana, que vuelve roja la Tormenta Arcana."
+      ],
+      "seo_description": "Parche 12.2: ojos rojos para elfos de sangre vía misión de Astralor, plus Glifo de Angustia Arcana que tiñe Tormenta Arcana."
+    },
+    "en": {
+      "tldr": [
+        "New red eye customization for Blood Elves in Patch 12.2, not tied to Dark Ranger.",
+        "Earned via Astralor questline in Silvermoon: 12.2 campaign, Radiant Scream events, Agony Mode.",
+        "Rewards Glyph of Arcane Anguish turning Arcane Torrent red."
+      ],
+      "seo_description": "Patch 12.2 adds Blood Elf red eyes via Astralor questline, plus Glyph of Arcane Anguish making Arcane Torrent red."
+    }
+  },
+  "wh-384295": {
+    "es": {
+      "tldr": [
+        "Descubiertos nuevos objetos de la banda Profundidades del Túmulo: Filofel (espada de sanación), Quel'Shalla (glaive mejorada) y Fajines de Llama Reunida.",
+        "Filofel otorga poder de sanación y daño mágico; Quel'Shalla mejora golpes contra demonios; Fajines son piernas de tela nivel 72.",
+        "Los objetos aparecen tras caer al menos una vez en servidores vivos; más pueden revelarse."
+      ],
+      "seo_description": "Nuevos objetos de banda Barrow Deeps: Filofel (sanador), Quel'Shalla (glaive anti-demonios), Fajines de Llama Reunida."
+    },
+    "en": {
+      "tldr": [
+        "New Barrow Deeps raid items discovered: Felbrand (healer sword), Quel'Shalla (upgraded glaive), Legwraps of Gathering Flame.",
+        "Felbrand boosts healing and spell damage; Quel'Shalla adds demon damage bonus; Legwraps are ilvl 72 cloth legs.",
+        "Items appear after dropping once on live servers; more may be revealed."
+      ],
+      "seo_description": "New Barrow Deeps raid drops: Felbrand healer sword, Quel'Shalla upgraded glaive, Legwraps of Gathering Flame."
+    }
+  },
+  "wh-384301": {
+    "es": {
+      "tldr": [
+        "Descubierta otra cadena de misiones secreta en WoW Forever que lleva a la Glaive Oscura de Sonya.",
+        "La Glaive Oscura de Sonya es una espada de una mano nivel 70 con -11 de aguante y apariencia de glaive.",
+        "Se puede mejorar a Quel'Shalla matando a Umbrinoth (solo 17 hermandades lo han logrado)."
+      ],
+      "seo_description": "Cadena secreta en WoW Forever da la Glaive Oscura de Sonya, mejorable a Quel'Shalla tras vencer a Umbrinoth (17 guilds)."
+    },
+    "en": {
+      "tldr": [
+        "Another secret quest chain found in WoW Forever leading to Sonya's Darkened Glaive.",
+        "Sonya's Darkened Glaive is a ilvl 70 one-hand sword with -11 stamina and glaive appearance.",
+        "Upgrade to Quel'Shalla requires killing Umbrinoth (only 17 guilds have done so)."
+      ],
+      "seo_description": "Secret quest chain yields Sonya's Darkened Glaive, upgradeable to Quel'Shalla after defeating Umbrinoth (17 guilds)."
+    }
   }
 };
