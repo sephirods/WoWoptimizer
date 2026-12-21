@@ -3995,10 +3995,10 @@ window.WOWHEAD_SPEC_ENCHANTS_AND_CONSUMABLES = {
       "enchants": [
         {
           "slot": "Weapon",
-          "id": 244031,
-          "name": "Enchant Weapon - Arcane Mastery",
+          "id": 273072,
+          "name": "Enchant Weapon - Rite of the Hash'ey",
           "icon": "inv_12_profession_enchanting_enchantedvellum_purple",
-          "desc": "Enchant Weapon - Arcane Mastery"
+          "desc": "Enchant Weapon - Rite of the Hash'ey"
         },
         {
           "slot": "Helm",
