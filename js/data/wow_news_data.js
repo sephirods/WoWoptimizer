@@ -2,6 +2,34 @@
 window.WOW_NEWS_DATABASE = {
   "blueTracker": [
     {
+      "id": "blizz-31414124",
+      "postId": 31414124,
+      "topicId": 2457893,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-21T18:54:02.650Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Mage Tuning Incoming - December 22",
+        "es": "Mage Tuning Próximamente - December 22"
+      },
+      "summary": {
+        "en": "With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based on ...",
+        "es": "With scheduled weekly Mantenimiento in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based o..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based on preliminary data.</p>\n<h2><a name=\"p-31414124-classes-1\" class=\"anchor\" href=\"#p-31414124-classes-1\" aria-label=\"Heading link\"></a>Classes</h2>\n<ul>\n<li><strong>Mage</strong>\n<ul>\n<li>Pyroblast (non-periodic) base impact damage increased by 11%.</li>\n<li>Fire Blast base damage increased by 9%.</li>\n<li>Fireball (non-periodic) base impact damage increased by 13%.</li>\n<li>Scorch base damage increased by 12%</li>\n<li>Arcane Missiles base damage increased by 13%.</li>\n<li>Arcane Blast base damage increased by 14%.</li>\n<li>Arcane Wrath base damage increased by 19%.</li>\n</ul>\n</li>\n</ul>\n<p>We will continue to monitor class performance, and we expect to make additional class changes in January, based on what we see after this adjustment.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fuego and Arcano abilities, based on preliminary data.</p>\n<h2><a name=\"p-31414124-classes-1\" class=\"anchor\" href=\"#p-31414124-classes-1\" aria-label=\"Heading link\"></a>Classes</h2>\n<ul>\n<li><strong>MAGO</strong>\n<ul>\n<li>Pyroblast (non-periodic) base impact daño aumentado un 11%.</li>\n<li>Fuego Blast base daño aumentado un 9%.</li>\n<li>Fireball (non-periodic) base impact daño aumentado un 13%.</li>\n<li>Scorch base daño aumentado un 12%</li>\n<li>Arcano Missiles base daño aumentado un 13%.</li>\n<li>Arcano Blast base daño aumentado un 14%.</li>\n<li>Arcano Wrath base daño aumentado un 19%.</li>\n</ul>\n</li>\n</ul>\n<p>We will continue to monitor class performance, and we expect to make additional class changes in January, based on what we see after this adjustment.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1"
+    },
+    {
       "id": "blizz-31387426",
       "postId": 31387426,
       "topicId": 2455660,
@@ -196,34 +224,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1"
-    },
-    {
-      "id": "blizz-31345653",
-      "postId": 31345653,
-      "topicId": 2452142,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-16T00:04:43.476Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "The WoW Forever Patch 1.60.2 Public Test Realm",
-        "es": "The WoW Forever Patch 1.60.2 Public Test Realm"
-      },
-      "summary": {
-        "en": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. \nTo get started testing the PTR, first install its unique client by going to your Battle...",
-        "es": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. \nTo get started testing the PTR, first install its unique client by going to your Battle..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content.</p>\n<p>To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and changing your game version to<br>\n<strong>PTR (WoW: Forever)</strong>.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" data-download-href=\"/en/wow/uploads/short-url/1otZBhotXVJFVwnp3aZEpmoemHp.png?dl=1\" title=\"image\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" alt=\"image\" data-base62-sha1=\"1otZBhotXVJFVwnp3aZEpmoemHp\" width=\"335\" height=\"207\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">335×207 7.91 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’ll have more details about content in this patch coming very soon!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content.</p>\n<p>To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and changing your game version to<br>\n<strong>PTR (WoW: Forever)</strong>.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" data-download-href=\"/en/wow/uploads/short-url/1otZBhotXVJFVwnp3aZEpmoemHp.png?dl=1\" title=\"image\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" alt=\"image\" data-base62-sha1=\"1otZBhotXVJFVwnp3aZEpmoemHp\" width=\"335\" height=\"207\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">335×207 7.91 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’ll have more details about content in this patch coming very soon!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142/1"
     },
     {
       "id": "blizz-1239494",
@@ -450,6 +450,34 @@ window.WOW_NEWS_DATABASE = {
       "originalUrl": "https://eu.forums.blizzard.com/es/wow/t/resumen-de-world-of-warcraft-midnight-%C2%ABeclipse%C2%BB/81129/1"
     },
     {
+      "id": "blizz-6606019",
+      "postId": 6606019,
+      "topicId": 653109,
+      "forumDomain": "eu.forums.blizzard.com",
+      "region": "EU",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-21T18:54:05.303Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "Mage Tuning Incoming - 23 December",
+        "es": "Mage Tuning Próximamente - 23 December"
+      },
+      "summary": {
+        "en": "With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based on ...",
+        "es": "With scheduled weekly Mantenimiento in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based o..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based on preliminary data.</p>\n<h2><a name=\"p-6606019-classes-1\" class=\"anchor\" href=\"#p-6606019-classes-1\" aria-label=\"Heading link\"></a>Classes</h2>\n<ul>\n<li><strong>Mage</strong>\n<ul>\n<li>Pyroblast (non-periodic) base impact damage increased by 11%.</li>\n<li>Fire Blast base damage increased by 9%.</li>\n<li>Fireball (non-periodic) base impact damage increased by 13%.</li>\n<li>Scorch base damage increased by 12%</li>\n<li>Arcane Missiles base damage increased by 13%.</li>\n<li>Arcane Blast base damage increased by 14%.</li>\n<li>Arcane Wrath base damage increased by 19%.</li>\n</ul>\n</li>\n</ul>\n<p>We will continue to monitor class performance and we expect to make additional class changes in January, based on what we see after this adjustment.</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fuego and Arcano abilities, based on preliminary data.</p>\n<h2><a name=\"p-6606019-classes-1\" class=\"anchor\" href=\"#p-6606019-classes-1\" aria-label=\"Heading link\"></a>Classes</h2>\n<ul>\n<li><strong>MAGO</strong>\n<ul>\n<li>Pyroblast (non-periodic) base impact daño aumentado un 11%.</li>\n<li>Fuego Blast base daño aumentado un 9%.</li>\n<li>Fireball (non-periodic) base impact daño aumentado un 13%.</li>\n<li>Scorch base daño aumentado un 12%</li>\n<li>Arcano Missiles base daño aumentado un 13%.</li>\n<li>Arcano Blast base daño aumentado un 14%.</li>\n<li>Arcano Wrath base daño aumentado un 19%.</li>\n</ul>\n</li>\n</ul>\n<p>We will continue to monitor class performance and we expect to make additional class changes in January, based on what we see after this adjustment.</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/mage-tuning-incoming-23-december/653109/1"
+    },
+    {
       "id": "blizz-6598501",
       "postId": 6598501,
       "topicId": 652370,
@@ -644,6 +672,34 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-16-december/651499/1"
+    },
+    {
+      "id": "blizz-31345653",
+      "postId": 31345653,
+      "topicId": 2452142,
+      "forumDomain": "us.forums.blizzard.com",
+      "region": "US",
+      "postLang": "en",
+      "source": "blizzard",
+      "author": "Kaivax (Community Manager)",
+      "dateRaw": "2026-12-16T00:04:43.476Z",
+      "tag": "Blue Post",
+      "category": "Blizzard Tracker",
+      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
+      "title": {
+        "en": "The WoW Forever Patch 1.60.2 Public Test Realm",
+        "es": "The WoW Forever Patch 1.60.2 Public Test Realm"
+      },
+      "summary": {
+        "en": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. \nTo get started testing the PTR, first install its unique client by going to your Battle...",
+        "es": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. \nTo get started testing the PTR, first install its unique client by going to your Battle..."
+      },
+      "content": {
+        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content.</p>\n<p>To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and changing your game version to<br>\n<strong>PTR (WoW: Forever)</strong>.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" data-download-href=\"/en/wow/uploads/short-url/1otZBhotXVJFVwnp3aZEpmoemHp.png?dl=1\" title=\"image\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" alt=\"image\" data-base62-sha1=\"1otZBhotXVJFVwnp3aZEpmoemHp\" width=\"335\" height=\"207\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">335×207 7.91 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’ll have more details about content in this patch coming very soon!</p></div>",
+        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content.</p>\n<p>To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and changing your game version to<br>\n<strong>PTR (WoW: Forever)</strong>.</p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" data-download-href=\"/en/wow/uploads/short-url/1otZBhotXVJFVwnp3aZEpmoemHp.png?dl=1\" title=\"image\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/0/09c6b13bf9a083dcad657b6feef248da036a146b.png\" alt=\"image\" data-base62-sha1=\"1otZBhotXVJFVwnp3aZEpmoemHp\" width=\"335\" height=\"207\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image</span><span class=\"informations\">335×207 7.91 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’ll have more details about content in this patch coming very soon!</p></div>"
+      },
+      "hasFullContent": true,
+      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142/1"
     },
     {
       "id": "blizz-6589294",
@@ -1344,62 +1400,6 @@ window.WOW_NEWS_DATABASE = {
       },
       "hasFullContent": true,
       "originalUrl": "https://eu.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-11-december/647742/19"
-    },
-    {
-      "id": "blizz-31293899",
-      "postId": 31293899,
-      "topicId": 2437078,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Linxy (Community Manager)",
-      "dateRaw": "2026-12-12T02:09:08.692Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "World of Warcraft: Midnight Hotfixes - December 11",
-        "es": "World of Warcraft: Midnight Correcciones en Vivo - December 11"
-      },
-      "summary": {
-        "en": "December 11, 2026 \nTalebound \n\nPowers\n\nGlass Cannon now reduces your maximum Barrier by 50% (was by a flat 30).\n\n\nDarkhaven\n\nFixed an issue where Witch’s Coven ability could someti...",
-        "es": "December 11, 2026 \nTalebound \n\nPowers\n\nGlass Cannon now reduces your maximum Barrier by 50% (was by a flat 30).\n\n\nDarkhaven\n\nFixed an issue where Witch’s Coven ability could someti..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 11, 2026</strong></p>\n<p><strong>Talebound</strong></p>\n<ul>\n<li><strong>Powers</strong>\n<ul>\n<li>Glass Cannon now reduces your maximum Barrier by 50% (was by a flat 30).</li>\n</ul>\n</li>\n<li><strong>Darkhaven</strong>\n<ul>\n<li>Fixed an issue where Witch’s Coven ability could sometimes reset the Alexandre Dozsenc encounter when used during the Phase 1 to Phase 2 transition.</li>\n<li>The following enemy ability’s crowd control effects are now correctly prevented by Guard:\n<ul>\n<li>Vampire Bat – Wicked Dive</li>\n</ul>\n</li>\n<li>The following enemy ability’s crowd control effects are no longer prevented by Guard:\n<ul>\n<li>Konrad von Sonnesheim’s Militant Phalanx – Massed Push</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Greenthistle Wood</strong>\n<ul>\n<li>The following enemy abilities’ crowd control effects no longer occur on Normal difficulty:\n<ul>\n<li>Noxious Frog and Noxious Toad – Venomous Hop</li>\n<li>Mobog – Clobber and Charge</li>\n</ul>\n</li>\n<li>The following enemy ability should no longer damage players multiple times in quick succession:\n<ul>\n<li>Ylska Vilefang – Miasma</li>\n</ul>\n</li>\n<li><strong>Ylska</strong>\n<ul>\n<li>Wolves no longer cast Howl on Normal difficulty.</li>\n<li>Brood Mothers spawn fewer Spitterlings on Normal difficulty.</li>\n<li>Ylska calls fewer familiars on phase transition on Normal difficulty.</li>\n<li>There is a cap to how many Spitterlings or Familiars can be present on the battlefield on Normal difficulty.</li>\n</ul>\n</li>\n<li><strong>Granny</strong>\n<ul>\n<li>Grasping Vines and Fungal Bloom will no longer overlap on Normal difficulty.</li>\n<li>Fungal Spores creates fewer spores on Normal difficulty.</li>\n<li>Granny pauses after Fungal Bloom on Normal difficulty.</li>\n<li>Grasping Vines now creates 2 vines on Normal difficulty (was 3).</li>\n</ul>\n</li>\n<li><strong>Mobog</strong>\n<ul>\n<li>Mobog now waits additional time between attacks on Normal difficulty.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Greywake’s Expedition</strong>\n<ul>\n<li>The following enemy ability’s crowd control effects no longer occur on Normal difficulty:\n<ul>\n<li>Centurion – Strike</li>\n</ul>\n</li>\n<li>The following enemy ability should no longer damage players multiple times in quick succession:\n<ul>\n<li>Faceless Priest – Void Lash</li>\n</ul>\n</li>\n<li><strong>Zzyg’th</strong>\n<ul>\n<li>Removed the Spiral Cyclone on Normal difficulty.</li>\n<li>Wandering Cyclone no longer spawns during Galeborn Echo on Normal difficulty.</li>\n<li>Anglers are no longer a part of the Abyssal Reinforcements on Normal difficulty.</li>\n</ul>\n</li>\n<li><strong>Chathoa</strong>\n<ul>\n<li>Chathoa now uses Gifts from Beyond 3 times on Normal difficulty (was 4).</li>\n<li>Chathoa no longer uses Spatial Tear while Gifts from Beyond is active.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Grove of the Night Court</strong>\n<ul>\n<li>Fixed an issue where players would be attacked immediately on entering Grove of the Night Court.</li>\n<li>The following enemy abilities’ crowd control effects no longer occur on Normal difficulty:\n<ul>\n<li>Drust Monster – Devouring Blast</li>\n<li>Gnoll Shaman – Rupture</li>\n<li>Dryad – Kick</li>\n</ul>\n</li>\n<li><strong>Maernok</strong>\n<ul>\n<li>Reduced the strength of nightmare attacks on Normal.</li>\n<li>Reduced the strength of the Dread barrier.</li>\n<li>Reduced the number and frequency of orbs during Woe’s Embrace.</li>\n</ul>\n</li>\n<li><strong>Tilywth</strong>\n<ul>\n<li>Reduced the number of Faerie Courtiers summoned on Normal difficulty.</li>\n<li>Reduced the number of Dryads summoned on Normal difficulty.</li>\n<li>Increased the number of gaps during Impending Bloom on Normal difficulty.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p><strong>December 11, 2026</strong></p>\n<p><strong>Talebound</strong></p>\n<ul>\n<li><strong>Powers</strong>\n<ul>\n<li>Glass Cannon ahora reduce your maximum Barrier by 50% (was by a flat 30).</li>\n</ul>\n</li>\n<li><strong>Darkhaven</strong>\n<ul>\n<li>Fixed an issue where Witch’s Coven ability could sometimes reset the Alexandre Dozsenc encounter when used during the Phase 1 to Phase 2 transition.</li>\n<li>The following enemy ability’s crowd control effects are now correctly prevented by Guard:\n<ul>\n<li>Vampire Bat – Wicked Dive</li>\n</ul>\n</li>\n<li>The following enemy ability’s crowd control effects are no longer prevented by Guard:\n<ul>\n<li>Konrad von Sonnesheim’s Militant Phalanx – Massed Push</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Greenthistle Wood</strong>\n<ul>\n<li>The following enemy abilities’ crowd control effects no longer occur on Normal difficulty:\n<ul>\n<li>Noxious Frog and Noxious Toad – Venomous Hop</li>\n<li>Mobog – Clobber and Charge</li>\n</ul>\n</li>\n<li>The following enemy ability should no longer damage players multiple times in quick succession:\n<ul>\n<li>Ylska Vilefang – Miasma</li>\n</ul>\n</li>\n<li><strong>Ylska</strong>\n<ul>\n<li>Wolves no longer cast Howl on Normal difficulty.</li>\n<li>Brood Mothers spawn fewer Spitterlings on Normal difficulty.</li>\n<li>Ylska calls fewer familiars on phase transition on Normal difficulty.</li>\n<li>There is a cap to how many Spitterlings or Familiars can be present on the battlefield on Normal difficulty.</li>\n</ul>\n</li>\n<li><strong>Granny</strong>\n<ul>\n<li>Grasping Vines and Fungal Bloom will no longer overlap on Normal difficulty.</li>\n<li>Fungal Spores creates fewer spores on Normal difficulty.</li>\n<li>Granny pauses after Fungal Bloom on Normal difficulty.</li>\n<li>Grasping Vines now creates 2 vines on Normal difficulty (was 3).</li>\n</ul>\n</li>\n<li><strong>Mobog</strong>\n<ul>\n<li>Mobog now waits additional time between attacks on Normal difficulty.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Greywake’s Expedition</strong>\n<ul>\n<li>The following enemy ability’s crowd control effects no longer occur on Normal difficulty:\n<ul>\n<li>Centurion – Strike</li>\n</ul>\n</li>\n<li>The following enemy ability should no longer damage players multiple times in quick succession:\n<ul>\n<li>Faceless Priest – Void Lash</li>\n</ul>\n</li>\n<li><strong>Zzyg’th</strong>\n<ul>\n<li>Removed the Spiral Cyclone on Normal difficulty.</li>\n<li>Wandering Cyclone no longer spawns during Galeborn Echo on Normal difficulty.</li>\n<li>Anglers are no longer a part of the Abyssal Reinforcements on Normal difficulty.</li>\n</ul>\n</li>\n<li><strong>Chathoa</strong>\n<ul>\n<li>Chathoa now uses Gifts from Beyond 3 times on Normal difficulty (was 4).</li>\n<li>Chathoa no longer uses Spatial Tear while Gifts from Beyond is active.</li>\n</ul>\n</li>\n</ul>\n</li>\n<li><strong>Grove of the Night Court</strong>\n<ul>\n<li>Fixed an issue where players would be attacked immediately on entering Grove of the Night Court.</li>\n<li>The following enemy abilities’ crowd control effects no longer occur on Normal difficulty:\n<ul>\n<li>Drust Monster – Devouring Blast</li>\n<li>Gnoll Shaman – Rupture</li>\n<li>Dryad – Kick</li>\n</ul>\n</li>\n<li><strong>Maernok</strong>\n<ul>\n<li>Reduced the strength of nightmare attacks on Normal.</li>\n<li>Reduced the strength of the Dread barrier.</li>\n<li>Reduced the number and frequency of orbs during Woe’s Embrace.</li>\n</ul>\n</li>\n<li><strong>Tilywth</strong>\n<ul>\n<li>Reduced the number of Faerie Courtiers summoned on Normal difficulty.</li>\n<li>Reduced the number of Dryads summoned on Normal difficulty.</li>\n<li>Increased the number of gaps during Impending Bloom on Normal difficulty.</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-midnight-hotfixes-december-11/2437078/37"
-    },
-    {
-      "id": "blizz-31293503",
-      "postId": 31293503,
-      "topicId": 2447823,
-      "forumDomain": "us.forums.blizzard.com",
-      "region": "US",
-      "postLang": "en",
-      "source": "blizzard",
-      "author": "Kaivax (Community Manager)",
-      "dateRaw": "2026-12-12T01:35:54.070Z",
-      "tag": "Blue Post",
-      "category": "Blizzard Tracker",
-      "badgeColor": "border-sky-500/60 bg-sky-950/80 text-sky-300",
-      "title": {
-        "en": "WoW Forever Raid Items Update Incoming",
-        "es": "WoW Forever Banda Items Update Próximamente"
-      },
-      "summary": {
-        "en": "As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. Thi...",
-        "es": "As soon as players began finishing the encounters in the new Bandas, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. Th..."
-      },
-      "content": {
-        "en": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. This caused us to work to see where we can make improvements to raid drops so that many of them could be a better fit for players who have done a significant amount of pre-raid gearing.</p>\n<p>We expect this work to be complete on Monday, December 14, and when we deploy our hotfixes, a majority of drops from the raids will be affected. For encounters in the first half of each raid, we’re primarily improving usefulness and utility of items that drop, while for encounters in the latter half of each raid, we’re also making some modest increases to item-levels.</p>\n<p><strong>Example 1: From Ancient of Decay in Hyjal Summit</strong><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/4/44616fed36dc7ea7c71a2fc735c427133130c7e5.png\" data-download-href=\"/en/wow/uploads/short-url/9KVe1JsNrepzZYQdVj9kDoLzqbX.png?dl=1\" title=\"image (1)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/4/44616fed36dc7ea7c71a2fc735c427133130c7e5.png\" alt=\"image (1)\" data-base62-sha1=\"9KVe1JsNrepzZYQdVj9kDoLzqbX\" width=\"286\" height=\"177\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (1)</span><span class=\"informations\">286×177 5.63 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<img src=\"https://emoji.discourse-cdn.com/twitter/right_arrow.png?v=15\" title=\":right_arrow:\" class=\"emoji only-emoji\" alt=\":right_arrow:\" loading=\"lazy\" width=\"20\" height=\"20\"><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/f/fb7b5ad8b89f753e1059c145ce03fd9b220f2990.png\" data-download-href=\"/en/wow/uploads/short-url/zSI8a90MItxsRof6xdU4aYvU9tS.png?dl=1\" title=\"image (2)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/f/fb7b5ad8b89f753e1059c145ce03fd9b220f2990.png\" alt=\"image (2)\" data-base62-sha1=\"zSI8a90MItxsRof6xdU4aYvU9tS\" width=\"245\" height=\"209\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (2)</span><span class=\"informations\">245×209 65.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><strong>Example 2: From Vaelorian in Hyjal Summit</strong></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/2/21c1f90f00239c247b3816fda6ee15ab92699ec4.png\" data-download-href=\"/en/wow/uploads/short-url/4ODlaMu5U8Qel78ESg2uHuqXjrC.png?dl=1\" title=\"image (3)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/2/21c1f90f00239c247b3816fda6ee15ab92699ec4.png\" alt=\"image (3)\" data-base62-sha1=\"4ODlaMu5U8Qel78ESg2uHuqXjrC\" width=\"286\" height=\"212\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (3)</span><span class=\"informations\">286×212 5.03 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<img src=\"https://emoji.discourse-cdn.com/twitter/right_arrow.png?v=15\" title=\":right_arrow:\" class=\"emoji only-emoji\" alt=\":right_arrow:\" loading=\"lazy\" width=\"20\" height=\"20\"><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/7/7ad3bcf26dbeb9d900d8d43e20441cfdffa76d92.png\" data-download-href=\"/en/wow/uploads/short-url/hwzTGoGQ9zZQGOsUD3rdWk5Saye.png?dl=1\" title=\"image (4)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/7/7ad3bcf26dbeb9d900d8d43e20441cfdffa76d92.png\" alt=\"image (4)\" data-base62-sha1=\"hwzTGoGQ9zZQGOsUD3rdWk5Saye\" width=\"247\" height=\"188\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (4)</span><span class=\"informations\">247×188 59.5 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><strong>Example 3: From Sylvestris Dusksong] in Hyjal Summit</strong></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/7/785e137519410f85203cd4de563f915635500393.png\" data-download-href=\"/en/wow/uploads/short-url/haOQUl3ht98Ucb9e6RZTyrfmV3l.png?dl=1\" title=\"image (9)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/7/785e137519410f85203cd4de563f915635500393.png\" alt=\"image (9)\" data-base62-sha1=\"haOQUl3ht98Ucb9e6RZTyrfmV3l\" width=\"288\" height=\"178\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (9)</span><span class=\"informations\">288×178 4.05 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<img src=\"https://emoji.discourse-cdn.com/twitter/right_arrow.png?v=15\" title=\":right_arrow:\" class=\"emoji only-emoji\" alt=\":right_arrow:\" loading=\"lazy\" width=\"20\" height=\"20\"><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/a/a7f03b3d8b84e9e70e1f3b0967d21541754d7171.png\" data-download-href=\"/en/wow/uploads/short-url/nXEqIHdksEAWWyVDehjJnglXGgN.png?dl=1\" title=\"image (10)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/a/a7f03b3d8b84e9e70e1f3b0967d21541754d7171.png\" alt=\"image (10)\" data-base62-sha1=\"nXEqIHdksEAWWyVDehjJnglXGgN\" width=\"248\" height=\"189\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (10)</span><span class=\"informations\">248×189 60.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’re being very careful with these changes we’re making to items, as we’ve made a long-term commitment to minimizing the increase of player power in WoW: Forever. Our goal here is to honor that commitment while respecting the level of coordination and effort that goes into forming a raid group and taking on new raid encounters.</p>\n<p>We encourage raiders to hang onto raid drops to see if they might become more desirable after this update is complete.</p>\n<p>Thank you very much for your feedback, and good luck in there!</p></div>",
-        "es": "<div class=\"blizzard-full-post space-y-4 text-xs sm:text-sm leading-relaxed text-slate-200\"><p>As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. This caused us to work to see where we can make improvements to raid drops so that many of them could be a better fit for players who have done a significant amount of pre-raid gearing.</p>\n<p>We expect this work to be complete on Monday, December 14, and when we deploy our hotfixes, a majority of drops from the raids will be affected. For encounters in the first half of each raid, we’re primarily improving usefulness and utility of items that drop, while for encounters in the latter half of each raid, we’re also making some modest increases to item-levels.</p>\n<p><strong>Example 1: From Ancient of Decay in Hyjal Summit</strong><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/4/44616fed36dc7ea7c71a2fc735c427133130c7e5.png\" data-download-href=\"/en/wow/uploads/short-url/9KVe1JsNrepzZYQdVj9kDoLzqbX.png?dl=1\" title=\"image (1)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/4/44616fed36dc7ea7c71a2fc735c427133130c7e5.png\" alt=\"image (1)\" data-base62-sha1=\"9KVe1JsNrepzZYQdVj9kDoLzqbX\" width=\"286\" height=\"177\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (1)</span><span class=\"informations\">286×177 5.63 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<img src=\"https://emoji.discourse-cdn.com/twitter/right_arrow.png?v=15\" title=\":right_arrow:\" class=\"emoji only-emoji\" alt=\":right_arrow:\" loading=\"lazy\" width=\"20\" height=\"20\"><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/f/fb7b5ad8b89f753e1059c145ce03fd9b220f2990.png\" data-download-href=\"/en/wow/uploads/short-url/zSI8a90MItxsRof6xdU4aYvU9tS.png?dl=1\" title=\"image (2)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/f/fb7b5ad8b89f753e1059c145ce03fd9b220f2990.png\" alt=\"image (2)\" data-base62-sha1=\"zSI8a90MItxsRof6xdU4aYvU9tS\" width=\"245\" height=\"209\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (2)</span><span class=\"informations\">245×209 65.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><strong>Example 2: From Vaelorian in Hyjal Summit</strong></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/2/21c1f90f00239c247b3816fda6ee15ab92699ec4.png\" data-download-href=\"/en/wow/uploads/short-url/4ODlaMu5U8Qel78ESg2uHuqXjrC.png?dl=1\" title=\"image (3)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/2/21c1f90f00239c247b3816fda6ee15ab92699ec4.png\" alt=\"image (3)\" data-base62-sha1=\"4ODlaMu5U8Qel78ESg2uHuqXjrC\" width=\"286\" height=\"212\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (3)</span><span class=\"informations\">286×212 5.03 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<img src=\"https://emoji.discourse-cdn.com/twitter/right_arrow.png?v=15\" title=\":right_arrow:\" class=\"emoji only-emoji\" alt=\":right_arrow:\" loading=\"lazy\" width=\"20\" height=\"20\"><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/7/7ad3bcf26dbeb9d900d8d43e20441cfdffa76d92.png\" data-download-href=\"/en/wow/uploads/short-url/hwzTGoGQ9zZQGOsUD3rdWk5Saye.png?dl=1\" title=\"image (4)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/7/7ad3bcf26dbeb9d900d8d43e20441cfdffa76d92.png\" alt=\"image (4)\" data-base62-sha1=\"hwzTGoGQ9zZQGOsUD3rdWk5Saye\" width=\"247\" height=\"188\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (4)</span><span class=\"informations\">247×188 59.5 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p><strong>Example 3: From Sylvestris Dusksong] in Hyjal Summit</strong></p>\n<p><div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/7/785e137519410f85203cd4de563f915635500393.png\" data-download-href=\"/en/wow/uploads/short-url/haOQUl3ht98Ucb9e6RZTyrfmV3l.png?dl=1\" title=\"image (9)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/7/785e137519410f85203cd4de563f915635500393.png\" alt=\"image (9)\" data-base62-sha1=\"haOQUl3ht98Ucb9e6RZTyrfmV3l\" width=\"288\" height=\"178\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (9)</span><span class=\"informations\">288×178 4.05 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div><br>\n<img src=\"https://emoji.discourse-cdn.com/twitter/right_arrow.png?v=15\" title=\":right_arrow:\" class=\"emoji only-emoji\" alt=\":right_arrow:\" loading=\"lazy\" width=\"20\" height=\"20\"><br>\n<div class=\"lightbox-wrapper\"><a class=\"lightbox\" href=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/a/a7f03b3d8b84e9e70e1f3b0967d21541754d7171.png\" data-download-href=\"/en/wow/uploads/short-url/nXEqIHdksEAWWyVDehjJnglXGgN.png?dl=1\" title=\"image (10)\"><img src=\"https://d2ertrwg9e34np.cloudfront.net/original/2X/a/a7f03b3d8b84e9e70e1f3b0967d21541754d7171.png\" alt=\"image (10)\" data-base62-sha1=\"nXEqIHdksEAWWyVDehjJnglXGgN\" width=\"248\" height=\"189\"><div class=\"meta\"><svg class=\"fa d-icon d-icon-far-image svg-icon\" aria-hidden=\"true\"><use href=\"#far-image\"></use></svg><span class=\"filename\">image (10)</span><span class=\"informations\">248×189 60.3 KB</span><svg class=\"fa d-icon d-icon-discourse-expand svg-icon\" aria-hidden=\"true\"><use href=\"#discourse-expand\"></use></svg></div></a></div></p>\n<p>We’re being very careful with these changes we’re making to items, as we’ve made a long-term commitment to minimizing the increase of player power in WoW: Forever. Our goal here is to honor that commitment while respecting the level of coordination and effort that goes into forming a raid group and taking on new raid encounters.</p>\n<p>We encourage raiders to hang onto raid drops to see if they might become more desirable after this update is complete.</p>\n<p>Thank you very much for your feedback, and good luck in there!</p></div>"
-      },
-      "hasFullContent": true,
-      "originalUrl": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1"
     }
   ],
   "blizzardNews": [
