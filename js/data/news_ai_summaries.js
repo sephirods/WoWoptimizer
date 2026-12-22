@@ -14639,5 +14639,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Restoration Shaman 12.2 tier set analysis: Shadow Conduit Totem redistributes health and stores massive burst healing release."
     }
+  },
+  "wh-384324": {
+    "es": {
+      "tldr": [
+        "El conjunto de 2 piezas otorga probabilidad de infusionar a la mascota con energía de vacío, reiniciando Orden de matar y aumentando su daño un 30%.",
+        "El bonus de 4 piezas reduce el enfriamiento y el coste de foco de Orden de matar en un 50% mientras la mascota está potenciada.",
+        "La rotación prioriza spamear Orden de matar durante Garras de vacío, relegando talentos de Disparo de cobra."
+      ],
+      "seo_description": "Nuevo conjunto de nivel de Cazador Bestias 12.2: detalles del bonus 2pc y 4pc, cambios en rotación y prioridad de Orden de matar."
+    },
+    "en": {
+      "tldr": [
+        "The 2-piece set grants a chance to infuse pet with void energy, resetting Kill Command and increasing its damage by 30%.",
+        "The 4-piece bonus reduces Kill Command cooldown and focus cost by 50% while pet is empowered.",
+        "Rotation prioritizes spamming Kill Command during Void Claws, making Cobra Shot talents less relevant."
+      ],
+      "seo_description": "Beast Mastery Hunter 12.2 tier set details: 2pc/4pc bonuses, rotation changes, Kill Command priority."
+    }
   }
 };
