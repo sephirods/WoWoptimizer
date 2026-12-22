@@ -14477,5 +14477,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Dec 21 hotfixes: housing decor rotation fixed, Voidcache cap changes, gear conversion enabled, Talebound adjustments."
     }
+  },
+  "wh-384320": {
+    "es": {
+      "tldr": [
+        "Corrección de tiradas adicionales de Talebound tras el reinicio semanal.",
+        "Cachés Nebulosos ya no cuentan para el límite semanal y se compensan a jugadores afectados.",
+        "Equipo del Cuervo Viajero ahora se puede convertir en el Catalizador de Matriz."
+      ],
+      "seo_description": "Hotfixes 21 dic: corrigen tiradas extra Talebound, Voidcaches sin límite semanal y conversión de equipo del Cuervo Viajero."
+    },
+    "en": {
+      "tldr": [
+        "Fix for Bonus Rolls from Talebound on weekly reset.",
+        "Nebulous Voidcaches no longer count toward weekly cap; compensation sent.",
+        "Traveler's Raven gear now convertible at Matrix Catalyst."
+      ],
+      "seo_description": "Dec 21 hotfixes: fix Bonus Rolls from Talebound, Voidcaches no longer count toward weekly cap, Traveler's Raven gear now convertible."
+    }
+  },
+  "wh-384318": {
+    "es": {
+      "tldr": [
+        "Sonya Darkhallow (jefe 8 de Profundidades de Barrow) recibe un nuevo nerf por hotfix.",
+        "Daño de Esfera de Sombras reducido un 25% en la fase final.",
+        "La fase con adds y clones invocados se vuelve menos letal."
+      ],
+      "seo_description": "Sonya Darkhallow (jefe 8 de Profundidades de Barrow) recibe nuevo nerf: daño de Esfera de Sombras -25%."
+    },
+    "en": {
+      "tldr": [
+        "Sonya Darkhallow (Barrow Deeps 8th boss) nerfed again via hotfix.",
+        "Shadow Sphere damage reduced by 25% in final phase.",
+        "Add and clone phase becomes less punishing."
+      ],
+      "seo_description": "Sonya Darkhallow (Barrow Deeps 8th boss) nerfed again: Shadow Sphere damage reduced 25%."
+    }
+  },
+  "wh-384317": {
+    "es": {
+      "tldr": [
+        "Buffs a hechizos de Fuego: Pyroblast +11%, Fire Blast +9%, Fireball +13%, Scorch +12%.",
+        "Buffs a hechizos Arcanos: Misiles Arcanos +13%, Explosión Arcana +14%, Ira Arcana +19%.",
+        "Blizzard planea más ajustes de clase en enero."
+      ],
+      "seo_description": "Magos reciben buffs en Fuego y Arcano con el reinicio semanal: Pyroblast +11%, Fireball +13%, Arcane Wrath +19%."
+    },
+    "en": {
+      "tldr": [
+        "Fire spell buffs: Pyroblast +11%, Fire Blast +9%, Fireball +13%, Scorch +12%.",
+        "Arcane spell buffs: Arcane Missiles +13%, Arcane Blast +14%, Arcane Wrath +19%.",
+        "Further class adjustments expected in January."
+      ],
+      "seo_description": "Mages get Fire and Arcane buffs with weekly reset: Pyroblast +11%, Fireball +13%, Arcane Wrath +19%."
+    }
+  },
+  "wh-384316": {
+    "es": {
+      "tldr": [
+        "Blizzard reitera que no hay planes para WoW Token ni boosts en Forever.",
+        "La presencia de archivos en el cliente no implica implementación futura.",
+        "Forever se centra en la progresión sin atajos de compra."
+      ],
+      "seo_description": "Blizzard confirma que no habrá WoW Token ni boost en Forever: los archivos del juego no implican implementación."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard reiterates no WoW Token or boost planned for Forever.",
+        "Game file overlap does not indicate future addition.",
+        "Forever design philosophy excludes token/boost."
+      ],
+      "seo_description": "Blizzard confirms no WoW Token or boost planned for Forever; game file overlap doesn't mean implementation."
+    }
+  },
+  "wh-384297": {
+    "es": {
+      "tldr": [
+        "Seis fichas de nivel 1 repartidas en tres bandas, agrupadas por clase (Heraldo, Centinela, Guardián).",
+        "Para canjear una ficha hay que completar una misión de mazmorra con Loren Ravenlock.",
+        "Tabla con jefe que suelta cada pieza y mazmorra requerida."
+      ],
+      "seo_description": "Guía de fichas de nivel 1 en WoW: Forever: jefes que las sueltan y mazmorras necesarias para el set."
+    },
+    "en": {
+      "tldr": [
+        "Six Tier 1 tokens drop across three raids, grouped by class (Harbinger, Sentinel, Warden).",
+        "Tokens require a dungeon quest from Loren Ravenlock to exchange for tier piece.",
+        "Chart lists each slot's boss drop and required dungeon."
+      ],
+      "seo_description": "Tier 1 token guide for WoW: Forever: boss drops and required dungeons for each set piece."
+    }
+  },
+  "wh-384225": {
+    "es": {
+      "tldr": [
+        "Nueva Poción de Salud Trascendental de Lunargenta: 660k de salud (50% más que la actual).",
+        "Receta requiere Alquimia de Medianoche 50 y reactivos: Globo Maldiluz, Mota de Luz, Poción de Lunargenta.",
+        "Nuevas recetas de Runas Vantus y Contrato del Núcleo Radiante para la facción."
+      ],
+      "seo_description": "Parche 12.2: nueva Poción de Salud Trascendental (660k), recetas de runas Vantus y contrato Radiante."
+    },
+    "en": {
+      "tldr": [
+        "New Transcendent Silvermoon Health Potion restores 660k health (50% increase).",
+        "Crafted with Midnight Alchemy 50 using Cursebound Globe, Mote of Light, Silvermoon Health Potion.",
+        "New Vantus Rune and Radiant Core contract recipes added for the faction."
+      ],
+      "seo_description": "Patch 12.2: new Transcendent Silvermoon Health Potion (660k), Vantus Rune and Radiant Core contract recipes."
+    }
   }
 };
