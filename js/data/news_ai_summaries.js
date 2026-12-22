@@ -14351,5 +14351,59 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Xbox announces Warcraft TV series by Kilter Films (Westworld, Fallout) and Halo film with Skydance. Producers: Nolan, Joy, Wickham."
     }
+  },
+  "wh-384175": {
+    "es": {
+      "tldr": [
+        "Astalor Némesis disponible en el RPP del parche 12.2 como jefe de la temporada 3.",
+        "Mecánicas principales: adds menores, Misery (AoE), Anguish Spike (knockback con tether), Pain (interrumpible), Torment (canalización con soaks y líneas) y adds de memorias (Magister, Mu'ru, Player).",
+        "Al 40% de vida, Astalor cambia de fase (detalles pendientes)."
+      ],
+      "seo_description": "Astalor Némesis en RPP 12.2: mecánicas del jefe de temporada 3, adds, AoE, knockback y fase al 40%."
+    },
+    "en": {
+      "tldr": [
+        "Astalor Nemesis boss available for testing on Patch 12.2 PTR, Season 3 Nemesis encounter.",
+        "Main mechanics: minor adds, Misery AoE, Anguish Spike knockback tether, Pain interrupt, Torment channel with soaks/dodges, and memory adds (Magister, Mu'ru, Player).",
+        "At 40% health, Astalor transitions to a new phase (details cut off)."
+      ],
+      "seo_description": "Astalor Nemesis on 12.2 PTR: Season 3 boss mechanics, adds, AoE, knockback tether, phase at 40%."
+    }
+  },
+  "blizz-31414124": {
+    "es": {
+      "tldr": [
+        "Ajustes de daño para Mago Fuego y Arcano con mantenimiento semanal del 22 de diciembre.",
+        "Incrementos: Pyroblast 11%, Fire Blast 9%, Fireball 13%, Scorch 12%, Arcane Missiles 13%, Arcane Blast 14%, Arcane Wrath 19%.",
+        "Blizzard monitorizará el rendimiento y planea más cambios de clase en enero."
+      ],
+      "seo_description": "Ajustes de Mago Fuego y Arcano 22 dic: Pyroblast +11%, Fireball +13%, Arcane Blast +14%, más cambios en enero."
+    },
+    "en": {
+      "tldr": [
+        "Mage Fire and Arcane damage increases coming with weekly maintenance on December 22.",
+        "Increases: Pyroblast 11%, Fire Blast 9%, Fireball 13%, Scorch 12%, Arcane Missiles 13%, Arcane Blast 14%, Arcane Wrath 19%.",
+        "Blizzard will monitor performance and make additional class changes in January."
+      ],
+      "seo_description": "Mage Fire/Arcane tuning Dec 22: Pyroblast +11%, Fireball +13%, Arcane Blast +14%, more changes in Jan."
+    }
+  },
+  "blizz-6606019": {
+    "es": {
+      "tldr": [
+        "Ajustes de daño para Mago Fuego y Arcano con mantenimiento semanal del 23 de diciembre.",
+        "Mismos incrementos: Pyroblast 11%, Fire Blast 9%, Fireball 13%, Scorch 12%, Arcane Missiles 13%, Arcane Blast 14%, Arcane Wrath 19%.",
+        "Blizzard monitorizará el rendimiento y espera más cambios en enero."
+      ],
+      "seo_description": "Ajustes de Mago Fuego y Arcano 23 dic: Pyroblast +11%, Fireball +13%, Arcane Blast +14%, más cambios en enero."
+    },
+    "en": {
+      "tldr": [
+        "Mage Fire and Arcane damage increases with weekly maintenance on December 23.",
+        "Same increases: Pyroblast 11%, Fire Blast 9%, Fireball 13%, Scorch 12%, Arcane Missiles 13%, Arcane Blast 14%, Arcane Wrath 19%.",
+        "Blizzard will monitor and expect further changes in January."
+      ],
+      "seo_description": "Mage Fire/Arcane tuning Dec 23: Pyroblast +11%, Fireball +13%, Arcane Blast +14%, more changes in Jan."
+    }
   }
 };
