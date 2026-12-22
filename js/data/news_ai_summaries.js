@@ -14405,5 +14405,77 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Mage Fire/Arcane tuning Dec 23: Pyroblast +11%, Fireball +13%, Arcane Blast +14%, more changes in Jan."
     }
+  },
+  "wh-384269": {
+    "es": {
+      "tldr": [
+        "Ion Hazzikostas anuncia que Blizzard abandona sus planes de contenido establecidos, afectando a The Last Titan y la corrección de errores.",
+        "El parche 12.2 se retrasa para garantizar una experiencia pulida, rompiendo la cadencia de ocho semanas.",
+        "Nuevos modelos de Celestiales y formas de druida Celestial revelados en el PTR de Forever; Ice Bear logra la primera finalización mundial 22/22 de banda."
+      ],
+      "seo_description": "Taliesin y Evitel analizan el anuncio de Ion, el retraso del parche 12.2, nuevos modelos Celestiales y el logro mundial de Ice Bear."
+    },
+    "en": {
+      "tldr": [
+        "Ion Hazzikostas announces Blizzard is abandoning established content plans, impacting The Last Titan and bug fixes.",
+        "Patch 12.2 delayed to ensure polished experience, breaking the eight-week cadence.",
+        "New Skyborne and Skyborne Druid forms revealed on Forever PTR; Ice Bear claims world first 22/22 raid tier completion."
+      ],
+      "seo_description": "Taliesin and Evitel discuss Ion's announcement on content plans, Patch 12.2 delay, new Skyborne models, and world first raid completion."
+    }
+  },
+  "wh-384231": {
+    "es": {
+      "tldr": [
+        "Cuatro nuevas Empresas de Vecindario llegan en el parche 12.2 con temáticas de Kirin Tor, naga y terráneos.",
+        "Incluyen Replicación de Reliquias (decoración titánica y arqueología), Jinetes de la Tormenta (exhibición aérea), Estudios en el Extranjero (investigación del Kirin Tor) y Piscina Comunitaria (clases de natación).",
+        "La Empresa de Replicación de Reliquias ya está disponible en el PTR con decoraciones temáticas de titanes."
+      ],
+      "seo_description": "El parche 12.2 añade cuatro Empresas de Vecindario con temáticas de Kirin Tor, naga y titanes, ofreciendo decoraciones y actividades únicas."
+    },
+    "en": {
+      "tldr": [
+        "Four new Neighborhood Endeavors arrive in Patch 12.2 with Kirin Tor, Naga, and Earthen themes.",
+        "Include Relic Replication (Titan decor and archaeology), Riders of the Storm (air show), Study Abroad (Kirin Tor research), and Community Pool (swimming lessons).",
+        "Relic Replication Endeavor already testable on PTR with Titan-themed decorations."
+      ],
+      "seo_description": "Patch 12.2 introduces four new Neighborhood Endeavors with Kirin Tor, Naga, and Titan themes, offering unique decor and activities."
+    }
+  },
+  "blizz-31419148": {
+    "es": {
+      "tldr": [
+        "Corrección de vivienda: la decoración ya no gira al guardar.",
+        "Cachés de Vacío Nebuloso ahora se pueden despojar aunque se haya alcanzado el límite semanal; compensación para jugadores afectados.",
+        "Equipo del Cuervo Viajero ahora convertible en Catalizador de Matriz; costos de Ducado de Cuentacuentos corregidos; pociones se convierten en Alquahest tras vencer al Cuentacuentos."
+      ],
+      "seo_description": "Hotfixes del 21 dic: arreglo de rotación de decoración, cambios en límite de Vacío Nebuloso, conversión de equipo y ajustes de Cuentacuentos."
+    },
+    "en": {
+      "tldr": [
+        "Housing fix: decor no longer rotates when saving.",
+        "Nebulous Voidcaches now lootable beyond weekly cap; compensation for affected players.",
+        "Traveling Raven gear now convertible at Matrix Catalyst; Talebound Ducat costs fixed; potions convert to Alkahest after Storyteller defeat."
+      ],
+      "seo_description": "Dec 21 hotfixes: housing decor rotation fixed, Voidcache cap changes, gear conversion enabled, Talebound adjustments."
+    }
+  },
+  "blizz-6606809": {
+    "es": {
+      "tldr": [
+        "Corrección de vivienda: la decoración ya no gira al guardar.",
+        "Cachés de Vacío Nebuloso ahora se pueden despojar aunque se haya alcanzado el límite semanal; compensación para jugadores afectados.",
+        "Equipo del Cuervo Viajero ahora convertible en Catalizador de Matriz; costos de Ducado de Cuentacuentos corregidos; pociones se convierten en Alquahest tras vencer al Cuentacuentos."
+      ],
+      "seo_description": "Hotfixes del 21 dic: arreglo de rotación de decoración, cambios en límite de Vacío Nebuloso, conversión de equipo y ajustes de Cuentacuentos."
+    },
+    "en": {
+      "tldr": [
+        "Housing fix: decor no longer rotates when saving.",
+        "Nebulous Voidcaches now lootable beyond weekly cap; compensation for affected players.",
+        "Traveling Raven gear now convertible at Matrix Catalyst; Talebound Ducat costs fixed; potions convert to Alkahest after Storyteller defeat."
+      ],
+      "seo_description": "Dec 21 hotfixes: housing decor rotation fixed, Voidcache cap changes, gear conversion enabled, Talebound adjustments."
+    }
   }
 };
