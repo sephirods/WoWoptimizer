@@ -14585,5 +14585,23 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Patch 12.2: new Transcendent Silvermoon Health Potion (660k), Vantus Rune and Radiant Core contract recipes."
     }
+  },
+  "wh-384321": {
+    "es": {
+      "tldr": [
+        "La granja de oro de magos en Shaper's Terrace recibió un hotfix, similar al nerf de Krol'dok Stronghold.",
+        "La granja explotaba el terreno saltando para solear mobs y ganar 150-180g/hora.",
+        "Los Lashers ahora tienen Proyectil de Veneno y otros mobs ganaron ataques a distancia, acabando con la granja."
+      ],
+      "seo_description": "Granja de oro de magos en Shaper's Terrace nerfeada; Lashers obtienen Proyectil de Veneno, fin del exploit."
+    },
+    "en": {
+      "tldr": [
+        "Shaper's Terrace mage gold farm hotfixed, similar to Krol'dok Stronghold nerf.",
+        "Farm exploited terrain jumping to solo mobs for 150-180g/hr.",
+        "Lashers now have Poison Bolt and other mobs gained ranged attacks, ending the farm."
+      ],
+      "seo_description": "Shaper's Terrace mage gold farm nerfed with hotfix; Lashers gain Poison Bolt, ending solo exploit."
+    }
   }
 };
