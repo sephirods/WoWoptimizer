@@ -14603,5 +14603,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Shaper's Terrace mage gold farm nerfed with hotfix; Lashers gain Poison Bolt, ending solo exploit."
     }
+  },
+  "wh-384296": {
+    "es": {
+      "tldr": [
+        "La montura rara del jefe final The Wild King en Hyjal Summit ha sido renombrada.",
+        "Antes se llamaba \"Gray Druid Moose Mount\", ahora \"Mossmane Groverunner\".",
+        "Los nerfs recientes a Hyjal Summit permiten a más guilds derrotar al jefe y conseguir la montura."
+      ],
+      "seo_description": "La montura rara de Hyjal Summit renombrada a Mossmane Groverunner; más guilds la obtienen tras nerfs al jefe The Wild King."
+    },
+    "en": {
+      "tldr": [
+        "Rare mount from Hyjal Summit's final boss The Wild King renamed.",
+        "Formerly \"Gray Druid Moose Mount\", now \"Mossmane Groverunner\".",
+        "Recent nerfs let more guilds defeat boss and obtain the mount."
+      ],
+      "seo_description": "Hyjal Summit rare mount renamed to Mossmane Groverunner; more guilds obtaining it after The Wild King nerfs."
+    }
+  },
+  "wh-384322": {
+    "es": {
+      "tldr": [
+        "Conjunto de nivel 3 de chamán Restauración \"Echoes of the Radiant Song\" analizado para parche 12.2.",
+        "2 piezas: Invoca Tótem Conducto Sombrío que transfiere vida del aliado con más salud al de menos (doble).",
+        "4 piezas: Acumula curación al 400% (máx 150% salud total) y la libera con Celeridad Ancestral/Natural a 5 aliados."
+      ],
+      "seo_description": "Análisis del set de chamán Restauración 12.2: Tótem Conducto Sombrío redistribuye salud y acumula curación masiva para liberación en ráfaga."
+    },
+    "en": {
+      "tldr": [
+        "Restoration Shaman Tier Set \"Echoes of the Radiant Song\" reviewed for Patch 12.2.",
+        "2-set: Shadow Conduit Totem siphons health from highest to lowest HP ally for double healing.",
+        "4-set: Accumulates 400% healing (max 150% HP), released by Swiftness spells to 5 allies."
+      ],
+      "seo_description": "Restoration Shaman 12.2 tier set analysis: Shadow Conduit Totem redistributes health and stores massive burst healing release."
+    }
   }
 };
