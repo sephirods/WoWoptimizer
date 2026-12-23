@@ -14909,5 +14909,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Arcane Mage 12.2 tier set review: fewer Arcane Barrages, reduced procs, neutral changes, controversial design."
     }
+  },
+  "wh-384315": {
+    "es": {
+      "tldr": [
+        "Nuevo juguete permite transformarse en Elemental de Azurita en el parche 12.2.",
+        "Rocky's Secret Handshake: logro \"Amaze! Amaze! Amaze!\" requiere ayudar a Rocky a alcanzar 20 stacks de Infusión de Azurita en The Worldcore.",
+        "Juguetes adicionales: Astalor's Personal Crystal (Rango 3 Preystalker), Anguish Incarnate (jefe Nemesis T3), Anguished Victory (Delves: My Violent Heart)."
+      ],
+      "seo_description": "Descubre los nuevos juguetes del parche 12.2: transformación en Elemental de Azurita, Rocky's Secret Handshake y recompensas de Nemesis y Delves."
+    },
+    "en": {
+      "tldr": [
+        "New toy allows transformation into Azerite Elemental in Patch 12.2.",
+        "Rocky's Secret Handshake: \"Amaze! Amaze! Amaze!\" achievement requires helping Rocky reach 20 stacks of Azerite Infusion in The Worldcore.",
+        "Additional toys: Astalor's Personal Crystal (Preystalker Rank 3), Anguish Incarnate (Nemesis Boss S3), Anguished Victory (Delves: My Violent Heart)."
+      ],
+      "seo_description": "Discover Patch 12.2 new toys: Azerite Elemental transform, Rocky's Secret Handshake, and Nemesis/Delves rewards."
+    }
+  },
+  "wh-384339": {
+    "es": {
+      "tldr": [
+        "Conjunto de armadura Havoc \"Dance of the Shivarra\": bonus de 2 piezas reduce 5s el enfriamiento de Haz Ocular y aumenta 65% su daño.",
+        "Bonus de 4 piezas: Haz Ocular invoca espíritu que lanza Haz de Vacío, infligiendo daño de Sombras.",
+        "Con Ciclo de Odio, Haz Ocular tiene 15s de enfriamiento; mejora talentos Collective Anguish y Inner Demon."
+      ],
+      "seo_description": "Análisis del conjunto Havoc Demon Hunter parche 12.2: bonus 2/4 piezas, Haz Ocular mejorado y sinergia con talentos."
+    },
+    "en": {
+      "tldr": [
+        "Havoc tier set \"Dance of the Shivarra\": 2-set reduces Eye Beam cooldown by 5s and increases damage by 65%.",
+        "4-set: Eye Beam summons spirit casting Void Beam dealing Shadow damage.",
+        "With Cycle of Hatred, Eye Beam cooldown reaches 15s; boosts Collective Anguish and Inner Demon talents."
+      ],
+      "seo_description": "Havoc Demon Hunter tier set review Patch 12.2: 2/4-set bonuses, Eye Beam improvements, talent synergy."
+    }
   }
 };
