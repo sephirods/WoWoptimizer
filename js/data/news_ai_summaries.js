@@ -14657,5 +14657,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Beast Mastery Hunter 12.2 tier set details: 2pc/4pc bonuses, rotation changes, Kill Command priority."
     }
+  },
+  "wh-384327": {
+    "es": {
+      "tldr": [
+        "La granja en solitario de Pícaro en la Carrera de Tributo de La Masacre (DMT) ha sido debilitada con el reinicio semanal.",
+        "Cho'Rush el Observador ahora es inmune a Paralizar, haciendo la carrera mucho más difícil o imposible para Pícaros.",
+        "Druidas y Cazadores no se ven afectados por este cambio y pueden seguir haciendo DMT en solitario."
+      ],
+      "seo_description": "Nerf a granja en solitario de Pícaro en DMT: Cho'Rush inmune a Paralizar, vuelve la carrera casi imposible. Druidas y Cazadores no afectados."
+    },
+    "en": {
+      "tldr": [
+        "Rogue solo Dire Maul Tribute farm nerfed with weekly reset.",
+        "Cho'Rush the Observer now immune to Sap, making solo run much harder or impossible for Rogues.",
+        "Druids and Hunters unaffected by this change and can still solo DMT."
+      ],
+      "seo_description": "Rogue solo DMT farm nerfed: Cho'Rush immune to Sap, making solo nearly impossible. Druids/Hunters unaffected."
+    }
+  },
+  "wh-384325": {
+    "es": {
+      "tldr": [
+        "La misión semanal de oro 'Muy demandado: Registros de la Plaga' requiere completar Stratholme y Scholomance.",
+        "Hay que derrotar a Balnazzar (Stratholme Vivo), Barón Rivendare (Stratholme No-muerto) y Maestre Oscuro Gandling (Scholomance).",
+        "Estas mazmorras otorgan piezas de Nivel 0 (Casco y Pantalones) para la cadena de misiones 0.5, además de oro."
+      ],
+      "seo_description": "Misión semanal de oro pide Stratholme y Scholomance: derrota tres jefes por oro y equipo Nivel 0 (Casco y Pantalones)."
+    },
+    "en": {
+      "tldr": [
+        "Weekly gold quest 'In Demand - Plague Records' requires completing Stratholme and Scholomance.",
+        "Defeat Balnazzar (Live Stratholme), Baron Rivendare (Undead Stratholme), and Darkmaster Gandling (Scholomance).",
+        "These dungeons drop Tier 0 Helm and Pants for the 0.5 questline, plus gold."
+      ],
+      "seo_description": "Weekly gold quest requires Stratholme & Scholomance runs for gold and Tier 0 gear drops. Defeat three bosses for rewards."
+    }
+  },
+  "blizz-31426691": {
+    "es": {
+      "tldr": [
+        "Pruebas de mazmorras de la Temporada 3 de Midnight reanudan el 22 de diciembre con 8 mazmorras disponibles.",
+        "Los jugadores pueden obtener y personalizar Piedras Angulares Míticas con el vendedor en ciudades capitales.",
+        "Actualizaciones en Muelles de Hierro: duración de Escuadrón de Bombas reducida, correcciones a Oshir y Skulloc."
+      ],
+      "seo_description": "Pruebas de mazmorras Midnight T3 el 22 dic: 8 mazmorras, vendedor de llaves, escalado y correcciones en Muelles de Hierro."
+    },
+    "en": {
+      "tldr": [
+        "Midnight Season 3 dungeon testing resumes Dec 22 with 8 dungeons available.",
+        "Players can acquire/customize Mythic Keystones via vendor in capital cities.",
+        "Iron Docks updates: Bombsquads duration reduced, Oshir leash fix, Skulloc bomb/encounter fixes."
+      ],
+      "seo_description": "Midnight Season 3 dungeon testing Dec 22: 8 dungeons, keystone vendor, scaling, and Iron Docks bug fixes."
+    }
+  },
+  "blizz-31426459": {
+    "es": {
+      "tldr": [
+        "La Temporada 3 JcJ de Aniversario de Burning Crusade Classic termina el 4 de enero a las 22:00 PST.",
+        "La Temporada 4 comienza con el reinicio semanal del 19 de enero.",
+        "Las recompensas de la Temporada 3 se distribuirán al inicio de la Temporada 4."
+      ],
+      "seo_description": "Temporada 3 JcJ BCC termina el 4 ene; Temporada 4 inicia el 19 ene con reparto de recompensas."
+    },
+    "en": {
+      "tldr": [
+        "Burning Crusade Classic Anniversary PvP Season 3 ends Jan 4 at 10pm PST.",
+        "Season 4 begins with weekly reset on Jan 19.",
+        "Season 3 rewards distributed at Season 4 start."
+      ],
+      "seo_description": "BCC Anniversary PvP Season 3 ends Jan 4; Season 4 starts Jan 19 with rewards distribution."
+    }
+  },
+  "blizz-6608568": {
+    "es": {
+      "tldr": [
+        "Pruebas de mazmorras de la Temporada 3 de Midnight reanudan el 22 de diciembre con 8 mazmorras disponibles.",
+        "Los jugadores pueden obtener y personalizar Piedras Angulares Míticas con el vendedor en ciudades capitales.",
+        "Actualizaciones en Muelles de Hierro: duración de Escuadrón de Bombas reducida, correcciones a Oshir y Skulloc."
+      ],
+      "seo_description": "Pruebas de mazmorras Midnight T3 el 22 dic: 8 mazmorras, vendedor de llaves, escalado y correcciones en Muelles de Hierro."
+    },
+    "en": {
+      "tldr": [
+        "Midnight Season 3 dungeon testing resumes Dec 22 with 8 dungeons available.",
+        "Players can acquire/customize Mythic Keystones via vendor in capital cities.",
+        "Iron Docks updates: Bombsquads duration reduced, Oshir leash fix, Skulloc bomb/encounter fixes."
+      ],
+      "seo_description": "Midnight Season 3 dungeon testing Dec 22: 8 dungeons, keystone vendor, scaling, and Iron Docks bug fixes."
+    }
+  },
+  "blizz-6608546": {
+    "es": {
+      "tldr": [
+        "La Temporada 3 JcJ de Aniversario de Burning Crusade Classic termina el 5 de enero a las 22:00 CET.",
+        "La Temporada 4 comienza con el reinicio semanal del 20 de enero.",
+        "Las recompensas de la Temporada 3 se distribuirán al inicio de la Temporada 4."
+      ],
+      "seo_description": "Temporada 3 JcJ BCC termina el 5 ene 22:00 CET; Temporada 4 inicia el 20 ene con reparto de recompensas."
+    },
+    "en": {
+      "tldr": [
+        "Burning Crusade Classic Anniversary PvP Season 3 ends Jan 5 at 22:00 CET.",
+        "Season 4 begins with weekly reset on Jan 20.",
+        "Season 3 rewards distributed at Season 4 start."
+      ],
+      "seo_description": "BCC Anniversary PvP Season 3 ends Jan 5 22:00 CET; Season 4 begins Jan 20 with rewards."
+    }
   }
 };
