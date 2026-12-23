@@ -14873,5 +14873,41 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Arcanum of Rapidity enchant now grants 1% spell haste; buff for casters in WoW: Forever."
     }
+  },
+  "wh-384336": {
+    "es": {
+      "tldr": [
+        "Blizzard China y policía detienen a 40 personas por servidores privados ilegales.",
+        "Ganaron demanda contra \"Turtle Server\" en EE. UU., orden de cierre permanente.",
+        "Tolerancia cero: operativos continuos desde enero 2026 para proteger propiedad intelectual y cuentas."
+      ],
+      "seo_description": "Blizzard China detiene a 40 personas y cierra servidores privados de WoW; demanda ganada contra Turtle Server."
+    },
+    "en": {
+      "tldr": [
+        "Blizzard China and police arrest 40 people in crackdown on illegal private servers.",
+        "US court permanently shuts down \"Turtle Server\" after Blizzard lawsuit victory.",
+        "Zero-tolerance policy: ongoing operations since Jan 2026 to protect IP and player accounts."
+      ],
+      "seo_description": "Blizzard China arrests 40 in WoW private server crackdown; US court shuts down Turtle Server permanently."
+    }
+  },
+  "wh-384338": {
+    "es": {
+      "tldr": [
+        "Set de nivel Arcano 12.2: 2 piezas añaden 5 cargas a Salvo Arcano y +10% daño a Misiles y Pulso Arcano.",
+        "4 piezas: al consumir Salvo Arcano al máximo, otorga Enfoque Vacío (2% crit, +2% daño Descarga Arcana por carga).",
+        "Crítica: reduce frecuencia de Descarga Arcana, menos procs de Perno Prismático, resultado neutro y poco popular."
+      ],
+      "seo_description": "Análisis del set de nivel Arcano 12.2: menos Descargas Arcanas, procs reducidos, cambios neutros y controvertidos."
+    },
+    "en": {
+      "tldr": [
+        "Arcane Mage 12.2 tier set: 2-piece adds 5 Arcane Salvo stacks, +10% damage to Arcane Missiles and Arcane Pulse.",
+        "4-piece: consuming max Arcane Salvo grants Void Focus (2% crit, +2% Arcane Barrage damage per stack).",
+        "Critique: fewer Arcane Barrages cast, fewer Prismatic Bolt procs, neutral outcome, generally disliked."
+      ],
+      "seo_description": "Arcane Mage 12.2 tier set review: fewer Arcane Barrages, reduced procs, neutral changes, controversial design."
+    }
   }
 };
