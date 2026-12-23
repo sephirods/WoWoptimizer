@@ -14765,5 +14765,113 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "BCC Anniversary PvP Season 3 ends Jan 5 22:00 CET; Season 4 begins Jan 20 with rewards."
     }
+  },
+  "wh-384326": {
+    "es": {
+      "tldr": [
+        "El buff de incursión Abismo Venenoso alcanzó el tope del 15% tras 14 semanas.",
+        "No se esperan más cambios hasta el final de la temporada.",
+        "Los gremios en farm no verán facilidades; los que progresan tienen semanas extra antes de la Temporada 3."
+      ],
+      "seo_description": "El buff de incursión Abismo Venenoso alcanza el 15% en la Temporada 2 de Medianoche; no habrá más cambios."
+    },
+    "en": {
+      "tldr": [
+        "Venomous Abyss raid buff reached the 15% cap after 14 weeks.",
+        "No further changes expected until season ends.",
+        "Farm guilds won't get easier; progressing guilds have extra weeks before Season 3."
+      ],
+      "seo_description": "Venomous Abyss raid buff hits 15% cap in Midnight Season 2; no further changes expected."
+    }
+  },
+  "wh-384337": {
+    "es": {
+      "tldr": [
+        "Los objetos Muy Raros ahora sueltan nivel Myth 9/6 en el 3er y 6to jefe de Worldcore Mítico.",
+        "Los dos últimos jefes siguen soltando todos los objetos Myth 9/6.",
+        "Brinda oportunidad temprana de conseguir arma Myth 9/6."
+      ],
+      "seo_description": "Objetos Muy Raros ahora sueltan nivel Myth 9/6 en jefes 3 y 6 de Worldcore Mítico."
+    },
+    "en": {
+      "tldr": [
+        "Very Rare items now drop at Myth 9/6 from the 3rd and 6th bosses in Mythic Worldcore.",
+        "Last two bosses still drop all Myth 9/6 items.",
+        "Gives early chance for a Myth 9/6 weapon."
+      ],
+      "seo_description": "Very Rare items now drop at Myth 9/6 from bosses 3 and 6 in Mythic Worldcore."
+    }
+  },
+  "wh-384329": {
+    "es": {
+      "tldr": [
+        "Eliminados coeficientes de poder de hechizo en Aceite de Sombras, Chile Aliento de Dragón, Aceite de Escarcha y Gema Arcana.",
+        "Cambios afectan a specs cuerpo a cuerpo que usan poder de hechizo (Chamán Mejora, Paladín Protección/Reprensión).",
+        "También se quitaron coeficientes en efectos de objetos y bonificaciones de set (Veneno Venomhide, Escudo de Relámpagos, Tajada Zuliana)."
+      ],
+      "seo_description": "Nerfeos a consumibles: coeficientes de poder de hechizo eliminados en Aceite de Sombras, Chile Aliento de Dragón y más."
+    },
+    "en": {
+      "tldr": [
+        "Spell power coefficients removed from Shadow Oil, Dragonbreath Chili, Frost Oil, and Arcane Infused Gem.",
+        "Changes target melee specs using spell power (Enhancement Shaman, Protection/Retribution Paladins).",
+        "Coefficients also removed from item and set bonus effects (Venomhide Poison, Lightning Shield, Zulian Slice)."
+      ],
+      "seo_description": "Consumable nerfs: spell power coefficients removed from Shadow Oil, Dragonbreath Chili, and others."
+    }
+  },
+  "wh-384333": {
+    "es": {
+      "tldr": [
+        "DK Sangre: bonificación 4 piezas reduce enfriamiento de Arma Rúnica Danzante a 1 seg.",
+        "DK Profano: daño de Cicatriz de Segador de Almas reducido 50% en 4 piezas.",
+        "Druida Equilibrio: todo daño de hechizos +3%; Solsticio máx 30 seg y se elimina al inicio."
+      ],
+      "seo_description": "Ajustes de clases en PTR 12.2: DK Sangre 4-piezas reducido, Profano nerfeado, Druida Equilibrio +3% daño."
+    },
+    "en": {
+      "tldr": [
+        "Blood DK 4-set: Dancing Rune Weapon cooldown reduced to 1 second.",
+        "Unholy DK 4-set: Soul Reaper's Scar damage reduced by 50%.",
+        "Balance Druid: all spell damage increased 3%; Solstice max 30 sec and removed at start."
+      ],
+      "seo_description": "Class tuning in PTR 12.2: Blood DK 4-set reduced, Unholy nerfed, Balance Druid +3% damage."
+    }
+  },
+  "wh-384331": {
+    "es": {
+      "tldr": [
+        "Las 8 mazmorras de Míticas+ Temporada 3 disponibles para pruebas desde el 22 de diciembre.",
+        "Vendedor de llaves y NPC de teletransporte facilitan el acceso.",
+        "Ajustes en Iron Docks: duración de bombas reducida a 8 seg; correcciones en Oshir y Skulloc."
+      ],
+      "seo_description": "Todas las mazmorras Míticas+ Temporada 3 abiertas a pruebas; ajustes en Iron Docks y correcciones de jefes."
+    },
+    "en": {
+      "tldr": [
+        "All 8 Mythic+ Season 3 dungeons open for testing starting Dec 22.",
+        "Keystone vendor and teleport NPCs provide easy access.",
+        "Iron Docks tuning: bomb duration reduced to 8 sec; Oshir and Skulloc fixes."
+      ],
+      "seo_description": "All Mythic+ Season 3 dungeons open for testing; Iron Docks tuning and boss fixes."
+    }
+  },
+  "wh-384328": {
+    "es": {
+      "tldr": [
+        "El encantamiento Arcanum de Rapidez ahora otorga 1% de celeridad de hechizo (antes solo velocidad de ataque).",
+        "Tooltip actualizado a \"Celeridad +1%\".",
+        "Podría convertirse en el mejor encantamiento para lanzadores en WoW: Forever."
+      ],
+      "seo_description": "Encantamiento Arcanum de Rapidez ahora otorga 1% celeridad de hechizo; mejora para lanzadores en WoW: Forever."
+    },
+    "en": {
+      "tldr": [
+        "Arcanum of Rapidity enchant now grants 1% spell haste (previously only attack speed).",
+        "Tooltip updated to \"Haste +1%\".",
+        "May become the best enchant for casters in WoW: Forever."
+      ],
+      "seo_description": "Arcanum of Rapidity enchant now grants 1% spell haste; buff for casters in WoW: Forever."
+    }
   }
 };
