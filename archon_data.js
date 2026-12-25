@@ -1,5 +1,5 @@
 // Archon.gg Datos Oficiales Unificados (Stats + Árboles Talentos 1:1 + BiS Gear + Abalorios Healers)
-window.ARCHON_LAST_UPDATED = "2026-12-24T19:33:30.165Z";
+window.ARCHON_LAST_UPDATED = "2026-12-25T07:38:05.483Z";
 window.ARCHON_PRESETS = {
   "deathknight": {
     "blood": {
