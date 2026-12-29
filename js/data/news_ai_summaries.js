@@ -14945,5 +14945,95 @@ window.WOW_NEWS_AI_SUMMARIES = {
       ],
       "seo_description": "Havoc Demon Hunter tier set review Patch 12.2: 2/4-set bonuses, Eye Beam improvements, talent synergy."
     }
+  },
+  "wh-384334": {
+    "es": {
+      "tldr": [
+        "Nuevas mascotas de batalla en parche 12.2, pero la mayoría son no combatientes.",
+        "Logros Family Battler de Cataclysm y Pandaria otorgan mascotas de batalla.",
+        "Mascota Frost Drake encriptada, fuente indicada como \"Promoción\"."
+      ],
+      "seo_description": "Nuevas mascotas de batalla en parche 12.2: logros Family Battler y mascota promocional Frost Drake."
+    },
+    "en": {
+      "tldr": [
+        "New battle pets in Patch 12.2, but most are non-combat.",
+        "Family Battler achievements for Cataclysm and Pandaria reward battle pets.",
+        "Encrypted Frost Drake pet sourced as Promotion."
+      ],
+      "seo_description": "New battle pets in Patch 12.2: Family Battler achievements and promotional Frost Drake pet."
+    }
+  },
+  "wh-384332": {
+    "es": {
+      "tldr": [
+        "Delver's Necklace dataminado en PTR 12.2 sugiere nuevo set de Mazmorras.",
+        "Set Delver's Kit de 5 piezas con bonificaciones al aire libre y en mazmorras.",
+        "Bonificaciones de set aún incompletas con valores placeholder."
+      ],
+      "seo_description": "Delver's Necklace en PTR 12.2 sugiere set de Mazmorras con bonificaciones al aire libre."
+    },
+    "en": {
+      "tldr": [
+        "Delver's Necklace datamined on 12.2 PTR hints at new Delve set.",
+        "5-piece Delver's Kit set with bonuses outdoors and in delves.",
+        "Set bonuses unfinished with placeholder values."
+      ],
+      "seo_description": "Delver's Necklace on 12.2 PTR hints at Delve set with outdoor bonuses."
+    }
+  },
+  "wh-384314": {
+    "es": {
+      "tldr": [
+        "Completar la cadena de misiones de Astalor otorga Glifo de Angustia Arcana.",
+        "El glifo cambia el color de Torrent Arcano de elfo de sangre a rojo.",
+        "También desbloquea opción de ojos rojos en personalización de elfos de sangre."
+      ],
+      "seo_description": "Cadena de misiones de Astalor otorga glifo que vuelve rojo Torrent Arcano y ojos de elfo de sangre."
+    },
+    "en": {
+      "tldr": [
+        "Completing Astalor's questline rewards Glyph of Arcane Anguish.",
+        "Glyph changes Blood Elf's Arcane Torrent color to red.",
+        "Also unlocks red eye customization option for Blood Elves."
+      ],
+      "seo_description": "Astalor's questline rewards glyph turning Arcane Torrent red and unlocks red eyes for Blood Elves."
+    }
+  },
+  "wh-384346": {
+    "es": {
+      "tldr": [
+        "Set de Paladín Protección 12.2 añade misil de Vacío a Escudo del Vengador.",
+        "4 piezas: al ganar Vanguardia reinicia CD y aumenta daño del misil 50%.",
+        "Set simple pero potente, ofrece gran burst AoE para tanque."
+      ],
+      "seo_description": "Set de Paladín Protección 12.2: misil de Vacío en Escudo del Vengador y reinicio con Vanguardia."
+    },
+    "en": {
+      "tldr": [
+        "Protection Paladin 12.2 tier adds Void missile to Avenger's Shield.",
+        "4-piece: on gaining Vanguard, resets cooldown and boosts missile damage 50%.",
+        "Simple but strong set providing strong AoE burst for tanking."
+      ],
+      "seo_description": "Protection Paladin 12.2 tier: Void missile on Avenger's Shield and cooldown reset on Vanguard."
+    }
+  },
+  "wh-384345": {
+    "es": {
+      "tldr": [
+        "Set de Druida Guardián 12.2 carece de bonificaciones defensivas.",
+        "2 piezas: generación de ira mínima (~1 Piel de Hierro por minuto).",
+        "4 piezas: proc de daño de sombra sin valor defensivo."
+      ],
+      "seo_description": "Set de Druida Guardián 12.2 carece de defensivas: 2 piezas dan ira mínima y 4 piezas daño de sombra."
+    },
+    "en": {
+      "tldr": [
+        "Guardian Druid 12.2 tier lacks defensive bonuses.",
+        "2-piece gives minimal rage generation (~1 Ironfur per minute).",
+        "4-piece adds shadow damage proc but no defensive value."
+      ],
+      "seo_description": "Guardian Druid 12.2 tier lacks defense: 2-piece gives minimal rage, 4-piece adds shadow damage."
+    }
   }
 };
